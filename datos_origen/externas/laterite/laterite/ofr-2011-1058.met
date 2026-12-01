@@ -1,0 +1,1310 @@
+Identification_Information:
+  Citation:
+    Citation_Information:
+      Originator: Berger, Vladimir I.
+      Originator: Singer, Donald A.
+      Originator: Bliss, James D.
+      Originator: Moring, Barry C.
+      Title: Ni-Co laterite deposits of the world
+      Publication_Date: 2011
+      Series_Information:
+        Series_Name: U.S. Geological Survey Open-File Report
+        Issue_Identification: 2011-1058
+      Publication_Information:
+        Publisher: U.S. Geological Survey
+        Publication_Place: Menlo Park, California
+      Online_Linkage: http://tin.er.usgs.gov/laterite/
+  Description:
+    Abstract: Location, type, mineralogy, name, tonnage and grade, and geological setting for 120 deposits of this type.  The US has no active nickel mines or nickel reserves.
+    Purpose:
+      This report helps to update a prior Ni laterite mineral deposit
+      model by Singer (1986) for use in quantitative assessments of
+      mineral resources at national and global scales.
+  Time_Period_of_Content:
+    Time_Period_Information:
+      Single_Date/Time:
+        Calendar_Date: 2011
+    Currentness_Reference: publication date
+  Status:
+    Progress: Complete
+    Maintenance_and_Update_Frequency: As needed
+  Spatial_Domain:
+    Bounding_Coordinates:
+      West_Bounding_Coordinate: -123.43888888888
+      East_Bounding_Coordinate: 166.932222222222
+      North_Bounding_Coordinate: 59.7138888888889
+      South_Bounding_Coordinate: -33.646388888888
+  Access_Constraints: none
+  Use_Constraints: none
+  Keywords:
+    Theme:
+      Theme_Keyword_Thesaurus: Alexandria Digital Library Feature Type Thesaurus
+      Theme_Keyword: mine sites
+      Theme_Keyword: mineral deposit areas
+    Place:
+      Place_Keyword_Thesaurus: Augmented FIPS 10-4 and FIPS 6-4
+      Place_Keyword: fAL = Albania
+      Place_Keyword: fAS = Australia
+      Place_Keyword: fBR = Brazil
+      Place_Keyword: fBM = Burma
+      Place_Keyword: fBY = Burundi
+      Place_Keyword: fCM = Cameroon
+      Place_Keyword: fCO = Colombia
+      Place_Keyword: fIV = Cote D'Ivoire
+      Place_Keyword: fCU = Cuba
+      Place_Keyword: fDR = Dominican Republic
+      Place_Keyword: f41019 = Douglas
+      Place_Keyword: fET = Ethiopia
+      Place_Keyword: fGR = Greece
+      Place_Keyword: fGT = Guatemala
+      Place_Keyword: fIN = India
+      Place_Keyword: fID = Indonesia
+      Place_Keyword: fKZ = Kazakhstan
+      Place_Keyword: fMK = Macedonia
+      Place_Keyword: fMA = Madagascar
+      Place_Keyword: fNC = New Caledonia
+      Place_Keyword: fPP = Papua New Guinea
+      Place_Keyword: fRP = Philippines
+      Place_Keyword: fRS = Russia
+      Place_Keyword: fSR = Serbia
+      Place_Keyword: fBP = Solomon Islands
+      Place_Keyword: fTU = Turkey
+      Place_Keyword: fVE = Venezuela
+    Theme:
+      Theme_Keyword_Thesaurus: General glossary for mineral resources spatial data
+      Theme_Keyword: comma-delimited text
+      Theme_Keyword: DBF
+      Theme_Keyword: HTML table
+      Theme_Keyword: KML
+      Theme_Keyword: OGC WFS
+      Theme_Keyword: OGC WMS
+      Theme_Keyword: shapefile
+      Theme_Keyword: tab-delimited text
+    Theme:
+      Theme_Keyword_Thesaurus: Lithologic classification of geologic map units
+      Theme_Keyword: Residuum
+    Theme:
+      Theme_Keyword_Thesaurus: Mineral Resources Data System commodity types
+      Theme_Keyword: Cobalt
+      Theme_Keyword: Nickel, Laterite
+    Theme:
+      Theme_Keyword_Thesaurus: USGS Thesaurus
+      Theme_Keyword: cobalt
+      Theme_Keyword: economic geology
+      Theme_Keyword: geospatial datasets
+      Theme_Keyword: metallic ores
+      Theme_Keyword: nickel
+      Theme_Keyword: unconsolidated deposits
+  Point_of_Contact:
+    Contact_Information:
+      Contact_Person_Primary:
+        Contact_Person: Vladimir Berger
+        Contact_Organization: U.S. Geological Survey
+      Contact_Address:
+        Address_Type: mailing address
+        Address: 345 Middlefield Road, Mail Stop 901
+        City: Menlo Park
+        State_or_Province: CA
+        Postal_Code: 94025
+        Country: USA
+      Contact_Voice_Telephone: 650-329-5731
+      Contact_Electronic_Mail_Address: vladimir@usgs.gov
+  Browse_Graphic:
+    Browse_Graphic_File_Name: http://tin.er.usgs.gov/laterite/ofr-2011-1058.png
+    Browse_Graphic_File_Description: Distribution of laterite deposits worldwide, (540 x 270 pixels)
+    Browse_Graphic_File_Type: PNG
+Data_Quality_Information:
+  Lineage:
+    Source_Information:
+      Source_Citation:
+        Citation_Information:
+          Originator: Berger, Vladimir I.
+          Originator: Singer, Donald A.
+          Originator: Bliss, James D.
+          Originator: Moring, Barry C.
+          Title: Ni-Co laterite deposits of the world-database and grade and tonnage models
+          Publication_Date: 2011
+          Series_Information:
+            Series_Name: Open-File Report
+            Issue_Identification: 2011-1058
+          Publication_Information:
+            Publisher: U.S. Geological Survey
+          Online_Linkage: http://pubs.usgs.gov/of/2011/1058/
+      Type_of_Source_Media: digital files
+      Source_Time_Period_of_Content:
+        Time_Period_Information:
+          Single_Date/Time:
+            Calendar_Date: 2011
+        Source_Currentness_Reference: publication date
+      Source_Citation_Abbreviation: Berger and others (2011)
+      Source_Contribution:
+        Data from this report were reformatted and restructured to provide
+        the current data set.
+    Process_Step:
+      Process_Description:
+        Rearrangement of data using the OpenDocument spreadsheet,
+        conversion to MySQL and PostgreSQL using custom PHP and Tcl
+        scripts.
+      Source_Used_Citation_Abbreviation: Berger and others (2011)
+      Process_Date: 20110609
+      Process_Contact:
+        Contact_Information:
+          Contact_Person_Primary:
+            Contact_Person: Peter N Schweitzer
+            Contact_Organization: USGS ER GD
+          Contact_Position: Geologist
+          Contact_Address:
+            Address_Type: mailing address
+            Address: 12201 Sunrise Valley Drive
+            City: Reston
+            State_or_Province: VA
+            Postal_Code: 20192-0002
+            Country: USA
+          Contact_Voice_Telephone: 703-648-6533
+          Contact_Facsimile_Telephone: 703-648-6252
+          Contact_Electronic_Mail_Address: pschweitzer@usgs.gov
+Spatial_Data_Organization_Information:
+  Direct_Spatial_Reference_Method: Point
+  Point_and_Vector_Object_Information:
+    SDTS_Terms_Description:
+      SDTS_Point_and_Vector_Object_Type: Entity point
+      Point_and_Vector_Object_Count: 120
+Spatial_Reference_Information:
+  Horizontal_Coordinate_System_Definition:
+    Geographic:
+      Geographic_Coordinate_Units: decimal degrees
+    Geodetic_Model:
+      Horizontal_Datum_Name: World Geodetic System 1984
+      Ellipsoid_Name: WGS 84
+      Semi-major_Axis: 6378137
+      Denominator_of_Flattening_Ratio: 298.257
+Entity_and_Attribute_Information:
+  Detailed_Description:
+    Entity_Type:
+      Entity_Type_Label: main
+      Entity_Type_Definition: Descriptive characteristics of the deposit, including grade and tonnage estimates
+    Attribute:
+      Attribute_Label: rec_id
+      Attribute_Definition:
+        Record ID.
+
+        Numeric record identifier without scientific significance.
+        Integer values.
+        Int of width 4.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1
+          Range_Domain_Maximum: 120
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: agegrp
+      Attribute_Definition:
+        Age group.
+
+        time periods of the laterite-forming weathering processes, and hence,
+        approximate ages of Ni-Co laterite deposits.
+        Textual values of no more than 1 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: a
+          Enumerated_Domain_Value_Definition: Miocene to present
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: b
+          Enumerated_Domain_Value_Definition: Cretaceous to early-mid Tertiary
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: c
+          Enumerated_Domain_Value_Definition: Mesozoic
+    Attribute:
+      Attribute_Label: dep10km
+      Attribute_Definition:
+        Associated deposits within 10km.
+
+        Types of mineral deposits within 10km of the laterite deposit.
+        Textual values of no more than 40 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            70 records have no value for dep10km.
+    Attribute:
+      Attribute_Label: atmLeach
+      Attribute_Definition:
+        Atmospheric leach.
+
+        Ore processing by atmospheric leaching (yes if used at the site).
+        Textual values of no more than 3 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition: The deposit or site does not have this characteristic
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site has this characteristic
+    Attribute:
+      Attribute_Label: caron
+      Attribute_Definition:
+        Caron process.
+
+        Ore processing by a Caron process that includes pyro- and
+        hydro-metallurgical processing (yes if used at the site).
+        Textual values of no more than 4 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site has this characteristic
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            110 records have no value for caron.
+    Attribute:
+      Attribute_Label: cogrd
+      Attribute_Definition:
+        Co grade of reserve tonnage.
+
+        Cobalt grade (percent of metal in orer) with respect to reserve
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            75 records have no value for cogrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 0.25
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: coprgrd
+      Attribute_Definition:
+        Co grade of production tonnage.
+
+        Cobalt grade (percent of metal in ore) with respect to produced
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            104 records have no value for coprgrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 0.142
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: coregrd
+      Attribute_Definition:
+        Co grade of resource tonnage.
+
+        Cobalt grade (percent of metal in ore) with respect to resource
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            24 records have no value for coregrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 0.2
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: cotogrd
+      Attribute_Definition:
+        Co grade of total tonnage.
+
+        Cobalt grade (percent of metal in ore) with respect to total tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            3 records have no value for cotogrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 0.2
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: comments
+      Attribute_Definition:
+        Comments.
+
+        Additional comments about the site.
+        Textual values of no more than 812 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            10 records have no value for comments.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Unabbreviated textual information
+    Attribute:
+      Attribute_Label: country
+      Attribute_Definition:
+        Country.
+
+        Name of the country in which the site is located.
+        Textual values of no more than 31 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Names of countries
+    Attribute:
+      Attribute_Label: cntrycd
+      Attribute_Definition:
+        Country code.
+
+        Abbreviation of the country and state or province in which the site is
+        located.
+        Textual values of no more than 4 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Abbreviation combining one or two letters indicating the country and one or two letters indicating the state or province
+    Attribute:
+      Attribute_Label: deparea
+      Attribute_Definition:
+        Deposit area.
+
+        Area of the deposit in square kilometers.
+        Textual values of no more than 18 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            27 records have no value for deparea.
+    Attribute:
+      Attribute_Label: deplength
+      Attribute_Definition:
+        Deposit length.
+
+        Length of the long axis of the deposit (perpendicular to the short
+        axis in plan view) in kilometers.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            5 records have no value for deplength.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 28
+          Attribute_Units_of_Measure: kilometers
+    Attribute:
+      Attribute_Label: depshape
+      Attribute_Definition:
+        Deposit shape.
+
+        General shape of the deposit in plan view.
+        Textual values of no more than 83 characters.
+    Attribute:
+      Attribute_Label: depthick
+      Attribute_Definition:
+        Deposit thick.
+
+        Thickness of the nickel and cobalt-bearing laterite ore body in meters
+        Textual values of no more than 15 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            41 records have no value for depthick.
+    Attribute:
+      Attribute_Label: depwidth
+      Attribute_Definition:
+        Deposit width.
+
+        Width of the deposit (shortest distance between parallel lines that
+        just touch the deposit in plan view) in kilometers.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            5 records have no value for depwidth.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 14
+          Attribute_Units_of_Measure: kilometers
+    Attribute:
+      Attribute_Label: discdate
+      Attribute_Definition:
+        Discovery date.
+
+        Discovery date of the deposit.
+        Textual values of no more than 11 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            54 records have no value for discdate.
+    Attribute:
+      Attribute_Label: feni_smelt
+      Attribute_Definition:
+        Fe-Ni smelting.
+
+        Ore processing by smelting of iron and nickel (yes if used at the
+        site).
+        Textual values of no more than 4 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition: The deposit or site does not have this characteristic
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: hill
+      Attribute_Definition:
+        Hill laterite form.
+
+        Deposit shape fits in the category of hill (yes if applies to the
+        site).
+        Textual values of no more than 3 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            54 records have no value for hill.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: hpal
+      Attribute_Definition:
+        High pressure and temperature acid leach.
+
+        Ore processing by high pressure and temperature acid leaching (yes if
+        used at the site).
+        Textual values of no more than 4 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            89 records have no value for hpal.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: includes
+      Attribute_Definition:
+        Includes.
+
+        Additional deposit or site names referring to parts of the same
+        deposit.
+        Textual values of no more than 50 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            107 records have no value for includes.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Unabbreviated names
+    Attribute:
+      Attribute_Label: karst
+      Attribute_Definition:
+        Karst form.
+
+        Subtype of linear shaped deposit, indicating karst processes occurred
+        at the site.
+        Textual values of no more than 3 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            116 records have no value for karst.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: latthick
+      Attribute_Definition:
+        Laterite thickness.
+
+        Total thickness of the laterite mantle, including portions that would not be considered ore material, in meters
+        Textual values of no more than 25 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            25 records have no value for latthick.
+    Attribute:
+      Attribute_Label: latitude
+      Attribute_Definition:
+        Geographic latitude.
+
+        Geographic latitude in decimal degrees, using WGS84 datum, south
+        latitudes negative.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -33.6463888888889
+          Range_Domain_Maximum: 59.7138888888889
+          Attribute_Units_of_Measure: decimal degrees
+    Attribute:
+      Attribute_Label: latdeg
+      Attribute_Definition:
+        Latitude degrees.
+
+        Degrees of latitude.
+        Integer values.
+        Int of width 3.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -33
+          Range_Domain_Maximum: 59
+          Attribute_Units_of_Measure: degrees
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: latmin
+      Attribute_Definition:
+        Latitude minutes.
+
+        Minutes of latitude.
+        Integer values.
+        Int of width 3.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -58
+          Range_Domain_Maximum: 59
+          Attribute_Units_of_Measure: minutes
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: latsec
+      Attribute_Definition:
+        Latitude seconds.
+
+        Seconds of latitude.
+        Integer values.
+        Int of width 3.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -59
+          Range_Domain_Maximum: 59
+          Attribute_Units_of_Measure: seconds
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: linear
+      Attribute_Definition:
+        Linear laterite form.
+
+        Deposit shape fits category of linear (yes if applies to the site).
+        Textual values of no more than 3 characters.
+    Attribute:
+      Attribute_Label: longitude
+      Attribute_Definition:
+        Geographic longitude.
+
+        Geographic longitude in decimal degrees, using WGS84 datum, west
+        longitudes negative.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -123.438888888889
+          Range_Domain_Maximum: 166.932222222222
+          Attribute_Units_of_Measure: decimal degrees
+    Attribute:
+      Attribute_Label: londeg
+      Attribute_Definition:
+        Longitude degrees.
+
+        Degrees of longitude.
+        Integer values.
+        Int of width 4.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -123
+          Range_Domain_Maximum: 166
+          Attribute_Units_of_Measure: degrees
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: lonmin
+      Attribute_Definition:
+        Longitude minutes.
+
+        Minutes of longitude.
+        Integer values.
+        Int of width 3.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -58
+          Range_Domain_Maximum: 59
+          Attribute_Units_of_Measure: minutes
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: lonsec
+      Attribute_Definition:
+        Longitude seconds.
+
+        Seconds of longitude.
+        Integer values.
+        Int of width 3.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: -59
+          Range_Domain_Maximum: 59
+          Attribute_Units_of_Measure: seconds
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: lowrelief
+      Attribute_Definition:
+        Low relief form.
+
+        Subtype of linear shaped deposit, indicating low topographic relief
+        within the deposit area.
+        Textual values of no more than 3 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            111 records have no value for lowrelief.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: depname
+      Attribute_Definition:
+        Name of deposit.
+
+        Primary name by which the deposit or site is known.
+        Textual values of no more than 20 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Unabbreviated names
+    Attribute:
+      Attribute_Label: nicutgrd
+      Attribute_Definition:
+        Ni cutoff grade of reserve tonnage.
+
+        Nickel cutoff grade as percent of metal in ore (used for calculation
+        of the grade-tonnage model) with respect to reserve tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            75 records have no value for nicutgrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 2
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: nigrd
+      Attribute_Definition:
+        Ni grade of reserve tonnage.
+
+        Nickel grade as percent of metal in ore, with respect to reserve
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            75 records have no value for nigrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0.66
+          Range_Domain_Maximum: 2.4
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: niprgrd
+      Attribute_Definition:
+        Ni grade of production tonnage.
+
+        Nickel grade as percent of metal in ore, with respect to produced
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            104 records have no value for niprgrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1.07
+          Range_Domain_Maximum: 2.5
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: nirecutgrd
+      Attribute_Definition:
+        Ni cutoff grade of resource tonnage.
+
+        Nickel cutoff grade as percent of metal in ore (used for calculation
+        of the grade-tonnage model) with respect to resource tonnage.
+        Textual values of no more than 35 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            85 records have no value for nirecutgrd.
+    Attribute:
+      Attribute_Label: nitocutgrd
+      Attribute_Definition:
+        Ni cutoff grade of total tonnage.
+
+        Nickel cutoff grade as percent of metal in ore (used for calculation
+        of the grade-tonnage model) with respect to total tonnage.
+        Textual values of no more than 35 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            77 records have no value for nitocutgrd.
+    Attribute:
+      Attribute_Label: nitogrd
+      Attribute_Definition:
+        Ni grade of total tonnage.
+
+        Nickel grade as percent of metal in ore, with respect to total
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            3 records have no value for nitogrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0.61
+          Range_Domain_Maximum: 2.5
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: niregrd
+      Attribute_Definition:
+        Ni grade of resource tonnage.
+
+        Nickel grade as percent of metal in ore, with respect to resource
+        tonnage.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            24 records have no value for niregrd.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0.61
+          Range_Domain_Maximum: 12
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: other_rx
+      Attribute_Definition:
+        Other bedrock.
+
+        Types of country rocks present both in the deposit and on a regional
+        map.
+        Textual values of no more than 106 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            8 records have no value for other_rx.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Rock type names, unabbreviated
+    Attribute:
+      Attribute_Label: other_name
+      Attribute_Definition:
+        Other names.
+
+        Alternative or previously-used names by which the site is known.
+        Textual values of no more than 30 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            84 records have no value for other_name.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Names, unabbreviated
+    Attribute:
+      Attribute_Label: overburden
+      Attribute_Definition:
+        Overburden m.
+
+        Thickness of the material lying above the ore body in meters.
+        Textual values of no more than 8 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            62 records have no value for overburden.
+    Attribute:
+      Attribute_Label: owneroper
+      Attribute_Definition:
+        Owner-Operator.
+
+        Name of the owner, operator, or both.
+        Textual values of no more than 94 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            13 records have no value for owneroper.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Names, unabbreviated
+    Attribute:
+      Attribute_Label: plateau
+      Attribute_Definition:
+        Plateau laterite form.
+
+        Deposit shape fits the category of plateau (yes if applies to the
+        site).
+        Textual values of no more than 3 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            79 records have no value for plateau.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: yes
+          Enumerated_Domain_Value_Definition: The deposit or site does have this characteristic
+    Attribute:
+      Attribute_Label: prodton
+      Attribute_Definition:
+        Production tonnage.
+
+        Produced tonnage in millions of metric tons.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            104 records have no value for prodton.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0.62
+          Range_Domain_Maximum: 171
+          Attribute_Units_of_Measure: million metric tons
+    Attribute:
+      Attribute_Label: nirecovpct
+      Attribute_Definition:
+        Ni recovery.
+
+        Percent nickel recovery from produced ore.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            6 records have no value for nirecovpct.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0
+          Range_Domain_Maximum: 98.2
+          Attribute_Units_of_Measure: percent by weight
+    Attribute:
+      Attribute_Label: reserv_std
+      Attribute_Definition:
+        Reserve standard.
+
+        Abbreviation of the standard used to estimate reserve tonnage at the
+        site.
+        Textual values of no more than 47 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            83 records have no value for reserv_std.
+    Attribute:
+      Attribute_Label: reserv_ton
+      Attribute_Definition:
+        Reserve tonnage.
+
+        Estimated reserve tonnage at the site, in millions of metric tons.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            75 records have no value for reserv_ton.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1.53
+          Range_Domain_Maximum: 310
+          Attribute_Units_of_Measure: million metric tons
+    Attribute:
+      Attribute_Label: resrc_std
+      Attribute_Definition:
+        Resource standard.
+
+        Abbreviation of the standard used to estimate resource tonnage at the
+        site.
+        Textual values of no more than 42 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            37 records have no value for resrc_std.
+    Attribute:
+      Attribute_Label: resrc_ton
+      Attribute_Definition:
+        Resource tonnage.
+
+        Estimated resource tonnage at the site, in millions of metric tons.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            24 records have no value for resrc_ton.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 3
+          Range_Domain_Maximum: 495
+          Attribute_Units_of_Measure: million metric tons
+    Attribute:
+      Attribute_Label: srctongrd
+      Attribute_Definition:
+        Source of tonnage and  grade.
+
+        Reference sources from which estimates of tonnage and grade were
+        drawn.
+        Textual values of no more than 130 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            4 records have no value for srctongrd.
+    Attribute:
+      Attribute_Label: srcbedrock
+      Attribute_Definition:
+        Source bedrock.
+
+        Reference sources from which descriptions of bedrock were drawn.
+        Textual values of no more than 144 characters.
+    Attribute:
+      Attribute_Label: startdate
+      Attribute_Definition:
+        Startup date.
+
+        Year in which mining began.
+        Textual values of no more than 34 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            45 records have no value for startdate.
+    Attribute:
+      Attribute_Label: stprov
+      Attribute_Definition:
+        State or Province.
+
+        Name of the state or province in which the deposit is located.
+        Textual values of no more than 37 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            43 records have no value for stprov.
+    Attribute:
+      Attribute_Label: status
+      Attribute_Definition:
+        Status.
+
+        Operational status of the site (producing, past producer, exploration,
+        etc.).
+        Textual values of no more than 60 characters.
+    Attribute:
+      Attribute_Label: subtype
+      Attribute_Definition:
+        Subtype.
+
+        Mineralogical subtype of the deposit.  Most sites have characteristics
+        of all subtypes; this field indicates the dominant subtype as well as
+        the others.
+        Textual values of no more than 40 characters.
+    Attribute:
+      Attribute_Label: tectset
+      Attribute_Definition:
+        Tectonic setting.
+
+        Description of the tectonic setting of the site.
+        Textual values of no more than 163 characters.
+    Attribute:
+      Attribute_Label: tonnage
+      Attribute_Definition:
+        Total tonnage.
+
+        Estimated total tonnage in millions of metric tons.
+        Real numbers stored in double precision.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: (no value)
+          Enumerated_Domain_Value_Definition:
+            Information not available for this record.
+            3 records have no value for tonnage.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 0.62
+          Range_Domain_Maximum: 495
+          Attribute_Units_of_Measure: million metric tons
+    Attribute:
+      Attribute_Label: ageweather
+      Attribute_Definition:
+        Weathering age.
+
+        Estimated age of weathering in which the deposit was formed.
+        Textual values of no more than 59 characters.
+    Attribute:
+      Attribute_Label: deptype
+      Attribute_Definition:
+        Simplified deposit subtype.
+
+        Dominant mineralogical subtype of the deposit, drawn from the subtype
+        field.
+        Textual values of no more than 1 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: 1
+          Enumerated_Domain_Value_Definition: Clay silicate subtype
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: 2
+          Enumerated_Domain_Value_Definition: Mg hydrous silicate subtype
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: 3
+          Enumerated_Domain_Value_Definition: Fe oxide subtype
+    Attribute:
+      Attribute_Label: qstatus
+      Attribute_Definition:
+        Simplified site status.
+
+        General category of the site status (P = producing or past producer, E
+        = exploration, U = undetermined includes idle).
+        Textual values of no more than 1 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: P
+          Enumerated_Domain_Value_Definition: Producer or past producer (status text indicates production has occurred)
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: E
+          Enumerated_Domain_Value_Definition: Exploration target, prospect, or occurrence (no commercial production is indicated by the status field)
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: U
+          Enumerated_Domain_Value_Definition: Production unknown--status field indicates "idle"
+  Detailed_Description:
+    Entity_Type:
+      Entity_Type_Label: minerals
+      Entity_Type_Definition: Nickeliferous minerals reported at the site
+    Attribute:
+      Attribute_Label: rec_id
+      Attribute_Definition:
+        Record ID.
+
+        Record identifier without scientific significance, matches a value in
+        main:rec_id.
+        Integer values.
+        Int of width 4.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1
+          Range_Domain_Maximum: 120
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: role
+      Attribute_Definition:
+        Mineral role.
+
+        Nickeliferous mineral or other mineral associated with the deposit.
+        Textual values of no more than 16 characters.
+      Attribute_Domain_Values:
+        Enumerated_Domain:
+          Enumerated_Domain_Value: nickeliferous
+          Enumerated_Domain_Value_Definition: Mineral containing nickel reported present in the deposit
+        Enumerated_Domain:
+          Enumerated_Domain_Value: other
+          Enumerated_Domain_Value_Definition: Mineral not containing nickel reported present in the deposit
+    Attribute:
+      Attribute_Label: value
+      Attribute_Definition:
+        Mineral name.
+
+        Name of the mineral.
+        Textual values of no more than 22 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Names of minerals not abbreviated
+  Detailed_Description:
+    Entity_Type:
+      Entity_Type_Label: latrxprof
+      Entity_Type_Definition: Descriptions of the laterite rock profile at the site
+    Attribute:
+      Attribute_Label: rec_id
+      Attribute_Definition:
+        Record ID.
+
+        Record identifier without scientific significance, matches a value in
+        main:rec_id.
+        Integer values.
+        Int of width 4.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1
+          Range_Domain_Maximum: 120
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: value
+      Attribute_Definition:
+        Profile description.
+
+        Descriptions of the laterite rock profile, including grade estimates
+        for nickel and other commodities).
+        Textual values of no more than 289 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Laterite profile components with some descriptive information such as nickel or cobalt grade estimates
+  Detailed_Description:
+    Entity_Type:
+      Entity_Type_Label: ref
+      Entity_Type_Definition: Bibliographic references from which information about the site was drawn
+    Attribute:
+      Attribute_Label: rec_id
+      Attribute_Definition:
+        Record ID.
+
+        Record identifier without scientific significance, matches a value in
+        main:rec_id.
+        Integer values.
+        Int of width 4.
+      Attribute_Domain_Values:
+        Range_Domain:
+          Range_Domain_Minimum: 1
+          Range_Domain_Maximum: 120
+          Attribute_Measurement_Resolution: 1
+    Attribute:
+      Attribute_Label: value
+      Attribute_Definition:
+        Reference.
+
+        Text of the bibliographic reference.
+        Textual values of no more than 390 characters.
+      Attribute_Domain_Values:
+        Unrepresentable_Domain: Textual bibliographic reference typically conforming to USGS style
+    Attribute:
+      Attribute_Label: onlink
+      Attribute_Definition:
+        Online linkage.
+
+        Hypertext link to the online source of information.
+        Textual values of no more than 160 characters.
+    Attribute:
+      Attribute_Label: access_date
+      Attribute_Definition:
+        Date accessed.
+
+        Date the online source was accessed for this report.
+        Textual values of no more than 10 characters.
+Distribution_Information:
+  Distributor:
+    Contact_Information:
+      Contact_Person_Primary:
+        Contact_Person: Peter N Schweitzer
+        Contact_Organization: USGS ER GD
+      Contact_Position: Geologist
+      Contact_Address:
+        Address_Type: mailing address
+        Address: 12201 Sunrise Valley Drive
+        City: Reston
+        State_or_Province: VA
+        Postal_Code: 20192-0002
+        Country: USA
+      Contact_Voice_Telephone: 703-648-6533
+      Contact_Facsimile_Telephone: 703-648-6252
+      Contact_Electronic_Mail_Address: pschweitzer@usgs.gov
+  Resource_Description: USGS Open-File Report 2011-1058
+  Distribution_Liability:
+    This report is preliminary and has not been reviewed for conformity
+    with U.S. Geological Survey editorial standards or with the North
+    American Stratigraphic Code.  Any use of trade, product, or firm names
+    is for descriptive purposes only and does not imply endorsement by the
+    U.S. Government.
+  Standard_Order_Process:
+    Digital_Form:
+      Digital_Transfer_Information:
+        Format_Name: WMS
+        Format_Version_Number: 1.1.1
+        Format_Information_Content: Laterite deposit locations and characteristics including estimated tonnage and grade
+      Digital_Transfer_Option:
+        Online_Option:
+          Computer_Contact_Information:
+            Network_Address:
+              Network_Resource_Name: http://mrdata.usgs.gov/cgi-bin/mapserv?map=laterite.map&request=getcapabilities&service=WMS&version=1.1.1&
+    Digital_Form:
+      Digital_Transfer_Information:
+        Format_Name: Comma-separated values
+        Format_Information_Content: Four tables in a zip package: main, minerals, latrxprof, ref
+        File_Decompression_Technique: unzip
+      Digital_Transfer_Option:
+        Online_Option:
+          Computer_Contact_Information:
+            Network_Address:
+              Network_Resource_Name: http://tin.er.usgs.gov/laterite/laterite-csv.zip
+    Fees: none
+Metadata_Reference_Information:
+  Metadata_Date: 2011-06-09
+  Metadata_Contact:
+    Contact_Information:
+      Contact_Person_Primary:
+        Contact_Person: Schweitzer, Peter, N
+        Contact_Organization: Eastern Mineral Resources Team
+      Contact_Address:
+        Address_Type: mailing address
+        Address: 12201 Sunrise Valley Drive Mail Stop 954
+        City: Reston
+        State_or_Province: VA
+        Postal_Code: 20192
+        Country: USA
+      Contact_Voice_Telephone: 703-648-6533
+      Contact_Electronic_Mail_Address: pschweitzer@usgs.gov
+  Metadata_Standard_Name: Content Standard for Digital Geospatial Metadata
+  Metadata_Standard_Version: FGDC-STD-001-1998

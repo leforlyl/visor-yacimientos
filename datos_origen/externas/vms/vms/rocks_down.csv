@@ -1,0 +1,2064 @@
+rec_id,value
+571,"pillow basalt"
+572,"tuffaceous sandstone-breccia-perlitic tuff (50 m)"
+572,"rhyolite flows (>150 m)"
+573,"rhyolite tuff"
+574,"rhyolite tuff breccia"
+574,"rhyolite porphyry (330 m)"
+575,"basalt flow (10-50 m)"
+575,"pillow basalt (>300 m)"
+576,"rhyolite tuff"
+576,"rhyolite flow"
+577,"dacite (>150 m)"
+577,"quartz keratophyre"
+577,spilite
+578,"rhyodacite pyroclastics (100 m)"
+578,"andesite (>60 m)"
+579,dacite
+580,rhyolite
+580,andesite
+580,graywacke
+580,quartzite
+580,slate
+580,conglomerate
+580,slate
+581,"rhyolite tuff-rhyolite breccia (61-152 m)"
+581,gabbro
+581,"quartz diorite"
+582,"rhyolite crystal tuff"
+582,"dacite flow"
+582,"pillow basalt (300 m)"
+582,"pillow basalt (90 m)"
+582,rhyolite
+582,basalt
+583,"shale (25 m)"
+583,"rhyolite tuff (10 m)"
+583,"shale-tuff (10 m)"
+583,"rhyodacite tuff-shale (>25 m)"
+584,"pillow basalt"
+585,"andesite flow (600 m)"
+585,"andesite (200 m)"
+585,"rhyolite flow(500 m)"
+585,"andesite (250 m)"
+585,"rhyolite (250 m)"
+585,"andesite (250 m)"
+586,"andesite flow (200 m)"
+586,"rhyolite flow(600 m)"
+586,"andesite (300 m)"
+586,"rhyolite (300 m)"
+586,"andesite (300 m)"
+587,"albite dacite tuff"
+587,"dacite flow-quartz keratophyre-spilite (250-300 m)"
+588,"mudstone (60 m)"
+588,"serpentinite (>20 m)"
+588,diorite-gabbro-pyroxenite
+589,"rhyolite tuff"
+589,"dacite-rhyolite breccia & flows (500 m)"
+590,"rhyolite pyroclastics"
+591,"basalt tuff"
+591,"quartz keratophyre tuff"
+592,"rhyolite tuff (>150 m)"
+592,"andesite tuff"
+592,"amphibolite (pillow basalt)"
+593,"pillow basalt"
+593,diabase
+594,"metarhyolite tuff-tuffaceous metasediments (20 m)"
+594,"aphanitic metarhyolite (80 m)"
+594,"pelitic metasediments (50 m)"
+594,"calcareous metasediments-marble (30 m)"
+594,"pelitic metasediments (100 m)"
+594,"aphanitic metarhyolite (50 m)"
+594,"calcareous metasediments-marble (100 m)"
+594,"chemical sediments (60 m)"
+594,"pelitic metasediments (>50 m)"
+595,"pillow basalt (15-20 m)"
+595,"sediments (>100 m)"
+596,"rhyolite crystal tuff-dacite lapilli tuff- dacite breccia (500 m)"
+596,"basalt (>2000 m)"
+596,graywacke-siltstone-argillite
+597,basalt
+598,"keratophyre tuff"
+598,"keratophyre agglomerate tuff"
+599,"keratophyre tuff"
+599,"keratophyre agglomerate tuff"
+600,"rhyolite flows-rhyolite pyroclastics (110 m)"
+600,"basalt flows (100 m)"
+601,"rhyolite crystal tuff-dacite lapilli tuff-dacite breccia (200 m)"
+601,sandstone-graywacke-slate
+601,andesite-spilite
+602,"rhyolite tuff-chert-agglomerate-lapilli tuff-black shale (>80 m)"
+602,sediments-limestone
+603,"mafic volcanic rock"
+604,"rhyolite tuff (20 m)"
+604,"rhyolite porphyry-quartz keratophyre (20 m)"
+605,"rhyolite tuff breccia"
+605,"dacite flow (>100 m)"
+606,"andesite-rhyolite ash-tuff (15 m)"
+606,"rhyolite fragmentals (1145 m)"
+606,"quartzofeldspathic gneiss-schist-amphibolite-granitoid (>500 m)"
+607,"rhyolite (450 m)"
+607,"rhyolite flow-tuff-breccia (600 m)"
+607,"andesite-rhyolite tuff (45 m)"
+608,"rhyolite ignimbrite (15 m)"
+608,"basalt (diabase) flows (46 m)"
+608,"rhyolite ignimbrite (>8 m)"
+609,"pillow basalt dikes"
+609,gabbro
+610,"rhyolite tuff"
+610,"rhyolite flow"
+610,"andesite flow"
+611,"pillow basalt (100 m)"
+611,"quartz keratophyre (300 m)"
+612,"rhyolite vitrophyre"
+613,andesite
+615,andesite
+616,"rhyolite cherty tuff"
+616,"rhyolite flow"
+616,andesite
+617,"rhyolite tuff"
+617,"sediments (150 m)"
+617,"rhyolite flow"
+617,slate-phyllite-graywacke
+618,"pillow basalt"
+619,"chlorite schist"
+619,graywacke
+620,"dacite flow"
+620,rhyolite
+620,andesite
+621,"rhyolite cherty tuff"
+621,"rhyolite flow"
+621,"basalt flow (60 m)"
+621,"rhyolite tuff"
+621,"basalt flow (300 m)"
+621,"basalt flow (90 m)"
+622,"rhyolite tuff"
+622,"rhyolite flow"
+622,"basalt flow(60 m)"
+622,"rhyolite tuff"
+622,"basalt flow (390 m)"
+622,rhyolite
+622,basalt
+623,"pillow andesite"
+623,"diabase dikes"
+623,gabbro
+623,pyroxenite-harzburgite-dunite
+624,"quartz keratophyre"
+624,"graphitic shale"
+624,"quartz keratophyre"
+625,"quartz keratophyre"
+625,"graphitic shale"
+625,"quartz keratophyre"
+626,"quartz keratophyre tuff (70 m)"
+626,"graphitic shale (30 m)"
+626,"quartz keratophyre (0-30 m)"
+626,"diabase ( 40 m)"
+626,"limestone (10 m)"
+626,"basalt (50 m)"
+626,limestone
+627,"quartz keratophyre"
+627,"graphitic shale"
+627,"quartz keratophyre"
+628,andesite
+628,rhyolite
+628,sediments
+629,"rhyolite vitrophyre"
+630,"pillow basalt (>300 m)"
+631,"andesite-basalt flows"
+631,"andesite-rhyolite breccia"
+631,"pillow basalt"
+631,"rhyolite flows-tuff"
+631,"pillow basalt"
+631,slate
+632,"andesite flow"
+633,basalt
+633,sediments
+634,"greenstone (20 m)"
+634,"quartz keratophyre tuff (100 m)"
+634,"dacite (400 m)"
+634,"quartz porphyry tuff (300 m)"
+634,"quartz porphyry (250 m)"
+635,"keratophyre tuff (5 m)"
+635,"quartz keratophyre tuff-quartz porphyry (150 m)"
+635,"quartz porphyry tuff (180 m)"
+635,"greenstone-quartz porphyry tuff (>110 m)"
+636,"quartz keratophyre agglomerate (100 m)"
+636,"quartz porphyry (150 m)"
+636,"agglomerate (100 m)"
+636,"greenstone (50 m)"
+636,"agglomerate (20 m)"
+636,"greenstone (50 m)"
+636,"agglomerate (50 m)"
+636,"greenstone (50 m)"
+636,"quartz porphyry tuff (50 m)"
+636,"greenstone (20 m)"
+636,"quartz porphyry tuff-agglomerate (30 m)"
+636,"greenstone (50 m)"
+636,"quartz porphyry tuff-agglomerate (60 m)"
+636,"greenstone (40 m)"
+636,"quartz porphyry tuff-agglomerate (20-60 m)"
+636,"greenstone (20 m)"
+636,"quartz porphyry tuff-agglomerate (250 m)"
+636,"quartz porphyry tuff-graphitic phyllite-quartz porphyry (1100 m)"
+636,"graphitic phyllite  (300 m)"
+637,"andesite tuff"
+638,"rhyolite tuff (240 m)"
+638,"arkose (12 m)"
+638,"sandstone (60 m)"
+638,"black shale (>150 m)"
+639,"rhyolite tuff-shale (8 m)"
+639,"spilite (15 m)"
+639,"shale-tuff (>50 m)"
+640,"quartz keratophyre tuff (80 m)"
+640,"dacite tuff-flow (20 m)"
+640,"keratophyre (100 m)"
+640,"quartz porphyry (20-100 m)"
+641,rhyolite
+642,"basalt tuff (84 m)"
+642,"pillow basalt"
+643,"manganiferous chert (36 m)"
+643,"pillow basalt"
+644,"quartz keratophyre"
+645,"dacite lapilli tuff (500 m)"
+645,andesite-argillite
+646,"ultramafic pyroclastics"
+646,"rhyolite-basalt flows-tuffs"
+647,"rhyolite tuff (610 m)"
+647,"andesite-basalt flows-rhyolite tuff  (1295 m)"
+648,"graphitic argillite (20 m)"
+648,"rhyolite crystal tuff-dacite breccia (600 m)"
+648,sediments-tuff
+649,"rhyolite flow-rhyolite crystal tuff-dacite breccia  (>40 m)"
+650,"dacite breccia-siltstone-dacite flow (200-250 m)"
+650,"andesitic basalt agglomerate-tuff-flow breccia (>2400 m)"
+651,"dacite breccia-siltstone (20 m)"
+651,"dacite flow (300 m)"
+651,"siltstone (100 m)"
+651,"andesite (2400 m)"
+652,"dacite breccia"
+652,siltstone
+652,"dacite flow"
+653,"quartz keratophyre"
+654,"quartz keratophyre tuff"
+654,"pillow basalt"
+655,"rhyolite tuff"
+655,shale-basalt
+656,"rhyolite flow (60 m)"
+656,"dacite flow (>180 m)"
+657,"shale-siltstone-wacke (12 m)"
+657,"basalt flow (10 m)"
+657,"shale-siltstone-wacke (20 m)"
+657,"basalt (20 m)"
+657,"shale-siltstone-wacke (>300 m)"
+658,"rhyolite crystal tuff-rhyolite tuff (240 m)"
+658,"argillite-graywacke (150 m)"
+659,"tuffaceous shale (15 m)"
+659,"rhyolite crystal tuff (0-7 m)"
+659,"rhyolite? flows (10 m)"
+659,"dacite tuff (20 m)"
+660,"pillow basalt"
+660,serpentine
+661,"rhyolite crystal tuff- argillite (20 m)"
+661,"rhyolite tuff (50 m)"
+661,"graphitic argillite (5 m)"
+661,"rhyolite tuff-basalt flow (50 m)"
+661,"graphitic argillite (20 m)"
+661,"rhyolite tuff (40 m)"
+662,"pillow basalt (125 m)"
+663,"rhyolite porphyry"
+664,"rhyolite agglomerate-rhyolite flow"
+664,shale-basalt
+665,"shale (10-150 m)"
+665,"rhyolite-rhyodacite tuff-rhyolite-rhyodacite flows (80-200 m)"
+665,"phyllite-quartzite (>200 m)"
+666,"mafic tuff"
+666,"pillow basalt"
+667,"rhyolite volcaniclastics and flows--dacite volcaniclastics-basalt volcaniclastics (600 m)"
+667,gabbro
+668,andesite
+669,"dacite tuff (10-20 m)"
+669,"quartzite (>30 m)"
+670,"rhyolite breccia-rhyolite flow-dacite tuff (50-100 m)"
+671,"pillow basalt (>240 m)"
+672,"rhyolite tuff-rhyodacite tuff (100m )"
+673,"rhyolite tuff"
+675,"rhyolite-andesite flows-tuffs-breccias (120 m)"
+675,"basalt flow (150 m)"
+676,"andesite pyroclastics"
+676,"andesite porphyry"
+677,"basalt volcanic sediments"
+678,"chert-andesite volcaniclastic (5-20 m)"
+678,"andesite flow (>30 m)"
+679,"andesite flow"
+680,"rhyolite lapilli tuff-carbonaceous shale (0-80 m)"
+680,"rhyolite volcaniclastics-breccia (>100 m)"
+682,"mafic volcanic rock"
+683,"rhyolite tuff"
+684,"rhyolite agglomerate-rhyolite tuff"
+684,andesite-trachyte
+684,graywacke-conglomerate-shale
+684,"pebble conglomerate"
+684,shale
+685,"graphitic mudstone-chert"
+685,"andesite lapilli tuff (280 m)"
+685,"basalt volcanic sediments (110 m)"
+685,"andesite pillow flows (>1700 m)"
+686,"cherty metatuff (0.3 m)"
+686,"pyritic metatuff (1.5 m)"
+686,"chlorite-biotite-garnet schist (1 m)"
+686,"felsic metatuff-quartz-mica-chlorite schist (>4 m)"
+687,"volcanic sediments"
+687,"pillow basalt"
+688,"rhyolite porphyry (500 m)"
+689,"andesite flow"
+690,"rhyodacite breccia-dacite tuff (>400 m)"
+691,"rhyolite tuff-dacite tuff-dacite breccia (0-15 m)"
+691,"rhyolite porphyry (>60 m)"
+692,"rhyolite volcaniclastics"
+692,"basalt pyroclastics"
+692,"basalt flow-tuff"
+693,"dacite flow"
+693,"rhyolite tuff"
+693,"andesite volcanic sediments"
+694,"andesite flow"
+695,"andesite porphyry (30-60 m)"
+695,"pillow andesite (6 m)"
+695,"andesite agglomerate (120-180 m)"
+695,"andesite porphyry"
+695,"andesite agglomerate"
+695,"andesite porphyry"
+695,graywacke
+696,"andesite porphyry"
+696,"andesite agglomerate"
+696,"andesite flow"
+696,graywacke
+697,"rhyolite tuff-dacite-trachyte-rhyolite agglomerate-andesite-basalt (450 m)"
+697,"dacite-trachyte-andesite-basalt flow (1200 m)"
+697,"rhyolite lapilli tuff (150 m)"
+697,"rhyodacite (>150 m)"
+699,"rhyolite tuff"
+699,"mafic flows-mafic tuff"
+700,"rhyolite porphyry"
+700,"rhyolite tuff"
+700,rhyolite
+701,"rhyolite agglomerate"
+702,"mafic volcanic rock"
+703,"rhyolite volcanic sediments"
+703,"andesite volcanic sediments"
+704,"rhyolite tuff"
+705,"rhyolite tuff"
+705,"andesite flow"
+705,"basalt flow"
+706,argillite
+706,"andesite tuff"
+707,"rhyolite tuff"
+707,shale
+707,
+708,"sediments-fragmental rhyolite-dacite (600 m)"
+709,"rhyolite flow"
+709,"andesite flow"
+709,graywacke
+709,"pebble conglomerate"
+709,shale
+710,"rhyolite tuff"
+712,shale
+712,rhyodacite
+712,shale
+713,"quartz keratophyre tuff"
+714,"andesite flow"
+715,"dacite-andesite tuff (60 m)"
+715,"dacite-andesite tuff (20 m)"
+715,"rhyolite-dacite tuff (120 m)"
+715,"andesite-dacite tuff (>30 m)"
+716,"ferruginous chert"
+716,"rhyolite breccia"
+717,"andesite flow"
+718,"rhyolite-dacite porphyry (3-150 m)"
+718,"andesite breccia (30-350 m)"
+718,"andesite flow (>500 m)"
+719,basalt
+720,"pillow basalt dikes"
+720,gabbro
+721,"andesite breccia (>50 m)"
+722,"rhyolite tuff (50-80 m)"
+722,gabbro
+723,"rhyolite tuff (35 m)"
+724,"basalt flow"
+724,"andesite flow"
+725,"mudstone (0-10 m)"
+725,"lapilli tuff ( 25-70 m)"
+725,"dacite flow (50+ m)"
+725,"basalt flow"
+725,"andesite tuff-sandstone"
+726,"quartz keratophyre tuff"
+727,"rhyolite pyroclastics- rhyolite flow- chert (200 m)"
+727,rhyolite-chert-shale
+728,"basalt flow"
+729,"rhyolite crystal tuff"
+729,"dacite flow"
+729,"basalt flow (60 m)"
+729,"rhyolite tuff"
+729,"pillow basalt (300 m)"
+729,"pillow basalt (90 m)"
+729,rhyolite-dacite
+729,basalt
+730,"rhyolite tuff"
+730,shale
+731,"quartz keratophyre"
+733,"rhyolite volcanic sediments"
+733,"rhyolite volcaniclastics"
+733,
+734,"quartz keratophyre tuff"
+734,"pillow basalt"
+735,"graywacke-chert (100 m)"
+735,"basalt flow (0-100 m)"
+735,gabbro
+735,serpentinite-pyroxenite-dunite
+736,rhyodacite
+736,basalt
+737,"andesite tuff"
+737,"andesite breccia"
+738,"andesite tuff (120 m)"
+738,"shale-mudstone (180 m)"
+739,"mafic volcanic rock"
+740,chert
+740,"phyllite (basalt)"
+740,"basaltic sediments"
+741,basalt
+742,"basalt tuff (100 m)"
+743,andesite
+744,pyroclastics
+744,gabbro
+744,serpentinite
+745,"siltstone (150 m)"
+745,"quartz-feldspar porphyry (150 m)"
+745,"rhyolite crystal tuff-dacite breccia (70 m)"
+745,"argillite (>50 m)"
+746,"andesite flow"
+746,"dacite flow"
+746,"andesite flow"
+747,"rhyolite tuff-tuff breccia-rhyolite dome-mudstone (200 m)"
+747,"rhyolite flow-mudstone (250 m)"
+747,"mudstone-basalt flow (200 m)"
+747,andesite-tuff-sandstone
+747,sediments-chert
+748,"rhyolite tuff breccia-rhyolite flow (40 m)"
+748,"sandstone-andesite-basalt tuff (>25 m)"
+749,"rhyolite breccia tuff"
+749,"rhyolite pumice tuff"
+749,"rhyolite tuff"
+750,"pillow lava"
+751,dacite
+752,"rhyodacite tuff (>100 m)"
+753,argillite
+753,"rhyolite porphyry"
+753,"rhyolite crystal tuff-dacite breccia-tuff (3000 m)"
+753,graywacke-sandstone-shale
+753,andesite-spilite
+754,argillite
+754,"rhyolite porphyry"
+755,argillite
+755,"rhyolite porphyry"
+756,"rhyolite volcaniclastics"
+756,basalt
+757,"rhyolite tuff (20 m)"
+757,"rhyolite flow (20 m)"
+758,"rhyolite flow (80 m)"
+758,"spilite (100 m)"
+758,shale
+759,"rhyolite volcaniclastics"
+759,basalt
+760,"pillow basalt-basalt tuff-siltstone-mudstone"
+760,argillite
+761,"dacite pyroclastics"
+762,"quartz sericite schist (2-10 m)"
+762,"chlorite schist (40 m)"
+762,"quartz sericite schist (>20 m)"
+763,"metabasalt (>100 m)"
+763,"chert (3 m)"
+763,"metabasalt (90 m)"
+764,"rhyolite tuff"
+765,"rhyolite tuff-agglomerate-rhyolite breccia- rhyolite porphyry (300 m)"
+765,"rhyolite (350 m)"
+766,"rhyolite tuff (30 m)"
+766,"rhyolite porphyry (15-30 m)"
+766,"syenite porphyry (120 m)"
+766,"rhyolite porphyry (30 m)"
+766,"syenite porphyry (270 m)"
+766,porphyry-tuff
+767,"pillow basalt-hyaloclastite-mafic tuff (100 m)"
+767,"diabase-gabbro-peridotite (serpentine) (100-400 m)"
+767,"schistose quartzite-graywacke (500 m)"
+768,"rhyolite tuff"
+769,"rhyolite debris flow (8 m)"
+769,"andesite (15 m)"
+769,"rhyolite tuff-dacite tuff (>120 m)"
+770,"rhyolite tuff (100 m)"
+770,"andesite tuff (>150 m)"
+771,"rhyolite porphyry"
+771,"rhyolite tuff"
+771,rhyolite
+772,"rhyodacite pyroclastics"
+772,dacite
+773,"rhyolite tuff"
+773,"rhyolite porphyry"
+773,"andesite flow"
+774,"rhyolite agglomerate breccia"
+775,"dacite pyroclastics-dacite flow"
+775,"sandstone-conglomerate-andesite-pyroclastics (300 m)"
+775,"mudstone-sandstone-conglomerate-rhyolite-dacite-pyroclastics (400 m)"
+775,granite-andesite-rhyolite
+777,"rhyolite tuff"
+777,"chlorite-biotite-cordierite schist"
+778,jasper
+778,"rhyolite pyroclastics-tuff breccia"
+778,"rhyolite stocks"
+779,"basalt tuff"
+779,"quartz keratophyre tuff"
+780,"welded rhyolite tuff-andesite flows"
+780,agglomerate
+780,dacite
+781,"hornblende granite gneiss (felsic volcanic rock )"
+782,"black schist (0-30 m)"
+782,"quartz rhyolite porphyry-rhyolite tuff (>500 m)"
+783,"rhyolite volcaniclastics"
+783,"basalt flow"
+784,"rhyolite flow (300 m)"
+784,"rhyolite flow (400 m)"
+785,"chlorite schist (0-20 m)"
+785,"hyaloclastites-albitite (0-10 m)"
+785,"pillow basalt flow(>20 m)"
+786,"rhyolite tuff"
+787,rhyolite
+788,dacite
+789,"rhyolite agglomerate (20 m)"
+789,"dacite flow"
+789,"basalt flows"
+790,"rhyolite tuff breccia (50 m)"
+790,"rhyolite flow (>50 m)"
+791,"quartz keratophyre tuff"
+792,"pillow basalt"
+793,"quartz keratophyre tuff"
+794,"rhyolite breccia"
+795,"rhyolite tuff-slate-phyllite-quartz arenite (20 m)"
+795,"graywacke (60 m)"
+796,"rhyolite porphyry"
+796,"rhyolite tuff"
+796,rhyolite
+797,"andesite tuff"
+797,serpentine
+797,"andesite tuff-flows"
+797,"rhyolite flows-tuff"
+797,sediments
+798,"andesite tuff"
+799,"rhyolite tuff-rhyolite flows-rhyolite breccia (280 m)"
+799,"komatiite-carbonate-talc rock-peridotite-gabbro (>500 m)"
+800,"basalt flows-rhyolite pyroclastics"
+800,sediments-conglomerates
+801,"keratophyre tuff"
+802,"quartz keratophyre"
+803,"rhyodacite tuff (200 m)"
+803,"andesite flow-pyroclastics (600 m)"
+803,"andesite porphyry (600 m)"
+803,"diabase-spilite-keratophyre (>500 m)"
+804,"rhyolite-rhyodacite tuff"
+804,"rhyolite flow"
+804,"basalt flow"
+805,"pillow basalt"
+806,"pillow basalt"
+807,"rhyodacite volcanic breccia"
+808,"rhyolite tuff breccia-rhyolite flow (170 m)"
+808,"rhyolite flow-tuff (100 m)"
+808,"sandstone-conglomerate (50-150 m)"
+809,"dacitic tuff breccia-dacitic lava dome (>100 m)"
+810,"dacite pyroclastics (>40 m)"
+811,"keratophyre tuff"
+812,"dacite tuff-mudstone"
+812,"mudstone (50-200 m)"
+812,conglomerate
+812,"shale-basalt tuff"
+813,"dacite tuff-mudstone"
+813,"mudstone (50-200 m)"
+813,conglomerate
+813,"shale-basalt tuff"
+814,"dacite tuff-dacite-mudstone-dolerite (>125 m)"
+815,"basalt breccia"
+815,"pillow basalt"
+816,"basalt breccia"
+816,"pillow basalt"
+817,"rhyolite sandy tuff"
+818,"sericite schist-felsic tuff (22 m)"
+818,"porphyritic rhyolite (25 m)"
+819,"dacite tuff (10 m)"
+819,"diabase sill (50 m)"
+819,"dacite tuff (>160 m)"
+820,"rhyodacite tuff (>950 m)"
+820,spilite-tuff-agglomerate
+821,"pillow basalt"
+822,rhyodacite
+822,shale
+823,"rhyolite tuff"
+824,"black shale-quartz keratophyre tuff (>200 m)"
+825,"graphitic shale (10 m)"
+825,"rhyodacite flow-tuff breccia (>150 m)"
+826,"rhyodacite tuff (200 m)"
+826,"andesite flows-tuff (400 m)"
+826,"andesite porphyry (800 m)"
+826,"diabase-spilite-keratophyre (>250 m)"
+827,"rhyolite cherty tuff-rhyolite breccia (150 m)"
+827,"andesite flow"
+827,"rhyolite (500 m)"
+827,"andesite (250 m)"
+827,"rhyolite (250 m)"
+827,"andesite (250 m)"
+828,"quartz keratophyre tuff"
+829,"quartz keratophyre tuff"
+829,"dacite tuff-dacite flows"
+830,"quartz keratophyre tuff"
+830,"dacite tuff-dacite flows"
+831,andesite
+831,"andesitic basalt"
+832,"pillow basalt"
+832,"diabase dikes"
+832,gabbro
+832,peridotite
+832,serpentine
+833,"rhyolite cherty tuff"
+834,"quartz keratophyre (10 m)"
+834,"quartz keratophyre tuff (600 m)"
+835,basalt
+836,"basalt flow"
+836,"diabase dikes"
+836,gabbro
+837,andesite-trachyte
+837,graywacke-sandstone-shale-conglomerate
+837,"pebble conglomerate"
+837,shale
+838,"pillow basalt-chert"
+838,"diabase dikes"
+839,"pillow basalt-basalt tuff-volcaniclastics"
+839,gabbro
+840,shale
+840,"rhyolite  tuff"
+841,"pillow basalt-chert (>40 m)"
+842,rhyolite
+843,"carbonaceous shale-tuffaceous chert-limestone (10 m)"
+843,"tuff-slate (10-25 m)"
+843,"keratophyre tuff (10-30 m)"
+843,"slate-quartzite (>100 m)"
+844,"rhyolite tuff"
+844,"andesite flow"
+845,"rhyolite flow"
+846,"rhyolite crystal tuff"
+846,dacite
+846,basalt
+846,"rhyolite tuff"
+846,basalt
+846,dacite
+846,basalt
+847,"rhyolite tuff (0-10 m)"
+847,"cherty rhyolite tuff-agglomerate-graphitic shale (50 m)"
+847,"rhyolite agglomerates-breccias (>20 m)"
+848,andesite
+849,"dacite tuff-diabase sills  (>100 m)"
+850,"felsic volcanics"
+851,basalt
+853,"rhyolite porphyry flow-tuff (270 m)"
+854,"andesite breccia-tuffaceous sediments"
+855,"andesite-basalt flows-agglomerate-tuff (>300 m)"
+856,"rhyolite tuff breccia"
+856,"dacite flow"
+857,"pillow basalt"
+858,"basalt lapilli tuff (1800-2400 m)"
+858,"rhyolite (60 m)"
+858,"lapilli tuff"
+858,"andesite flow"
+859,"vitroclastic rhyolite (80 m)"
+859,"andesite flow (117 m)"
+859,"pillow andesite (30 m)"
+859,"andesite pyroclastics (5 m)"
+860,"pillow basalt"
+861,"pillow basalt-dacite tuff"
+862,"rhyolite tuff-dacite breccia-tuff"
+862,sandstone-graywacke-shale
+862,andesite-spilite
+863,"rhyolite tuff"
+863,"rhyolite porphyry"
+864,"rhyolite agglomerate"
+864,"rhyolite tuff"
+864,"rhyolite agglomerate"
+864,"andesite flow-tuff"
+864,"rhyolite flow"
+865,"quartz mica schist"
+865,basalt
+866,"pillow andesite (0-60 m)"
+866,"tuff (0-0.3 m)"
+866,"rhyolite flow-flow breccia (>900 m)"
+867,"rhyolite flows (160 m)"
+867,"andesite pyroclastics-rhyolite pyroclastics (20 m)"
+867,"spherulitic rhyolite flow (120 m)"
+867,"andesite flows (120 m)"
+867,"rhyolite flows (>100 m)"
+869,"rhyolite tuff"
+869,shale
+869,"rhyolite tuff"
+870,"felsic volcanic rock"
+871,"basalt flow-andesite flow-tuff"
+872,"rhyolite flow"
+873,"rhyolite fragmental (200 m)"
+873,"rhyodacite flows-tuff"
+873,"andesite flow-tuffs-dacite flows-tuffs"
+874,"rhyolite flow (15 m)"
+874,"andesite-basalt flows (>90 m)"
+875,keratophyre
+876,"basalt (5-15 m)"
+876,"graywacke (4-5 m)"
+876,"basalt (4 m)"
+876,"graywacke (5 m)"
+876,"basalt (10 m)"
+876,graywacke
+877,"rhyolite flow-chert"
+877,andesite
+877,graywacke-sandstone-conglomerate
+878,"rhyolite tuff-rhyolite quartz porphyry-siltstone (1500 m)"
+879,"basalt flows-jasper-andesite flows"
+880,"rhyolite crystal lithic tuff-rhyolite breccia-andesite breccia (50 m)"
+881,"rhyolite quartz porphyry"
+881,chert
+881,limestone
+881,"rhyolite crystal tuff"
+882,"basalt flow-cherty sediments-shale"
+883,"dacite tuff-breccia-andesite flows-instrusives-siltstone"
+883,"quartz keratophyre-rhyolite tuff-siltstone"
+884,"rhyolite tuff (30 m)"
+884,"siltstone-graywacke (210 m)"
+885,"rhyolite flow"
+885,"andesite breccia"
+885,basalt
+886,"andesite tuff (120 m)"
+886,"argillite (30 m)"
+886,"andesite tuff (15 m)"
+886,serpentine
+887,"keratophyre-quartz keratophyre tuff-breccia"
+887,"dacite flows-tuff"
+888,"rhyolite tuff-dacite tuff-breccias"
+888,graywacke-shale
+889,rhyolite
+890,agglomerate-tuff
+890,rhyolite
+890,"gabbro plug"
+891,"andesite tuff (25 m)"
+891,"rhyolite tuff (>450 m)"
+892,"rhyolite tuff-dacite breccia-tuff"
+892,sandstone-graywacke-shale
+892,andesite
+893,"basalt tuff-sediments (2500-3000 m)"
+894,"chert-volcaniclastics (3 m)"
+894,"rhyolite (60 m)"
+894,"tuff (60 m)"
+894,"rhyolite (60 m)"
+894,"tuff (75 m)"
+894,"rhyolite (30 m)"
+894,"tonalite (>20 m)"
+895,"rhyolite tuff (120 m)"
+895,"bedded tuff (30-50 m)"
+895,"rhyolite flows (229 m)"
+895,"rhyolite agglomerate (23 m)"
+895,"rhyolite flows (570 m)"
+895,"rhyolite agglomerate (15 m)"
+895,"rhyolite flows (45-60 m)"
+895,"dacite (30 m)"
+895,"rhyolite (12 m)"
+895,"andesite (45 m)"
+895,"rhyolite (15 m)"
+895,andesite
+896,"rhyolite tuff breccia-chert"
+897,"pillow basalt flow breccia-tuff"
+899,"basalt breccia"
+900,"limestone breccia (15 m)"
+900,"rhyolite lapilli tuff (150 m)"
+901,"pillow basalt"
+901,gabbro
+902,"rhyolite flow (200 m)"
+902,"andesite flow (150 m)"
+902,"rhyolite flow (600 m)"
+902,"andesite (350 m)"
+902,"rhyolite (300 m)"
+902,"andesite (250 m)"
+903,"calcareous feldspar rock (0-5 m)"
+903,"quartzite-biotite schist (5-15 m)"
+903,"calcareous hornblende schist (1-20 m)"
+903,"mica-quartz schist (pelite)"
+904,andesite
+905,"rhyolite flow (80 m)"
+905,"basalt flow or gabbro (50 m)"
+905,"rhyolite (>20 m)"
+906,"mafic volcanic rock"
+907,"rhyolite tuff"
+907,"rhyolite flow"
+908,"rhyolite tuff"
+909,"rhyolite sandy tuff-rhyolite flow-gypsum (100 m)"
+910,"graphitic shale (10 m)"
+910,"quartz keratophyre porphyry-quartz porphyry tuff (700 m)"
+910,"agglomerate-volcanic breccia (110 m)"
+910,"graphite phyllite (10 m)"
+910,"agglomerate-volcanic breccia (20 m)"
+910,"quartz porphyry (10 m)"
+910,"graphite phyllite (10 m)"
+910,"quartz porphyry tuff (10 m)"
+910,"graphite phyllite (10 m)"
+910,"quartz porphyry tuff (300 m)"
+910,"quartz porphyry (>600 m)"
+911,"pillow basalt"
+911,"diabase dikes"
+911,gabbro
+911,serpentinite
+912,"graphitic argillite"
+912,"rhyolite tuff- dacite breccia-tuff"
+912,sandstone-graywacke-shale
+912,andesite
+913,"rhyolite tuff"
+913,"rhyolite porphyry"
+913,"rhyolite tuff"
+914,"silicified shale-rhyolite volcaniclastics-chert (25 m)"
+914,"rhyolite flows-tuffs-breccias (250 m)"
+914,"shale (25 m)"
+915,serpentine
+915,trondhjemite
+916,"intermediate volcanics"
+917,"quartz keratophyre"
+918,rhyolite
+918,andesite-dacite-diabase
+919,"andesite tuff"
+919,"dacite flow"
+919,"dacite tuff"
+920,"rhyolite tuff-rhyolite porphyry (270 m)"
+920,"andesite lapilli tuff-agglomerate (240 m)"
+920,"pillow basalt (120 m)"
+920,"rhyolite (>120 m)"
+921,"rhyolite flows-breccia (12 m)"
+922,"pillow basalt"
+922,diabase
+923,"rhyolite tuff"
+923,"rhyolite porphyry"
+924,"porphyritic rhyodacite flows-hyaloclastite-tuff (20 m)"
+924,"rhyolite-rhyodacite flows (>30 m)"
+924,basalt
+925,"rhyolite flow"
+925,"pillow basalt"
+926,"rhyolite tuff"
+926,andesite
+927,dacite
+928,"pillow basalt"
+929,"rhyolite breccia-tuff-porphyry (300 m)"
+929,"pillow basalt"
+930,"rhyolite flow"
+931,rhyolite-dacite-basalt
+932,andesite
+933,"basalt (10 m)"
+933,"argillaceous sediment (5 m)"
+933,"basalt (4 m)"
+933,"hyaloclastite (8 m)"
+933,"argillaceous sediment (1 m)"
+933,"komatiite flows (40 m)"
+933,"argillaceous sediment (10 m)"
+933,"hyaloclastite (12 m)"
+933,"komatiite flows (78 m)"
+933,"basalt (58 m)"
+933,"argillaceous sediment (1 m)"
+933,"hyaloclastite (10 m)"
+933,"basalt (2 m)"
+933,"hyaloclastite (25 m)"
+933,"basalt (2 m)"
+933,"komatiite flows (3 m)"
+933,"basalt (2 m)"
+933,"hyaloclastite (2 m)"
+933,"basalt (2 m)"
+933,"argillaceous sediment (2 m)"
+933,"hyaloclastite (37 m)"
+933,"komatiite flows (>280 m)"
+934,"rhyolite flow (15 m)"
+934,"rhyolite breccia (270 m)"
+934,"andesite-basalt flow-breccia (>70 m)"
+935,"rhyolite tuff (25-50 m)"
+935,"rhyolite (100 m)"
+935,"basalt (50 m)"
+936,"chlorite schist (quartz dacite tuff) (7 m)"
+936,"micaceous quartzite (clastic sediments) (12 m)"
+936,"mafic phyllite (mafic tuff) (12 m)"
+936,"micaceous quartzite (clastic sediments) (12 m)"
+936,"mafic phyllite (mafic tuff) (12 m)"
+936,"micaceous quartzite (clastic sediments) (450 m)"
+936,"metasandstone (40 m)"
+936,"sericitic phyllite (carbonaceous shale) (>200 m)"
+937,"andesite crystal tuff-agglomerate-flow-breccia"
+937,"sandstone-siltstone-black shale-dacite flow (>30 m)"
+938,"andesite-basalt flows"
+938,"rhyolite-dacite-andesite flows-tuffs"
+938,andesite-basalt
+939,gabbro
+939,serpentine-harzburgite-dunite
+940,"rhyolite tuff (0-5 m)"
+940,"rhyolite flow (20 m)"
+940,"pillow basalt-basalt flow (20-30 m)"
+941,rhyodacite
+941,"pillow andesite"
+942,"calcareous breccia"
+942,conglomerate
+942,"rhyolite quartz porphyry flows-tuff"
+943,"rhyolite tuff (100 m)"
+943,"basalt flows"
+944,andesite
+945,"quartz keratophyre tuff"
+945,"dacite tuff"
+946,"quartz keratophyre tuff"
+946,"dacite tuff"
+946,"black shale"
+947,"rhyolite crystal lapilli tuff (15-100 m)"
+947,"rhyolite tuff (550 m)"
+947,"shale-tuffaceous siltstone"
+948,"andesite tuff-pillow andesite"
+949,"basalt-rhyolite tuff-flows"
+950,"pillow andesite"
+950,"diabase dikes"
+951,"quartz keratophyre agglomerate-shale-limestone"
+951,"quartz keratophyre tuff"
+952,"rhyolite tuff"
+952,"pillow basalt"
+953,"rhyolite porphyry (90 m)"
+953,"rhyolite tuff (20 m)"
+953,"tuffaceous sandstone (>30 m)"
+954,"rhyolite tuff-dacite tuff-breccia"
+954,sandstone-graywacke-shale
+954,andesite
+955,"rhyolite tuff"
+955,"basalt flows-tuff"
+956,"basalt flow"
+956,"quartz keratophyre"
+956,"basalt flow"
+956,"quartz keratophyre"
+956,"basalt flow"
+956,"quartz keratophyre"
+956,"basalt flow"
+957,"basalt tuff"
+957,"basalt flows-tuff"
+958,"quartz keratophyre"
+959,"quartz keratophyre"
+960,argillite
+961,"quartz keratophyre tuff"
+961,"dacite tuff"
+962,"pillow basalt (>10 m)"
+962,"diabase dikes"
+962,gabbro
+963,"basaltic andesite volcaniclastics-breccia (150 m)"
+963,"rhyolite volcaniclastics-rhyolite breccia-andesite volcaniclastics-andesite breccia-agglomerate-andesite flows-sediments (220 m)"
+963,"basalt-pillow basalt (350 m)"
+964,graywacke
+964,"basalt flow"
+964,sediments
+964,conglomerate
+965,"basalt tuff"
+965,"quartz keratophyre tuff"
+966,"quartz keratophyre"
+966,spilite
+967,"rhyolite tuff-flows-breccia (200 m)"
+968,"diabase (60 m)"
+968,shale
+968,sandstone
+969,shale
+969,rhyodacite
+970,dacite
+971,"rhyolite agglomerate"
+972,"rhyolite tuff"
+972,"rhyolite flow"
+973,"rhyolite porphyry-dacite"
+974,"rhyolite tuff"
+975,"rhyolite tuff"
+975,"andesite volcaniclastics"
+975,"andesite flow"
+976,"andesite flow-tuff-agglomerate"
+976,"rhyolite-basalt flow-tuff-agglomerate"
+977,"pillow basalt"
+978,"rhyolite flow"
+978,"rhyolite porphyry"
+978,"rhyolite tuff"
+979,chert
+979,andesite
+980,"quartz keratophyre"
+981,"pillow basalt"
+981,diabase
+983,graywacke
+983,"pillow basalt"
+984,"quartz keratophyre agglomerate"
+984,"pillow andesite"
+984,"pillow basalt"
+985,"pillow olivine basalt (290 m)"
+985,"pillow basalt (91 m)"
+985,"pillow basalt-basalt dikes (366 m)"
+986,"rhyolite tuff"
+986,"rhyolite flow"
+986,"andesite flow"
+987,shale-jasper
+987,"rhyolite tuff"
+987,shale-basalt
+988,"rhyolite tuff-andesite volcaniclastics"
+988,"andesite-rhyolite volcaniclastics and flows (600 m)"
+988,gabbro
+989,"rhyolite breccia"
+989,"rhyolite flow"
+989,"andesite flow"
+991,"rhyolite tuff (36 m)"
+991,"andesite porphyry (9 m)"
+991,"rhyolite tuff (9 m)"
+991,"andesite porphyry (21 m)"
+991,"rhyolite tuff (21 m)"
+991,"andesite porphyry (27 m)"
+992,rhyolite
+992,"basalt flow-basalt tuff"
+993,"staurolite-garnet gneiss (rhyolite-basalt) (30-106 m)"
+993,"chlorite schist (argillite-graywacke)(45 m)"
+993,"staurolite-garnet gneiss (rhyolite-basalt) (30 m)"
+993,"chlorite schist (argillite-graywacke)(30 m)"
+993,"staurolite-garnet gneiss (rhyolite-basalt) (30-50 m)"
+993,"chlorite schist (argillite-graywacke)(10 m)"
+993,"staurolite-garnet gneiss (rhyolite-basalt) (90 m)"
+993,"chlorite garnet schist (45 m)"
+993,"quartz garnet schist"
+994,"quartz keratophyre (10 m)"
+994,"quartz keratophyre tuff-pelitic sediments (600 m)"
+994,tuff-gabbro
+995,"siltstone-rhyolite tuff"
+995,"rhyolite flows-tuff"
+995,"basalt flows"
+996,"rhyolite flow (38 m)"
+996,"andesite flow-rhyolite flow (30 m)"
+996,"rhyolite flow (>45 m)"
+997,"basalt tuff-flows"
+998,"rhyolite tuff"
+998,gabbro
+999,"rhyolite porphyry"
+999,"rhyolite tuff"
+999,"basalt flows-lapilli tuff-debris flow"
+1000,"rhyolite porphyry"
+1000,"graywacke-black graphitic shale"
+1001,"hyaloclastic dacite-dacite breccia (27 m)"
+1002,andesite
+1002,granite
+1003,"hornblende basalt"
+1005,rhyolite
+1006,"rhyolite porphyry"
+1006,"rhyolite tuff-breccia (90 m)"
+1006,"rhyolite flow-tuff"
+1007,"pillow basalt-basalt dikes"
+1008,"rhyodacite pyroclastics"
+1009,"rhyolite pumice tuff-mudstone (300 m)"
+1009,"rhyolite flow (100 m)"
+1009,"basalt flows-mudstone (400 m)"
+1009,sandstone-shale-chert
+1011,"dacite tuff"
+1012,"dacite tuff"
+1013,"andesite tuff (0.6 m)"
+1013,"rhyolite breccia (7.6 m)"
+1013,"rhyolite (19.5 m)"
+1013,"andesite (12.4 m )"
+1013,"diabase (0.9 m)"
+1013,"rhyolite (0.9 m)"
+1013,"diabase (0.6 m)"
+1013,"rhyolite (3 m)"
+1013,"diabase (0.6 m)"
+1013,"rhyolite (0.3 m)"
+1014,"rhyolite tuff (50 m)"
+1014,"rhyolite flows (>60 m)"
+1014,"rhyolite tuff (>30 m)"
+1015,"andesite tuff-dacite tuff"
+1015,sediments
+1016,"dacite tuff-siltstone"
+1016,diorite
+1017,"andesite flow"
+1017,periodotite
+1018,"basalt flows (50-75 m)"
+1018,"dolerite (40 m)"
+1018,"chert-argillite-black shale (10 m)"
+1018,"dolerite or basalt (100 m)"
+1020,"dacite lapilli tuff-dacite breccia (150 m)"
+1020,"dacite-rhyodacite tuff-flows (30 m)"
+1020,"graywacke-siltstone (300 m)"
+1020,"sandstone (90 m)"
+1021,"pillow basalt-agglomerate"
+1022,"quartz keratophyre"
+1024,"gabbro (53 m)"
+1024,"tuff (>8 m)"
+1025,"rhyolite agglomerate-flow"
+1025,"dacite flow"
+1025,"siltstone-graywacke-pebble conglomerate-ferruginous chert"
+1026,"basalt flow"
+1027,graywacke-argillite
+1027,"basalt flows-basalt tuff-basalt breccia"
+1028,"rhyolite tuff breccia-andesite breccia-black mudstone-basalt-andesite-basalt tuff breccia (500-600 m)"
+1029,"rhyolite tuff breccia-andesite breccia-black mudstone-basalt-andesite-basalt tuff breccia (500-600 m)"
+1030,"rhyolite breccia"
+1030,"rhyolite flow"
+1031,"rhyolite tuff"
+1031,"rhyolite flow"
+1032,"rhyolite tuff breccia"
+1032,"rhyolite flow"
+1033,"rhyolite crystal tuff (>25 m)"
+1034,"rhyolite breccia (2-80 m)"
+1034,"basalt-andesite-sandstone-argillite-limestone (>350 m)"
+1035,"dacite tuff-agglomerate-breccia (>120 m)"
+1036,"pillow basalt breccia (20 m)"
+1036,"basalt (25 m)"
+1036,"serpentine (150 m)"
+1036,"basalt (250 m)"
+1036,"serpentine (>150 m)"
+1037,"rhyolite volcaniclastics"
+1037,basalt
+1038,"rhyolite tuff-flows (1000 m)"
+1038,"rhyodacite-dacite tuff-flows (1600 m)"
+1038,"pillow andesite-basalt (1000 m)"
+1039,"keratophyre tuff"
+1040,"pumice sediments-rhyolite pumice tuff"
+1040,"pumice breccia-dacite flows (50-200 m)"
+1040,"dacite flows-breccia (>250 m)"
+1041,"basalt flow"
+1041,"basalt tuff-graywacke-limestone"
+1042,"basalt flows-tuff"
+1042,"sandstone (30-50 m)"
+1042,"quartz keratophyre-basalt"
+1042,limestone
+1043,"rhyolite tuff"
+1043,"andesite fragmentals-andesite tuff-volcaniclastics"
+1044,"rhyolite breccia-dacite flow-breccia (400 m)"
+1044,"andesite flow (100 m)"
+1044,"rhyolite (500 m)"
+1044,"andesite (300 m)"
+1044,"rhyolite (250 m)"
+1044,"andesite (350 m)"
+1045,argillite
+1045,"andesite tuff"
+1046,"basalt tuff (40 m)"
+1046,"basalt (>10 m)"
+1047,"basalt tuff"
+1047,"basalt flow"
+1049,"rhyolite flow (300 m)"
+1049,"andesite flow (100 m)"
+1049,"rhyolite flow (500 m)"
+1049,"andesite (350 m)"
+1049,"rhyolite (300 m)"
+1049,"andesite (300 m)"
+1051,"graphitic argillite"
+1051,"rhyolite tuff-dacite breccia-tuff"
+1051,sandstone-graywacke
+1051,andesite
+1052,"andesite tuff (hornblende hornfels)"
+1053,"diabase tuff (10 m)"
+1053,"diabase breccia"
+1053,diabase
+1053,"serpentinite (>20 m)"
+1054,"rhyolite tuff-breecia"
+1055,"rhyolite volcanic sediments"
+1055,"rhyolite volcaniclastics"
+1056,"pillow basalt"
+1056,"diabase dikes"
+1056,gabbro
+1057,shale
+1057,"rhyolite tuff-breccia"
+1058,"graphitic mudstone-chert"
+1058,"andesite lapilli tuff (250 m)"
+1058,"andesitic-basaltic sediments (110 m)"
+1058,"andesite flows (>1700 m)"
+1059,"amphibolite (basalt)"
+1060,"rhyolite tuff breccia"
+1060,"dacite flow"
+1061,"iron formation (ferruginous chert) (15 m)"
+1061,"biotite gneiss (argillaceous sandstone)-biotite-quartz-feldspar gneiss (rhyolite tuff)-quartz-feldspar gneiss (rhyolite)(3-150 m)"
+1061,
+1062,andesite
+1062,sediments
+1063,"basalt tuff-basalt flows-argillite-limestone (200 m)"
+1064,"tuffaceous shale (10 m)"
+1064,"rhyolite tuff-black shale-dolerite sill (100 m)"
+1064,shale-siltstone-limestone-conglomerate-sandstone
+1065,"dacite welded ash flow tuff-breccia-chert (1000 m)"
+1065,"basalt flows-rhyolite dome-gabbro"
+1066,"dacite flow"
+1067,"rhyolite flow"
+1068,"pillow basalt-tuff"
+1068,"diabase dikes"
+1068,gabbro
+1069,"andesite tuff (>100 m)"
+1069,"andesite flow"
+1069,sandstone-mudstone
+1069,conglomerate
+1070,"andesite tuff (>100 m)"
+1070,"andesite flow"
+1070,sandstone-mudstone
+1070,conglomerate
+1071,basalt
+1072,andesite
+1072,sediments
+1073,"shale (20 m)"
+1073,"agglomerate (120 m)"
+1073,"andesite tuff-flows (80 m)"
+1073,"shale (20 m)"
+1074,sandstone-shale
+1074,"andesite tuff"
+1074,shale-sandstone
+1075,"dacite flow-breccia (10-20 m)"
+1075,"dacite dome (200+ m)"
+1076,"black shale-chert"
+1076,"pillow basalt"
+1077,"black shale-chert"
+1077,"pillow basalt"
+1078,"black schist (20-80 m)"
+1078,"greenschist (50-80 m)"
+1078,"piedmontite-quartz schist (10 m)"
+1078,"greenschist (50-80 m)"
+1078,"black schist (20 m)"
+1078,"greenschist (150-220 m)"
+1078,"black schist (80 m)"
+1079,"mafic tuff (50 m)"
+1079,"chert (25 m)"
+1079,"mafic tuff (>25 m)"
+1085,"greenschist (100 m)"
+1085,"black schist-phyllite-limestone (40-300 m)"
+1085,"greenschist (70-150 m)"
+1085,"black schist (100 m)"
+1085,"quartz schist (150 m)"
+1085,"greenschist (70-170 m)"
+1087,"biotite schist-greenschist (1500 m)"
+1087,diabase
+1094,argillite
+1101,greenschist
+1102,"greenschist-black schist-sandy schist"
+1105,"greenschist (basalt flow and tuff)  (1-30 m)"
+1105,"diabase-gabbro (400 m)"
+1110,"basic schist (100 m). pelitic schist (400 m)"
+1110,"quartzose schist (50 m)"
+1110,"pelitic schist-psammitic schist (1000 m)"
+1110,"basic schist (100 m)"
+1110,"pelitic schist (250 m)"
+1110,"basic schist (100 m)"
+1110,"pelitic schist (500 m)"
+1112,"diabase (50 m)"
+1112,"basalt (30 m)"
+1112,slate
+1114,"greenschist-quartz schist"
+1114,"black schist-sandy schist"
+1115,"quartz schist (2 m)"
+1115,"pelitic schist (100 m)"
+1115,"sericite-albite-quartz schist (0-5 m)"
+1115,"pelitic schist (10 m)"
+1115,"basic schist (50 m)"
+1115,"pelitic schist (50 m)"
+1115,"basic schist (10 m)"
+1115,"pelitic schist (200 m)"
+1115,"basic schist (10m)"
+1115,"pelitic schist (350 m)"
+1115,"quartzose schist (200 m)"
+1115,"pelitic schist (150 m)"
+1115,"quartzose schist (150 m)"
+1115,"pelitic schist (140 m)"
+1115,"basic schist (200 m)"
+1115,"pelitic schist (150 m)"
+1115,"quartzose schist (90 m)"
+1115,"basic schist (30 m)"
+1115,"pelitic schist (370 m)"
+1115,"quartzose schist (400 m)"
+1115,"pelitic schist (200 m)"
+1115,"quartzose schist (+200 m)"
+1118,"diorite-quartz diorite-diabase (200 m)"
+1118,slate
+1118,"rhyolite flows (0-15 m)"
+1121,"phyllite (1300 m)"
+1122,"basic schist (9 m)"
+1122,"piedmontite-quartz schist-basic schist (39 m)"
+1122,"pelitic schist (200 m)"
+1122,"basic schist"
+1123,"mica schist"
+1124,"rhyolite tuff-breccia"
+1125,"andesite flow"
+1125,agglomerate
+1125,"liparite (rhyolite)"
+1130,"mudstone-clay-silicified rock (1-15 m)"
+1130,"dacite tuff-dolerite-gypsum (>20 m)"
+1132,"felsic lava and pyroclastics"
+1133,"quartz-chlorite schist (450 m)"
+1134,"mafic schist (100 m)"
+1135,"chlorite schist-quartzite"
+1135,graywacke-pelite
+1136,"chlorite schist (mafic)-siltstone"
+1137,"chloritic semipelitic schist"
+1139,"quartz-chlorite schist"
+1140,"ash tuff-siltstone-limestone (10-40 m)"
+1140,"rhyodacite crystal tuff (200 m)"
+1140,"rhyolite and pyroclastics"
+1141,"cherty exhalite-dacite tuffaceous exhalite-epiclastics (75 m)"
+1141,"rhyolite ash-flow tuff (80 m)"
+1141,"rhyodacite ash-flow tuff (>50 m)"
+1142,"volcaniclastics (5-40 m)"
+1142,"dolerite (90-110 m)"
+1143,"pillow basalt"
+1144,"rhyodacite lapilli tuff-dacite lapilli tuff-chert-volcaniclastic-epiclastic-dacite-andesite breccia (150 m)"
+1144,"dacite lapilli tuff (100 m)"
+1144,"dacite quartz crystal lithic tuff-quartz lithic arenite-dacite lapilli tuff (60 m)"
+1144,"dacite quartz crystal lithic tuff (200 m)"
+1144,"arenite-tuff-fragmentals (>100 m)"
+1145,"quartz-eye tuff-dacite flows-tuffaceous sediments-chert-siltstone-grit (278 m)"
+1145,"dacite flows (52 m)"
+1146,"andesite flow-breccia-epiclastics (170 m)"
+1147,"dacite tuff (>150 m)"
+1148,"dacite (170 m)"
+1148,"andesite (>500 m)"
+1150,"dacite (200 m)"
+1150,"andesite-basalt (>300 m)"
+1151,"rhyolite tuff (>100 m)"
+1153,"hornblende schist (60 m)"
+1154,"chlorite schist"
+1154,"sericite schist (felsic tuff)"
+1154,"quartzite (meta-chert)"
+1154,"calcite-sericite-epidote-amphibole schist (meta-andesite)"
+1155,"hornblende gneiss (5 m)"
+1156,"quartz-mica schist-muscovite schist-plagioclase rock (5 m)"
+1156,"quartz-mica schist (5 m)"
+1157,"cherty argillite (10-20 m)"
+1157,"intermediate volcanics (10 m)"
+1157,"cherty argillite (10-20 m)"
+1158,"rhyolite-dacite tuff-black shale (100 m)"
+1158,"andesite flows-andesite tuff (>3000 m)"
+1159,dacite
+1160,"schist (20-175 m)"
+1160,"rhyolite sill"
+1161,"sericite schist-phyllite (felsic tuff) (0-10 m)"
+1161,"sericite-chlorite schist-phyllite (andesite flows and tuff)(>200 m)"
+1162,"sericite schist-phyllite (felsic tuff) (10 m)"
+1162,"phyllite (mudstone) (0-10 m)"
+1162,"sericite schist-phyllite (felsic tuff) (10 m)"
+1162,"chlorite schist-phyllite (andesite flows and tuffs) (>100 m)"
+1163,"porphyritic rhyolite (>40 m)"
+1164,"black shale-tuff (10 m)"
+1164,"rhyolite dome"
+1165,"rhyolite tuff (100 m)"
+1165,"andesite-basalt (>100 m)"
+1166,"felsic amygdaloidal flow (10 m)"
+1166,"dacite breccia (30 m)"
+1166,"dacite pebble conglomerate (30 m)"
+1166,"dacite flows-flow breccia (180 m)"
+1166,"basalt flows-flow breccias (>160 m)"
+1167,rhyolite
+1168,"basalt-andesite-rhyodacite-volcaniclastics-tuffaceous mudstone-siltstone-limestone (100-150 m)"
+1168,"volcanic mudstone-siltstone-sandstone-tuff-basalt-andesite flows-gabbro-diorite sills (> 2000 m)"
+1169,"rhyolite porphyry (hornfel)"
+1172,"mafic volcanics-tuff (>40 m)"
+1173,"dacite tuff (>40 m)"
+1174,"rhyolite lapilli tuff-fine tuff-andesite-dacite porphyry dikes (>200 m)"
+1179,basalt
+1180,"schistose limestone"
+1180,"mafic volcanics"
+1180,peridotite
+1181,"marble (>100 m)"
+1181,peridotite
+1182,"schistose limestone"
+1182,"mafic volcanics"
+1182,peridotite
+1183,"andesite tuff (>50 m)"
+1184,"andesite tuff"
+1185,"porphyritic basalt (20 m)"
+1185,"silicic schist (80 m)"
+1185,"limestone (0-120 m)"
+1185,"mylonite (20 m)"
+1185,"limestone (80 m)"
+1186,"rhyolite volcaniclastics"
+1186,"andesite tuff"
+1187,tuff
+1187,"rhyolite flows-argillite-black shale-rhyolite tuff-breccia"
+1189,"argillaceous sediments (5-10 m)"
+1189,"porphyritic rhyolite tuff (30 m)"
+1190,"mafic flows-flow breccias-tuff (120 m)"
+1190,"porphyritic rhyolite (10-30 m)"
+1190,"graphitic mudstone-siltstone- limestone (70 m)"
+1191,volcaniclastics-mudstone-chert
+1191,"rhyolite tuff"
+1191,"rhyolite breccia"
+1192,"felsic flows-felsic tuff (150 m)"
+1192,"cherty argillite-calcareous argillite (50 m)"
+1193,"fragmentals (40 m)"
+1193,"felsic flow"
+1193,"flow breccia"
+1193,"volcaniclastics (100 m)"
+1194,"biotite-quartz-schist-muscovite schist-chert-rhyolite (>30 m)"
+1195,"mafic rocks"
+1198,"garnet-biotite amphibolite"
+1198,"hornblende-plagioclase amphibolite"
+1200,"limolite-chert-agglomerate (10 m)"
+1200,"andesite porphyry (5 m)"
+1200,"graywacke-limolite (30 m)"
+1201,"sandstone (300 m)"
+1201,"hornfels (basalt) (>250 m)"
+1202,"basalt-diabase (150 m)"
+1202,"black cherty shale (200 m)"
+1202,"conglomerate-sandstone (>100 m)"
+1203,lutite-chert-graywacke-sandstone-conglomerate
+1205,dacite-andesite
+1206,dacite
+1208,rhyolite
+1209,basalt
+1212,pyroclastics
+1215,"pyrite-quartz-sericite-biotite schist (rhyolite lapilli tuff) (10 m)"
+1215,"rhyolite fragmentals (rhyolite dome) (20 m)"
+1216,"rhyolite tuff-flows (>500 m)"
+1217,"schist (20-60 m)"
+1217,"andesite (>20 m)"
+1218,"rhyolite flows-breccia (120 m)"
+1218,"basic-intermediate tuff-breccia-agglomerate (300 m)"
+1219,rhyolite
+1219,basalt
+1220,"volcanic rock"
+1220,volcaniclastics
+1221,"chlorite schist (20-40 m)"
+1221,"metapelite (60 m)"
+1221,"volcaniclastics (60 m)"
+1221,"quartz-muscovite schist (18 m)"
+1221,"metapelite (30 m)"
+1221,"metagraywacke (>200 m)"
+1222,"quartz-muscovite schist (18 m)"
+1222,"quartz-feldspar porphyry (40 m)"
+1222,"quartz-muscovite schist (20 m)"
+1222,"metagraywacke (+60 m)"
+1223,"mudstone (50 m)"
+1223,"plagioclase dacite-andesite (20-60 m)"
+1223,"rhyolite porphyry (80-120 m)"
+1223,"porphyritic rhyolite breccia (120 m)"
+1223,"siltstone-basalt hyaloclastite-dacite sills  (180 m)"
+1224,"rhyolite breccia (20-30 m)"
+1224,"porphyritic rhyolite (20-180 m)"
+1224,"rhyolite breccia (20 m)"
+1224,"siltstone-mudstone (200 m)"
+1226,"rhyodacite flows"
+1226,"rhyodacite breccias"
+1226,"rhyodacite tuff"
+1226,basalt
+1227,"dacite pyroclastics"
+1228,"dacite pyroclastics"
+1229,"amphibolite schist"
+1230,"amphibolite schist"
+1231,"Tuff (18 m)"
+1231,"basalt flow-breccia (53 m)"
+1231,"tuff-dacite-diabase (120 m)"
+1232,"amphibolite schist"
+1233,porphyrite
+1234,"pillowed lava"
+1234,"flow breccias"
+1235,"rhyolite volcaniclastics (1 m)"
+1235,"rhyolite breccia (6 m)"
+1235,"andesite flows-basalt flows (3 m)"
+1235,"rhyolite tuff (12 m)"
+1235,"rhyolite breccia (5 m)"
+1235,"rhyolite tuff (12 m)"
+1235,"rhyodacite dome (>95 m)"
+1236,"muscovite schist"
+1236,granite
+1238,"felsic tuff"
+1238,shale
+1238,chert
+1240,"porphyritic rhyodacite tuff (>200 m)"
+1243,"tuffaceous shale-black slate (25-60 m)"
+1243,"tuff (>10 m)"
+1244,"slate (55 m)"
+1244,"black slate-tuff (>50 m)"
+1248,"diabase (5 m)"
+1248,"slate (25 m)"
+1248,"porphyry diabase (10 m)"
+1248,"siliceous slate (8 m)"
+1248,"slate (12 m)"
+1251,"rhyolite tuff (100 m)"
+1251,"black shale (150 m)"
+1251,"rhyolite tuff (>100 m)"
+1253,"rhyolite quartz porphyry"
+1266,"tuff breccia (>20 m)"
+1267,"amphibolite (3 m)"
+1269,"rhyolite tuff"
+1273,"quartz keratophyre flows"
+1275,"basalt flow breccia-tuff-agglomerate-chert"
+1275,graywacke-slate-conglomerate
+1275,"quartz-feldspar rhyolite"
+1275,andesite
+1275,graywacke-slate
+1276,"dolomite-skarn (10-50 m)"
+1276,"quartz-feldspathic schist (100-150 m)"
+1276,"mica schist"
+1277,serpentinite
+1277,"mica gneiss"
+1278,arkose-conglomerate
+1278,phyllite
+1281,"sericite schist (rhyolite tuff-rhyolite breccia)(850 m)"
+1281,"mafic flows-mafic tuff"
+1282,"pumice breccia-sandstone (10-20 m)"
+1282,"rhyolite (50 m)"
+1283,"siliceous shale"
+1283,"graphitic slate-rhyolite"
+1285,"chlorite schist (10 m)"
+1285,"hornblende schist-gneiss ( >130 m)"
+1286,"mica schist"
+1286,amphibolite
+1287,"quartz-actinolite schist (8 m)"
+1287,"quartz-biotite schist (33 m)"
+1287,"quartz-actinolite schist (7 m)"
+1287,"quartz-biotite schist (20 m)"
+1287,"serpentine (10 m)"
+1287,"quartz-biotite schist (10 m)"
+1287,"actinolite schist (10 m)"
+1287,"quartz-biotite schist (10 m)"
+1288,"volcanic sediment (40-80 m)"
+1288,"dacite fragmental flow-dacite tuff-andesite-tuff-andesite fragmental flow(>140 m)"
+1290,"rhyolite tuff"
+1290,"mafic volcanics"
+1290,dolomite
+1290,"black shale"
+1291,"basalt (0-60 m)"
+1291,"calcareous schist (20-70 m)"
+1291,"intermediate volcanics (>60 m)"
+1293,"dacite porphyry"
+1296,"shale-tuffite-jasper-volcanic lenses (80 m)"
+1296,"sericitic tuff (40 m)"
+1296,"chloritic tuff (>100 m)"
+1297,"rhyolite tuff"
+1298,dacite
+1298,"rhyodacite pyroclastics"
+1298,trachyte
+1298,"trachyte pyroclastics"
+1299,"quartz-feldspar phyric metaporphyry"
+1299,"carbonaceous phyllite"
+1299,"felsic schist"
+1300,"dacite tuff (>15 m)"
+1301,"dacite tuff- lithic tuff breccia-autobrecciated lava"
+1302,"dacite tuff (15 m)"
+1302,"dacite (>100 m)"
+1303,"muscovite-quartz schist-biotite-sillimanite-quartz schist (15 m)"
+1303,"gneiss (>15 m)"
+1304,"biotite schist"
+1305,"biotite-quartz-feldspar gneiss (10 m)-iron formation (3 m)"
+1305,"garnet-amphibole-biotite schist (9 m)"
+1305,"biotite-quartz-feldspar gneiss (>12 m)"
+1306,"rhyolite flows-tuff-shale (60 m)"
+1306,"pumiceous feldspar porphyry volcanics (>300 m)"
+1308,"garnet-amphibole-biotite schist-garnet-biotite-quartz schist (50 m)"
+1308,"metasediments (>60 m)"
+1309,"rhyolite flows-rhyolite breccia (140-200 m)"
+1309,"andesite (120 m)"
+1309,"trondhjemite (>100 m)"
+1310,"rhyolite flow"
+1310,breccia
+1310,tuff
+1310,diorite
+1311,basalt
+1312,"rhyolite fragmental (>50 m)"
+1313,dacite
+1314,rhyolite
+1316,"chert tuffite (10 m)"
+1316,"rhyolite tuff (>60 m)"
+1316,andesite
+1317,"rhyolite cherty tuff"
+1317,"rhyolite flow"
+1317,andesite
+1318,"chloritic tuff (15 m)"
+1318,"dolorite-gabbro (>100 m)"
+1319,serpentine
+1320,"hornfels (15 m)"
+1320,"biotite quartz schist-amphibolite-basic intrusive (40 m)"
+1320,"quartzite (25 m)"
+1320,"basic intrusive (10 m)"
+1321,"dacite tuff breccia (130 m)"
+1321,"black shale (5 m)"
+1321,"dacite tuff breccia (>100 m)"
+1322,"dacite tuff breccia (>210 m)"
+1323,"hornblende schist-gneiss (58 m)"
+1323,"chlorite schist (>10 m)"
+1324,"quartz-feldspar-muscovite schist"
+1325,"dacite volcaniclastics"
+1325,"basalt volcaniclastics"
+1326,"rhyolite breccia"
+1326,tuff
+1327,"sericite schist-chlorite schist-dolomite (20 m)"
+1327,"chlorite-sericite-pyrite schist (10-25 m)"
+1327,"dacite fragmentals (100 m)"
+1328,"pyroclastic flows-black shale-breccia (100 m)"
+1328,"rhyolite flows-rhyolite tuff-andesite flows-andesite sill-gabbro sill (300 m)"
+1328,"pillowed basalt flows (>150 m)"
+1329,"pyroclastic flows-black shale-breccia (100 m)"
+1329,"rhyolite flows-rhyolite tuff-andesite flows-andesite sill-gabbro sill (300 m)"
+1329,"pillowed basalt flows (>150 m)"
+1330,"pyroclastic flows-black shale-breccia (100 m)"
+1330,"rhyolite flows-rhyolite tuff-andesite flows-andesite sill-gabbro sill (300 m)"
+1330,"pillowed basalt flows (>150 m)"
+1332,"limestone breccia (15 m)"
+1332,"rhyolite lapilli tuff (150 m)"
+1333,"rhyolite flows-rhyolite tuff (90 m)"
+1333,"andesite flows-lapilli tuff (>60 m)"
+1334,"dolomite-talc-chert-graphitic phyllite (15-30 m)"
+1334,"chlorite phyllite ( 0-6 m)"
+1334,"talc-chlorite rock (20 m)"
+1334,"metadacite (20-40 m)"
+1334,"quartz-eye sericite phyllite (>30 m)"
+1335,"quartz carbonate schist-chlorite schist (100 m)"
+1335,"carbonaceous quartz schist (50 m)"
+1335,"andesite-basalt (>20 m)"
+1336,"Felsic to intermediate flows and pyroclastic rocks"
+1337,"dolomitic marble (160 m)"
+1337,"quartzo-feldspathic gneiss (155 m)"
+1337,"biotite-feldspar-quartz gneiss-quartz-feldspar granofels-diopsidic-quartz rock"
+1337,"granodiorite gneiss-aplite (300 m)"
+1337,gneiss
+1339,"andesitic breccia and tuff"
+1340,"chlorite-sericite-quartz schist (mafic to intermediate volcanic and volcaniclastics) (>75 m)"
+1341,"rhyolite tuff (0-10 m)"
+1341,"basalt (0-20 m)"
+1341,"rhyolite tuff (0-10 m)"
+1341,"basalt (9-60 m)"
+1342,"foliated quartz porphyry (rhyolite) (80 m)"
+1342,"quartz porphyry (rhyolite)(>90 m)"
+1342,
+1345,"pillow andesite-andesite breccia (5 m)"
+1345,"rhyolite crystal tuff-lapilli tuff-breccia (40 m)"
+1345,"quartz-porphyry sill (10 m)"
+1345,"diorite (>80 m)"
+1346,"rhyolite flows (20 m)"
+1346,"tonalite dike (>100 m)"
+1347,"rhyolite (21m)"
+1347,"gabbro (12 m)"
+1347,"anorthosite-gabbro (12 m)"
+1347,"gabbro (12 m)"
+1347,"anorthosite-gabbro (>15 m)"
+1348,"rhyodacite breccia (>100 m)"
+1349,"rhyolite breccia"
+1351,"lapilli tuff-tuffaceous breccia"
+1351,"flow banded rhyolite"
+1351,"quartz-feldspar crystal tuff"
+1352,"rhyolite tuff (1-8 m)"
+1352,"andesite (9 m)"
+1352,"rhyolite (600 m)"
+1353,"tuffaceous sediments (>100 m)"
+1355,"quartz-pebble conglomerate (100 m)"
+1355,"tuff breccia (40 m)"
+1355,"rhyolite crystal tuff (>50 m)"
+1356,siltstone-graywacke
+1356,basalt
+1357,argillite-graywacke
+1357,basalt
+1358,"tuffaceous sediments-schistose metarhyolite (70 m)"
+1358,"calcareous metasediments-marble (80 m)"
+1358,"pelitic metasediments (20 m)"
+1358,"porphyritic metarhyolite (60 m)"
+1358,"pelitic metasediments (>50 m)"
+1359,"tuffaceous metasediments-schistose metarhyolite (80 m)"
+1359,"metabasite (80 m)"
+1359,"tuffaceous metasediments-schistose metarhyolite (50 m)"
+1359,"aphanitic metarhyolite (150 m)"
+1359,"tuffaceous metasediments-schistose metarhyolite (60 m)"
+1359,"pelitic metasediments (30 m)"
+1359,"tuffaceous metasediments-schistose metarhyolite (100 m)"
+1359,"porphyritic metarhyolite (20 m)"
+1359,"pelitic metasediments (>60 m)"
+1360,"aphanitic metarhyolite (20 m)"
+1360,"pelitic metasediments (20 m)"
+1360,"tuffaceous metasediments (40 m)"
+1360,"calcareous metasediments-marble (20 m)"
+1360,"pelitic metasediments-metabasite (>70 m)"
+1361,rhyodacite-dacite
+1361,diorite
+1362,"rhyolite tuff-tuffaceous sediments"
+1364,"metabasalt-black phyllite"
+1365,"rhyolite tuff-rhyodacite-black phyllite"
+1369,"rhyolite flows-felsic tuff-chlorite-biotite tuff (25-50 m)"
+1369,"felsic lapilli tuff-ash tuff (10 m)"
+1370,"porphyritic basalt (0-18 m)"
+1370,"breccia basalt (65-90 m)"
+1370,"massive basalt (30-40 m)"
+1370,"mudstone-chert (50-70 m)"
+1370,"massive basalt (75-90 m)"
+1370,"basalt breccia-mudstone-conglomerate (>110 m)"
+1371,"felsic ash tuff (30 m)"
+1371,"felsic crystal tuff-lithic tuff-argillite (250 m)"
+1371,"quartzite (>50 m)"
+1372,"biotite schist-biotite-epidote-actinolite schist (andesite tuff)-metachert (chert)-quartzite (fine-grained sandstone)"
+1376,rhyolite
+1377,"felsic tuff"
+1378,andesite
+1379,"basalt flows"
+1383,"rhyolite flows-breccia (30-110 m)"
+1383,"mudstone (3 m)"
+1383,"volcaniclastics-andesite flows (>100 m)"
+1383,"sandstone-limestone-argillite-andesite breccia"
+1383,"arenite-argillite-siltstone-volcanic congomerate"
+1384,"pillow basalt"
+1386,andesite
+1387,"rhyolite quartz porphyry-rhyolite breccia-mudstone-argillite (40 m)"
+1388,"dacite breccia"
+1388,
+1389,"quartz-sericite phyllite (20 m)"
+1389,"sericite phyllite (30 m)"
+1389,"quartz-sericite phyllite (20 m)"
+1389,"sericite phyllite (15 m)"
+1389,"quartz-sericite phyllite (75 m)"
+1390,"sericite phyllite (felsic tuff)"
+1390,"chlorite phyllite (andesite tuff)"
+1391,argillite-graywacke-tuff
+1392,"basalt tuff-chert-argillite (50 m)"
+1392,"basalt tuff-basalt flows (>50 m)"
+1396,schist-gneiss
+1397,basalt
+1398,"slate (>40 m)"
+1399,graywacke
+1399,basalt
+1400,"felsic schist"
+1400,"mafic volcanics"
+1401,"felsic gneiss-mafic gneiss-schist-quartzite (300-650 m)"
+1401,"quartz-mica schist-gneiss-schistose marble (1500 m)"
+1402,gneiss
+1402,diorite
+1412,"felsic fragmentals (20 m)"
+1412,"pillow basalt-basalt flows-basalt tuff (>200 m)"
+1415,"gneissoid quartzite (lithic arenite)"
+1416,"gneissoid quartzite (lithic arenite)"
+1417,"hornblende-biotite gneiss"
+1421,"quartz porphyry (10-40 m)"
+1421,"andesite flows-andesite tuff (>40 m)"
+1425,"schist (mafic volcanics)"
+1429,"felsic volcanics"
+1430,"rhyolite tuff-tuffaceous sediments (75 m)"
+1430,"felsic tuff-sediments (100 m)"
+1430,"mafic flows (20 m)"
+1430,"quartz-feldspar phyric rhyolite flows (175 m)"
+1430,"gabbro sill (150 m)"
+1430,"metapyroxenite (50 m)"
+1430,"quartz-feldspar porphyry (>150 m)"
+1431,"cherty rhyolite ash tuff-volcaniclastics-felsic tuff-sediments"
+1431,"metapyroxenite (50 m)"
+1431,"gabbro (350 m)"
+1431,"metapyroxenite (50 m)"
+1431,"gabbro (380 m)"
+1436,"volcaniclastics (20 m)"
+1436,"dacite (20 m)"
+1436,"volcaniclastics (0-50 m)"
+1436,"rhyodacite (150 m)"
+1436,"volcaniclastics (30-150 m)"
+1436,"rhyolite breccia (20 m)"
+1436,"dacite (120 m)"
+1436,"volcaniclastics (20 m)"
+1436,"schist (200 m)"
+1437,"rhyolite tuff-agglomerate"
+1437,andesite
+1437,"andesite porphyry"
+1440,"gabbro (5 m)"
+1440,"basalt-andesite (>50 m)"
+1441,"rhyolite (25-50 m)"
+1441,"gabbro (>220 m)"
+1445,"rhyolite-intermediate dike (200 m)"
+1445,"gabbro (50 m)"
+1445,"rhyolite (50 m)"
+1450,"biotite paragneiss"
+1452,"rhyolite lapilli tuff (6 m)"
+1452,"massive andesite flows-flow breccias (30 m)"
+1452,"andesite tuff (6 m)"
+1452,"massive andesite flow (4 m)"
+1452,"andesite tuff (15 m)"
+1452,"andesite lapilli tuff (>5 m)"
+1454,slate
+1459,"rhyolite ash-rhyolite lapilli tuff-shale"
+1460,"rhyolite-dacite flows"
+1461,"cherty iron fm-tuffaceous sediments"
+1463,"quartz sericite tuff"
+1464,"biotite gneiss"
+1468,"basalt tuff-basalt flows"
+1471,"felsic breccia"
+1473,basalt
+1474,andesite
+1475,"rhyolite tuff-diorite (>40 m)"
+1476,"andesite flow"
+1478,"andesite volcaniclastics"
+1479,"pillow basalt"
+1480,"pillow basalt-agglomerate"
+1481,basalt
+1483,"basalt-dolomite (100-300 m)"
+1483,"black shale (>200 m)"
+1484,"sericite schist (3 m)"
+1484,"mica schist (30 m)"
+1484,"metaturbidite (55 m)"
+1485,"rhyolite tuff-andesite (10 m)"
+1485,"quartzite (>10 m)"
+1487,dacite
+1497,"volcaniclastics (20m)"
+1497,"mafic volcanics (>100 m)"
+1501,"quartz-feldspar crystal tuff (25-100 m)"
+1501,"rhyolite flows"
+1502,"cherty tuff (0-7 m)"
+1502,"rhyolite flow (>90 m)"
+1505,"rhyolite tuff-flows (>160 m)"
+1506,"pillow basalt"
+1507,"pillow basalt"
+1508,basalt
+1508,tuff
+1508,tuffite
+1509,andesite
+1509,basalt
+1511,"basalt (>300 m)"
+1513,chert
+1513,"pillow basalt (500 m)"
+1515,"tholeiitic basalt"
+1516,"andesitic basalt"
+1516,basalt
+1517,"diorite porphyry"
+1517,gabbro-diorite
+1520,"andesitic basalt"
+1520,"basalt (900 m)"
+1521,chert
+1521,"basalt (>700 m)"
+1523,diabase
+1523,spilite
+1523,"tuff (>700 m)"
+1524,"andesite porphyry"
+1524,tuff
+1525,"rhyodacite (100 m)"
+1525,"quartz porphyry (>100 m)"
+1526,"andesite porphyry"
+1526,tuff
+1527,"andesite porphyry"
+1527,"andesitic dacite porphyry"
+1527,"dacite porphyry"
+1527,"lava breccia"
+1527,tuff
+1528,"andesitic basalt"
+1528,basalt
+1529,agglomerate
+1529,basalt
+1529,"pillow basalt"
+1529,spilite
+1529,"tuff (50 to 200 m)"
+1532,"basalt (>100 m)"
+1533,basalt
+1534,basalt
+1534,chert
+1534,"volcaniclastics (>200 m)"
+1535,"andesitic basalt"
+1535,basalt
+1535,volcaniclastics
+1536,basalt
+1536,tuff
+1536,"tuffite (>1000 m)"
+1537,basalt
+1537,"basaltic lava breccia"
+1538,"basalt breccia"
+1538,"basalt porphyry (>250 m)"
+1539,"andesitic basalt"
+1539,basalt
+1539,spilite
+1540,"andesitic basalt"
+1540,basalt
+1540,spilite
+1541,"andesitic basalt"
+1541,basalt
+1541,spilite
+1543,basalt
+1543,tuff
+1544,basalt
+1544,tuff
+1548,basalt
+1549,basalt
+1550,basalt
+1551,basalt
+1552,basalt
+1558,diabase
+1558,spilite
+1559,basalt
+1559,"basaltic andesite"
+1559,chert
+1559,"tuff (50 to 300 m)"
+1560,diabase
+1560,"lava breccia"
+1560,"pillow basalt"
+1560,spilite
+1560,tuff
+1560,"tuffite (500 m)"
+1561,"basalt porphyry"
+1561,spilite
+1561,tuffite
+1562,basalt
+1562,chert
+1563,"calcareous siltstone"
+1563,"felsic tuff"
+1563,siltstone
+1563,"tuffite  (300 m)"
+1564,"felsic tuff"
+1564,sandstone
+1564,"siliceous siltstone (200 m)"
+1565,conglomerate
+1565,sandstone
+1565,tuff
+1567,limestone
+1568,basalt
+1568,chert
+1568,"felsic tuff"
+1569,agglomerate
+1569,"andesitic basalt porphyry"
+1569,"dacite porphyry (1600 m)"
+1571,"basalt (350 m)"
+1573,greenschist
+1574,greenschist
+1574,limestone
+1576,"dacite porphyry"
+1576,limestone
+1576,"rhyolite porphyry"
+1576,siltstone
+1581,"rhyodacite porphyry"
+1581,"rhyolite porphyry"
+1581,tuff
+1581,"tuff breccia"
+1583,"rhyodacite porphyry"
+1583,"rhyolite porphyry"
+1583,tuff
+1583,"tuff breccia"
+1584,"andesite porphyry"
+1584,"andesitic dacite"
+1584,"tuff breccia"
+1587,"calcareous tuffite"
+1587,conglomerate
+1587,"felsic tuff lava"
+1587,limestone
+1588,conglomerate
+1588,limestone
+1588,phyllite
+1588,sandstone
+1588,siltstone
+1589,gneiss
+1589,schist
+1590,gneiss
+1590,schist
+1593,gneiss
+1593,schist
+1594,andesite
+1594,limestone
+1594,marble
+1596,"andesitic basalt"
+1596,"basalt porphyry"
+1596,"tuffaceous conglomerate"
+1597,"andesite porphyry"
+1597,"basalt porphyry subvolcanic"
+1597,"diabase porphyry"
+1597,phyllite
+1597,siltstone
+1599,"andesitic basalt"
+1599,basalt
+1599,spilite
+1600,"andesite porphyry"
+1600,"andesitic dacite porphyry"
+1600,"dacite porphyry"
+1600,"lava breccia"
+1600,"tuff (430 m)"
+1602,"andesitic basalt"
+1602,"basalt (900 m)"
+1604,basalt
+1605,"andesitic basalt porphyry"
+1615,chert
+1615,"felsic agglomerate"
+1615,rhyolite
+1615,"rhyolitic tuff (>500 m)"
+1616,"andesite porphyry"
+1616,"felsic tuff"
+1616,"intermediate tuff"
+1616,limestone
+1616,mudstone
+1616,"rhyolite porphyry"
+1616,"siltstone (1500 m)"
+1621,mudstone
+1621,sandstone
+1621,"tuffaceous sandstone"
+1621,"tuffaceous  siltstone"
+1631,rhyodacite
+1631,rhyolite
+1631,"rhyolite porphyry"
+1631,siltstone
+1631,"tuff (800 m)"
+1635,andesite
+1635,basalt
+1635,tuff
+1635,tuffite
+1637,"gabbro-diabase subvolcanic"
+1637,turbidite
+1651,rhyodacite
+1651,sandstone
+1651,siltstone
+1651,tuff
+1652,rhyodacite
+1652,sandstone
+1652,siltstone
+1652,tuff
+1656,limestone
+1657,agglomerate
+1657,"andesitic basalt porphyry"
+1657,"dacite porphyry (1600 m)"
+1658,andesite
+1658,"basaltic andesite"
+1658,dacite
+1658,trachyte
+1658,tuff
+1658,"tuffaceous conglomerate"
+1659,andesite
+1659,"basaltic andesite"
+1659,dacite
+1659,trachyte
+1659,tuff
+1659,"tuffaceous conglomerate"
+1660,"trachyandesite-basaltic lapilli tuff- limestone"
+1660,"trachybasalt-andesite agglomerate-lapillistone"
+1660,trachybasalt-trachyandesite
+1662,schist
+1662,tuff
+1668,spilite
+1668,"spilite porphyry"
+1668,"spilitic tuff (830 m)"
+1669,spilite
+1669,"spilite porphyry"
+1669,"spilitic tuff"
+1676,basalt
+1676,"basaltic pyroclastics"
+1676,"carbonaceous slate"
+1676,magnesite
+1680,"mica gneiss-quartz-feldspar gneiss-hornblende gneiss-amphibolite (dacite-andesite-basalt flows and tuff) (40 m)"
+1680,"biotite gneiss-quartz-feldspar gneiss (100 m)"
+1680,"amphibolite-hornblende gneiss (175 m)"
+1680,"biotite gneiss-quartz-feldspar gneiss (360 m)"
+1680,"amphibolite-hornblende gneiss (>100 m)"
+1688,rhyolite-rhyodacite
+1688,"sandy slate-sandstone-limestone-andesite"
+1688,"tuffaceous sandstone-tuffite-sandstone-sandy slate-limestone-basalt"
+1693,"rhyolite-rhyodacite flows (>100 m)"
+1693,gneiss
+1694,"black slate-chlorite schist"
+1694,"sandstone-volcanic breccia"
+1695,pelite
+1696,"siltstone-carbonates (5 m)"
+1696,"rhyodacite tuff (50 m)"
+1696,"siltstone-sandstone (10-20 m)"
+1696,"rhyodacite tuff-sediments (60 m)"
+1696,"rhyodacite tuff (100 m)"
+1696,"rhyodacite (300 m)"
+1697,"rhyolite tuff (175 m)"
+1697,"rhyolite flows (40 m)"
+1697,"rhyolite tuff (40 m)"
+1697,"""vacuolaires"" tuff (40 m)"
+1697,"siltstone (>60 m)"
+1698,"rhyolite (50-120 m)"
+1698,"andesite-basalt (140 m)"
+1699,"metabasalt-black phyllite"
+1700,rhyolite
+1701,dacite
+1702,rhyolite
+1702,amphibolite
+1708,"dacite tuff breccia (140 m)"
+1708,"granite (>20 m)"
+1709,"biotite quartz schist (20 m)"
+1709,"amphibolite (25 m)"
+1711,basalt
+1712,"siltstone (3-38 m)"
+1712,"graywacke-andesite-chert (>200 m)"
+1713,"quartz-sericite-pyrite schist (rhyodacite tuff) (90 m)"
+1713,arkose-conglomerate-volcaniclastics-andesite-basalt

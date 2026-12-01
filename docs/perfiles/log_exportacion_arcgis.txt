@@ -1,0 +1,24 @@
+﻿== Avance_Yacimientos : 13614 features, paginas de 2000
+   LISTO Avance_Yacimientos -> 16.33 MB
+== Yacimientos_Chile : 7326 features, paginas de 2000
+   LISTO Yacimientos_Chile -> 6.2 MB
+== Yacimientos_Argentina : 3404 features, paginas de 2000
+   LISTO Yacimientos_Argentina -> 0.75 MB
+== Yacimientos_Peru : 1637 features, paginas de 2000
+   LISTO Yacimientos_Peru -> 2.47 MB
+== Yacimientos_Peru_2 : 147 features, paginas de 2000
+   LISTO Yacimientos_Peru_2 -> 0.06 MB
+== Yacimientos_Bolivia : 874 features, paginas de 2000
+   LISTO Yacimientos_Bolivia -> 0.59 MB
+== Yacimientos_Australia : 225 features, paginas de 2000
+   LISTO Yacimientos_Australia -> 0.08 MB
+== Mapa_Geologico_de_Argentina : 260 features, paginas de 2000
+   LISTO Mapa_Geologico_de_Argentina -> 47.19 MB
+== Mapa_Geologico_de_Bolivia : 2658 features, paginas de 2000
+   LISTO Mapa_Geologico_de_Bolivia -> 9.96 MB
+== Mapa_Geologico_de_Chile : 18935 features, paginas de 2000
+   20000 / 18935
+   LISTO Mapa_Geologico_de_Chile -> 34.19 MB
+== Mapa_Geologico_de_Peru : 58247 features, paginas de 2000
+   20000 / 58247
+   40000 / 58247

@@ -1,0 +1,1333 @@
+id,pais,nombre_visor,nombre_mrds,dep_id,dist_m,candidatos
+AR-00386,Argentina,Cristina,Cristina Mine,10004300,737,1
+AR-00405,Argentina,Farallón Negro-Alto de la Blenda,Farallon Negro - Alto De La Blenda,60000100,789,1
+AR-00868,Argentina,Los Guanacos,Los Guanacos Area,10061558,364,1
+AR-01863,Argentina,Paramillos Sur,Paramillos Sur Cu Prospect,10068834,610,2
+AR-02603,Argentina,Carmen,Carmen Alto  Mina,10004155,577,1
+AR-02674,Argentina,Gualilán,Mina Gualilan,60000124,650,2
+AR-02782,Argentina,San Francisco de los Andes,San Francisco De Los Andes,10005549,103,1
+AU-00044,Australia,Greenbushes,Greenbushes,60000715,236,2
+BO-00020,Bolivia,ROSA_DE_ORO,Rosa De Oro Mine,10006311,449,1
+BO-00024,Bolivia,CANDELARIA,Candelaria Mine,10006306,88,2
+BO-00048,Bolivia,CHALLA,Challa Prospect,10006269,334,1
+BO-00053,Bolivia,SAN_JOSE,San Jose Mine,10006627,282,1
+BO-00055,Bolivia,VIRGEN_DE_POMPEYA,Virgen De Pompeya Prospect,60000175,273,1
+BO-00056,Bolivia,USPA_USPA,Uspa-Uspa Prospect,10094214,927,1
+BO-00066,Bolivia,ARMONIA,Armonia Mine,10107597,170,1
+BO-00067,Bolivia,SANTA_ANA,Santa Ana Mine,10006169,173,1
+BO-00188,Bolivia,SAN_ANTONIO,San Antonio Mine,10107602,911,1
+BO-00196,Bolivia,MILLUNI,Milluni Mine,10006203,767,1
+BO-00203,Bolivia,SAN_LUIS,San Luis Mine,10080338,369,1
+BO-00209,Bolivia,CHOJLLA,Chojlla Mine,10107374,618,1
+BO-00211,Bolivia,SAN_FRANCISCO,San Francisco Mine,10080345,323,3
+BO-00212,Bolivia,TARUJAHUIRA,Tarujahuira Mine,10006521,311,3
+BO-00214,Bolivia,BOLSA_NEGRA,Bolsa Negra Mine,10080340,260,1
+BO-00227,Bolivia,CHAMBILLAYA_(Dist.),Chambillaya,10182769,550,1
+BO-00245,Bolivia,SAKANHUAYA,Sakanhuaya Mine,10100680,315,1
+BO-00248,Bolivia,LA_SERENA,La Serena Mine,10006166,144,1
+BO-00251,Bolivia,YUGOSLAVIA,Yugoslavia Mine,10006270,508,1
+BO-00253,Bolivia,COLQUIRI,Colquiri Mine,10068802,754,1
+BO-00254,Bolivia,SAN_VICENTE,San Vicente Placer Mine,10006285,967,1
+BO-00256,Bolivia,VICTORIA,Victoria Mine,10006592,214,1
+BO-00258,Bolivia,KAMI,Kami,10255141,892,1
+BO-00264,Bolivia,LA_COLORADA,La Colorada Mine,10006279,305,1
+BO-00281,Bolivia,SAN_LUIS,San Luis Mine,10006368,393,1
+BO-00287,Bolivia,MONSERRAT,Monserrat Mine,10006344,470,2
+BO-00290,Bolivia,HUANUNI,Huanuni Mine,10068803,739,1
+BO-00293,Bolivia,SAN_FLORENCIO,San Florencio Mine,10006468,803,1
+BO-00294,Bolivia,ANGELES,Angeles Mine,10097706,396,1
+BO-00296,Bolivia,VILACOTA,Vilacota Mine,10006478,415,1
+BO-00351,Bolivia,EL_ASIENTO,El Asiento Mine,10006312,229,1
+BO-00355,Bolivia,UBINA_(Dist.),Ubina District,60000171,809,1
+BO-00363,Bolivia,MARIA_DEL_SOCORRO,Maria Del Socorro Mine,10006370,747,1
+BO-00375,Bolivia,CANDELARIA,Candelaria Mine,10107582,470,1
+BO-00376,Bolivia,SAN_MARTIN,San Martin Mine,10005974,358,1
+BO-00377,Bolivia,PUEBLO_VIEJO,Pueblo Viejo Mine,10006062,559,2
+BO-00380,Bolivia,SANTA_ROSA,Santa Rosa Mine,10005852,739,1
+BO-00381,Bolivia,BOLIVAR,Bolivar Mine,10005853,304,2
+BO-00383,Bolivia,RONDAL,Rondal Mine,10005887,256,1
+BO-00385,Bolivia,QUILLACAS,Quillacas Mine,10006057,370,1
+BO-00399,Bolivia,MESTIZO,El Mestizo Mine,10097681,420,1
+BO-00400,Bolivia,NUEVO_MUNDO,Nuevo Mundo Mine,10005941,367,1
+BO-00401,Bolivia,JAQUEGUA,Jaquegua Mine,10086934,650,1
+BO-00406,Bolivia,MARTE,Marte Placer,10005938,417,1
+BO-00407,Bolivia,TRAPICHE,Trapiche Mine,10006059,277,1
+BO-00410,Bolivia,HUANCANE,Huancane District,60000162,924,1
+BO-00411,Bolivia,MESA_VERDE,Mesa Verde Occurrence,10086940,342,2
+BO-00414,Bolivia,ROSARIO,Rosario Prospect,10005944,438,1
+BO-00416,Bolivia,ESCALA,Escala Mine,10086927,769,1
+BO-00417,Bolivia,AVAROA,Avaroa Mine,10107578,407,1
+BO-00420,Bolivia,SUCRE,Sucre Mine,10107583,501,1
+BO-00424,Bolivia,MALLCU_CUEVA,Mallcu Cueva Mine,10086925,793,1
+BO-00428,Bolivia,CERRO_COLORADO,Cerro Colorado Mine,10005903,177,1
+BO-00434,Bolivia,CACHI_LAGUNA,Cerro Cachi Laguna Occurrence,10006042,306,1
+BO-00435,Bolivia,PUCA_MOKHO,Puca Mokho Mine,10006040,306,1
+BO-00436,Bolivia,TOMASAMIL,Cerro Tomasamil Prospect,10005892,313,1
+BO-00442,Bolivia,INES,Ines Mine,10005926,208,1
+BO-00446,Bolivia,COBRIZOS,Cobrizos Mine,10005927,161,1
+BO-00451,Bolivia,CERRO_PABELLON,Cerro Pabellon Deposit,10005981,302,1
+BO-00452,Bolivia,CERRO_COLORADO,Cerro Colorado Mine,10005980,302,1
+BO-00455,Bolivia,SANTAILE,Cerro Santaile Prospect,10086909,654,1
+BO-00457,Bolivia,GRANADA,Granada Mine,10005910,371,1
+BO-00459,Bolivia,CERRO_PESCADO,Cerro Pescado Occurrence,10086971,301,1
+BO-00463,Bolivia,CONCEPCION,Concepcion Prospect,10005952,298,1
+BO-00465,Bolivia,AMISTAD,Amistad Mine,10005925,641,1
+BO-00466,Bolivia,MARIA_LUISA,Maria Luisa Mine,10107579,276,1
+BO-00467,Bolivia,IRANUTA,Iranuta Prospect,10006577,299,1
+BO-00469,Bolivia,ANITA,Anita Prospect,10090394,959,1
+BO-00471,Bolivia,TODOS_SANTOS,Todos Santos Mine,60001250,232,1
+BO-00472,Bolivia,MILENKA,Milenka Prospect,10005823,855,1
+BO-00473,Bolivia,CARANGAS,Carangas Mine,10056484,340,1
+BO-00481,Bolivia,AZURITA,Azurita Mine,10005928,268,1
+BO-00482,Bolivia,COPAJUYO,Copajuyo Prospect,10005828,362,1
+BO-00483,Bolivia,CUPRITA,Cuprita Mining Group,10005922,328,1
+BO-00486,Bolivia,IROCO,Iroco Mine,10005915,39,1
+BO-00498,Bolivia,CHUQUICHAMBI,Chuquichambi Deposits,10086947,710,1
+BO-00505,Bolivia,TANGANI,Tangani Prospect,10086932,404,1
+BO-00509,Bolivia,LA_MONTURA,La Montura Prospect,10086906,416,1
+BO-00510,Bolivia,LA_RIVIERA,La Riviera Prospect,10005825,439,1
+BO-00513,Bolivia,LAS_VEGAS,Las Vegas Prospect,10005832,957,1
+BO-00514,Bolivia,SERKHE,Serkhe Prospect,10090395,404,1
+BO-00515,Bolivia,ALFA,Alfa Prospect,10005830,423,1
+BO-00517,Bolivia,GOLDEN_HILL,Golden Hill Prospect,10005831,450,1
+BO-00527,Bolivia,COROCORO,Corocoro District,10068795,634,1
+BO-00528,Bolivia,ASUNTA,Asunta Mine,10006026,806,1
+BO-00529,Bolivia,VETA_VERDE,Veta Verde Mine,10086935,690,1
+BO-00532,Bolivia,JAYUMA,Jayuma Mine,10005991,580,1
+BO-00540,Bolivia,LAURANI,Laurani Mine,10110044,375,1
+BO-00543,Bolivia,SAN_VICENTE,San Vicente Mine,10006575,505,1
+BO-00556,Bolivia,SANTIAGO,Santiago Mine,10006278,829,1
+BO-00566,Bolivia,SAN_LUIS,San Luis Mine,10005984,615,1
+BO-00579,Bolivia,LA_PAZ,La Paz Mine,10006303,579,1
+BO-00602,Bolivia,BARRACA_LA_ENVIDIA,Barraca La Envidia Occurrence,10006604,417,1
+BO-00603,Bolivia,CERRO_NEGRITO,Cerro Negrito Manganese Deposit,10006775,414,1
+BO-00604,Bolivia,CERRO_MANOMO,Cerro Manomo Carbonatite-Nb-Ree Deposit Nb-Ree Deposit,10006668,484,1
+BO-00607,Bolivia,PAICHAVI,Quebrada Paichavi Beryllium Occurrence,10006678,806,1
+BO-00633,Bolivia,SAN_JOSEMA,San Josema Mine,10006735,404,1
+BO-00634,Bolivia,RENECIA,Renecia Mine,10006736,303,1
+BO-00638,Bolivia,SAN_LUIS,San Luis Mine,10006587,459,1
+BO-00664,Bolivia,POTRERO,Potrero Mine,10006382,919,2
+BO-00665,Bolivia,AURORA,Aurora Mine,10006411,467,3
+BO-00673,Bolivia,LA_PODEROSA,La Poderosa Mine,10006414,987,1
+BO-00687,Bolivia,SUIZA,Suiza Mine,10006476,438,1
+BO-00690,Bolivia,CONSUELO,Consuelo Mine,10006384,907,1
+BO-00709,Bolivia,SANTIAGO,Santiago Mine,10100666,419,1
+BO-00713,Bolivia,CHURQUINI,Churquini Mine,10100665,164,1
+BO-00718,Bolivia,CONDOR,Condor Mine,10006407,197,1
+BO-00724,Bolivia,HUACATA,Huacata Mine,10006392,702,1
+BO-00744,Bolivia,SANTA_TERESA,Santa Teresa Mine,10097740,900,1
+BO-00752,Bolivia,SAN_MATIAS,San Matias Mine,10006584,812,1
+BO-00780,Bolivia,CARACOTA,Caracota Mine,10080445,327,1
+BO-00789,Bolivia,VIRGINIA,Virginia Mine,10006470,305,1
+BO-00798,Bolivia,VARGARAL,Vargaral Mine,10006482,406,1
+BO-00800,Bolivia,DON_PABLO_DE_CHILCANI,Don Pablo De Chilcani Mine,10006581,303,1
+BO-00835,Bolivia,SAN_LUIS,San Luis Mine,10006198,763,1
+BO-00836,Bolivia,ANDACABITA,Andacabita Mine,10006367,368,1
+BO-00839,Bolivia,GALIA,Galia Prospect,10006582,302,1
+BO-00843,Bolivia,HUARI_HUARI,Huari Huari Mine,10100661,493,1
+BO-00848,Bolivia,ILLIMANI,Illimani Mine,10006332,748,1
+BO-00851,Bolivia,LA_SALVADORA,La Salvadora Mine,10006432,286,1
+BO-00854,Bolivia,CARMA,Carma Mine,10006325,196,1
+BO-00862,Bolivia,PORCO,Porco Mine,10068799,455,1
+CL-00004,Chile,Petronila,Petronila,10059162,772,1
+CL-00007,Chile,Sierra del Jardín,Sierra Del Jardin,10059481,790,1
+CL-00008,Chile,Rebote,Rebote,10058938,796,1
+CL-00010,Chile,Casquivana,Casquivana,10059730,799,1
+CL-00013,Chile,La Cobre Blanco,La Cobre Blanco,10059417,794,3
+CL-00015,Chile,Escapada,Escapada,10105972,764,1
+CL-00023,Chile,El Bolsico,El Bolsico,10058821,795,1
+CL-00026,Chile,Zona Alteración Porvenir,Porvenir,10058637,789,1
+CL-00027,Chile,La Gloria,La Gloria,10058639,795,1
+CL-00029,Chile,La Glorietita,La Glorietita,10058881,799,1
+CL-00032,Chile,Mmollaca,Mollaca,10104837,791,1
+CL-00033,Chile,Mantos del Sur,Mantos Del Sur,10059053,789,1
+CL-00035,Chile,Rosita,Rosita,10104944,794,1
+CL-00040,Chile,Santa Rosa,Santa Rosa,10059134,796,3
+CL-00041,Chile,Arco Molle,Arco Molle,10059263,797,1
+CL-00044,Chile,Dos Hermanos,Dos Hermanos,10059362,796,1
+CL-00047,Chile,Abundancia,Abundancia,10104943,792,1
+CL-00053,Chile,California,California,10110070,792,2
+CL-00057,Chile,Jarillita,Jarillita,10059915,792,1
+CL-00083,Chile,Carmen Bajo,Carmen,10058106,490,1
+CL-00094,Chile,Cerro Colorado de Cachi,Cerro Colorado,10104817,659,2
+CL-00095,Chile,América,America,10059194,791,1
+CL-00096,Chile,El Carbón,El Carbon,10059317,794,1
+CL-00097,Chile,Fraguita,Fraguita,10059423,788,1
+CL-00098,Chile,La Unión,La Union,10059511,791,1
+CL-00099,Chile,Montecristo,Montecristo,10107017,792,1
+CL-00102,Chile,Quirquinchos,Quirquinchos,10058879,794,1
+CL-00103,Chile,California,California,10107006,795,1
+CL-00104,Chile,Rosario,Rosario,10059505,793,1
+CL-00105,Chile,Nauches,Nauches,10104892,793,1
+CL-00106,Chile,La Rebote,La Rebote,10104565,794,1
+CL-00126,Chile,El Buitre,El Buitre,10058940,852,1
+CL-00131,Chile,Sílica El Hueso,El Hueso,10303876,908,2
+CL-00161,Chile,San Jorge,San Jorge,10059369,976,1
+CL-00195,Chile,Sierra Chinchilla 4,Sierra Chinchilla 4,10059395,816,1
+CL-00222,Chile,La Puntilla - Matilde,Puntilla-Matilde,10059903,221,2
+CL-00223,Chile,Providencia,Providencia O San Pablo,10060032,762,2
+CL-00225,Chile,Manto Cuba 3,Manto Cuba,10104530,551,1
+CL-00233,Chile,La Pimienta,La Pimienta,10058537,726,1
+CL-00237,Chile,Enriqueta,Enriqueta,10104818,656,1
+CL-00240,Chile,Cuatro Amigos,La Cuatro Amigos,10058598,790,1
+CL-00242,Chile,San Juan 1,San Juan,10104745,823,1
+CL-00244,Chile,Adelaida,Adelaida-Santa Elena,10104792,676,1
+CL-00245,Chile,Santo Domingo,Santo Domingo,10058210,702,1
+CL-00248,Chile,Aguada Chinche,Aguada Chinche,10059394,362,1
+CL-00253,Chile,Bachicha,Bachicha,10059486,800,1
+CL-00255,Chile,Complemento,Complemento,10104793,497,2
+CL-00279,Chile,El Guanaco,El Guanaco,10058933,713,1
+CL-00287,Chile,Amalia,Amalia,10059947,567,4
+CL-00322,Chile,Rosalía,Rosalia-Soledad,10104730,717,1
+CL-00323,Chile,Aurora,Aurora,10058602,573,2
+CL-00334,Chile,Arrebol,Arrebol,10059735,707,1
+CL-00340,Chile,Candelaria,Candelaria,10058945,98,1
+CL-00341,Chile,Tres Amigos,Los Tres Amigos,10058722,621,1
+CL-00385,Chile,San Carlos,San Carlos,10058544,730,1
+CL-00386,Chile,Cerrillos,Cerrillos,10058623,640,1
+CL-00438,Chile,La Catorce,La Catorce,10059048,853,1
+CL-00440,Chile,Petaca,Petaca,10104671,794,1
+CL-00449,Chile,Esmeralda,Esmeralda,10059309,794,1
+CL-00451,Chile,Rinconcito,Rinconcito,10058631,794,1
+CL-00453,Chile,Carmen,Carmen,10058874,795,1
+CL-00457,Chile,Eureka,Eureka,10059047,794,1
+CL-00460,Chile,La Culebra,La Culebra,10104866,728,1
+CL-00472,Chile,Armonia,Armonia-Santa Rosa,10058100,795,1
+CL-00478,Chile,Farellón Bajo,Farellon Bajo,10060126,794,2
+CL-00479,Chile,Guanaca,Guanaca,10105096,795,1
+CL-00480,Chile,Fortuna,Fortuna,10058626,795,1
+CL-00485,Chile,La Cigüeña,La Ciguena,10058170,794,1
+CL-00486,Chile,Veta Siete,Veta Siete,10058671,795,1
+CL-00490,Chile,Boquerón Chañar,Boqueron Chanar,10105971,794,1
+CL-00491,Chile,La Escondida,La Escondida,10104752,796,1
+CL-00493,Chile,Bellavista,Bellavista,10104688,795,1
+CL-00494,Chile,Descubridora,Descubridora,10058635,794,1
+CL-00495,Chile,Taisanita 1,Taisanita 1,10058878,794,1
+CL-00497,Chile,Taisanita 2,Taisanita 2,10059051,794,1
+CL-00504,Chile,Delirio,Delirio,10059418,794,1
+CL-00505,Chile,Las Cañas,Las Canas,10059598,795,1
+CL-00506,Chile,Plomiza 1,Plomiza 1 & 2,10104559,971,1
+CL-00511,Chile,La Fortuna,La Fortuna,10058572,794,2
+CL-00515,Chile,Gitana,Gitana,10059208,794,1
+CL-00520,Chile,Por Si Acaso,Por Si Acaso,10059504,794,1
+CL-00521,Chile,La Manto,La Manto,10059188,793,1
+CL-00524,Chile,Cielo,Cielo,10059311,406,1
+CL-00525,Chile,Veta Uno,Veta Uno,10059666,793,3
+CL-00533,Chile,Los Colorados,Los Colorados,10078142,794,1
+CL-00536,Chile,San Juan,San Juan,10058185,794,1
+CL-00542,Chile,Porvenir,Porvenir,10057518,636,1
+CL-00543,Chile,Margarita,Margarita,10058636,793,1
+CL-00546,Chile,Chañar Quemado,Chanar Quemado,10078161,977,1
+CL-00548,Chile,San Pablo,San Pablo,10058627,793,1
+CL-00551,Chile,Venus,Venus,10057519,598,1
+CL-00553,Chile,La Compañía,La Compania Uno,10058796,580,2
+CL-00557,Chile,Sosita,Sositas,10078129,543,1
+CL-00564,Chile,Teresita,Teresita,10059050,796,4
+CL-00568,Chile,San Pedro,San Pedro,10059746,795,1
+CL-00570,Chile,Maria Bonita,Maria Bonita,10107008,795,2
+CL-00573,Chile,Dieciochera,Dieciochera,10059665,794,1
+CL-00574,Chile,La Verde,La Verde,10059596,849,1
+CL-00576,Chile,La Fortuna,La Fortuna,10059956,795,1
+CL-00577,Chile,La Cobre,La Cobre,10059858,795,1
+CL-00578,Chile,Navarra,Navarra,10059912,793,1
+CL-00580,Chile,Victoria,Victoria,10059995,795,1
+CL-00581,Chile,Azulina,Azulina,10105073,795,1
+CL-00582,Chile,Zapallo,Zapallo,10060100,794,1
+CL-00592,Chile,Parafina,Parafina,10060034,383,2
+CL-00594,Chile,Carmen,Carmen,10058178,418,2
+CL-00595,Chile,San Manuel,San Manuel,10104531,765,1
+CL-00602,Chile,La Hedionda,La Hedionda,10058789,705,1
+CL-00603,Chile,Carrera Pinto,Carrera Pinto,10058792,842,1
+CL-00604,Chile,Caletones de Puquios,Caletones De Puquios,10104720,840,2
+CL-00605,Chile,Abundancia,Abundancia,10058212,850,1
+CL-00608,Chile,Republicana,Republicana,10104708,764,1
+CL-00609,Chile,Resguardo,Resguardo 3,10058788,382,2
+CL-00613,Chile,Dulcinea,Dulcinea,10058086,643,2
+CL-00615,Chile,Farellones,Farellones,10104716,174,1
+CL-00629,Chile,Tucúcara,Tucucara,10059493,658,1
+CL-00630,Chile,Beatriz,Beatriz,10104795,789,1
+CL-00634,Chile,San Lorenzo,San Lorenzo,10059739,356,1
+CL-00639,Chile,Cautiva,Cautiva,10059949,690,2
+CL-00645,Chile,Los Azules,Los Azules-Romero,10058163,508,2
+CL-00651,Chile,Hamburgo,Hamburgo,10104757,793,1
+CL-00656,Chile,La Luna,La Luna,10059061,793,1
+CL-00659,Chile,Rosario,Rosario,10104653,307,1
+CL-00662,Chile,Monte Iris,Monte Iris,10104744,825,2
+CL-00665,Chile,Suerte,Suerte,10059024,975,1
+CL-00667,Chile,Españolita,Espanolita,10059141,349,2
+CL-00676,Chile,Compadre Norte,Compadre Norte,10058717,664,1
+CL-00682,Chile,La Suerte,Suerte,10078128,951,1
+CL-00688,Chile,La Suerte,Suerte,10104803,787,3
+CL-00691,Chile,Descubridora Este,Descubridora,10059393,918,1
+CL-00693,Chile,San Agustín 2,San Agustin,10059485,964,1
+CL-00696,Chile,Altamira,Altamira,10079707,281,1
+CL-00699,Chile,Domeyko,Domeyko,10060066,625,1
+CL-00701,Chile,Confusión,Confusion,10105083,679,1
+CL-00704,Chile,La Lora,La Lora,10059025,519,2
+CL-00705,Chile,Violeta,Violeta,10059167,485,4
+CL-00716,Chile,Manto Las Tres Gracias,Tres Gracias,10058209,266,1
+CL-00722,Chile,Pichanga,Pichanga,10105058,965,1
+CL-00732,Chile,Cerro Negro Norte,Cerro Negro Norte,10078163,692,2
+CL-00733,Chile,Cerro Negro Sur,Cerro Negro Sur,10078162,914,1
+CL-00737,Chile,Adrianitas,Adrianitas,10182286,807,1
+CL-00748,Chile,El Lunar,El Lunar,10105964,860,1
+CL-00757,Chile,India,India,10058860,794,1
+CL-00764,Chile,Angolinas,Angolinas,10059402,789,1
+CL-00779,Chile,San Pedro,San Pedro,10059212,605,1
+CL-00781,Chile,Mi Suerte,Mi Suerte,10058162,790,1
+CL-00790,Chile,Milonga,Milonga,10106993,794,1
+CL-00792,Chile,Caserón I y II,Caseron I Y Ii,10106997,794,1
+CL-00793,Chile,San Marcos,San Marcos,10059300,794,1
+CL-00795,Chile,Galenos,Galenos,10059036,794,1
+CL-00796,Chile,Juan José,Juan Jose,10104832,792,1
+CL-00798,Chile,Carmen,Carmen,10104939,793,1
+CL-00801,Chile,Andacollito,Andacollito,10059658,793,1
+CL-00804,Chile,San Antonio,San Antonio,10059849,794,1
+CL-00806,Chile,Deseada,Deseada Florida,10058155,858,1
+CL-00809,Chile,Santo Tomás,Santo Tomas,10059002,933,1
+CL-00810,Chile,Porvenir,Porvenir,10058543,794,1
+CL-00815,Chile,San Vicente-Viñitas,San Vicente  Vinitas,10078130,893,1
+CL-00821,Chile,La Cobriza,La Cobriza,10058908,799,1
+CL-00823,Chile,Honorina,Honorina,10059527,794,1
+CL-00825,Chile,La Capitana,La Capitana,10059330,909,1
+CL-00831,Chile,San Antonio,San Antonio,10107002,973,1
+CL-00833,Chile,La Suerte-Lucifer,La Suerte-Lucifer,10104749,953,1
+CL-00834,Chile,Sol Naciente,Sol Naciente,10059874,797,1
+CL-00838,Chile,San José,San Jose,10105033,659,1
+CL-00841,Chile,Elisa,Elisa-Ladrillo,10058093,793,2
+CL-00842,Chile,La Union,La Union,10059587,396,1
+CL-00846,Chile,Los Tornos,Los Tornos,10059127,942,1
+CL-00858,Chile,San Pablo,San Pablo,10059059,793,1
+CL-00867,Chile,Relincho,Relincho,10104709,794,1
+CL-00882,Chile,Espejuelo,Espejuelo,10059314,680,1
+CL-00890,Chile,Rosario,Rosario,10058673,937,2
+CL-00891,Chile,Cubana,Cubana,10059748,689,1
+CL-00895,Chile,Porvenir,Porvenir,10059861,547,3
+CL-00899,Chile,Ñisñiles,Nisniles,10059668,276,1
+CL-00907,Chile,Quebrada Los Quemados,Quebrada Los Quemados,10058985,677,1
+CL-00909,Chile,Berta,Berta,10060072,574,1
+CL-00913,Chile,La Negra,La Negra,10058799,769,1
+CL-00914,Chile,Despreciada,Despreciada,10059312,690,1
+CL-00916,Chile,Cerro Blanco,Cerro Blanco,10059361,821,1
+CL-00928,Chile,Cruz,Cruz,10059130,848,1
+CL-00930,Chile,Zapallo,Zapallo,10104722,830,1
+CL-00931,Chile,Sudamerica,Sudamerica,10058883,350,2
+CL-00933,Chile,Berta,Berta,10059193,295,1
+CL-00935,Chile,Arenilla,Arenillas,10106137,888,1
+CL-00940,Chile,Pelícano,Pelicano,10104894,215,1
+CL-00942,Chile,Lechuza,Lechuza,10104726,751,1
+CL-00947,Chile,Elvira,Elvira,10059510,576,1
+CL-00950,Chile,Amanda,Amanda,10059603,700,1
+CL-00954,Chile,La Colorada,Colorada,10059670,864,1
+CL-00958,Chile,La Panta,Panta,10058644,606,2
+CL-00959,Chile,La Carmelita,Carmelita,10058884,685,1
+CL-00964,Chile,Asia,Asia,10058107,794,1
+CL-00965,Chile,Estrella,Estrella,10059060,793,1
+CL-00967,Chile,Fresia,Fresia,10059604,795,1
+CL-00969,Chile,Los Barros,Los Barros,10059318,794,1
+CL-00971,Chile,La Escondida,La Escondida,10104982,793,1
+CL-00975,Chile,El Piojo,Piojo,10059424,793,1
+CL-00980,Chile,Covadonga,Covadonga,10059863,793,1
+CL-00982,Chile,Cerro Negro,Cerro Negro-Tunillas-Pocitos  Cristales,10105973,793,1
+CL-01011,Chile,Quiteria,Quiteria,10107007,433,1
+CL-01018,Chile,Mantos Abandonados,San Jorge Y Mantos Abandonados,10059494,684,1
+CL-01025,Chile,Rejas de Oro,Rejas De Oro,10059850,766,1
+CL-01030,Chile,Millonaria,Millonaria,10105043,815,2
+CL-01037,Chile,Hornos,Hornos,10104534,130,1
+CL-01041,Chile,Remales,Remales,10058616,756,1
+CL-01042,Chile,Reconquista,Reconquista,10058618,745,1
+CL-01046,Chile,Saturno,Saturno,10058864,835,1
+CL-01048,Chile,Mantos,Los Mantos,10059037,863,1
+CL-01055,Chile,El Peñón,El Penon,10058625,767,1
+CL-01056,Chile,La Zunilda,La Zunilda,10058869,779,1
+CL-01083,Chile,Marta,Marta,10104765,811,1
+CL-01084,Chile,Recuerdo,Recuerdo,10060125,919,1
+CL-01086,Chile,Chimoza,Chimoza,10058958,760,2
+CL-01087,Chile,Buena,Buena,10106998,801,1
+CL-01089,Chile,Rajo,Rajo,10104767,520,3
+CL-01090,Chile,Andacollo,Andacollo,10058973,888,1
+CL-01096,Chile,Año Nuevo,Ano Nuevo,10058975,809,1
+CL-01107,Chile,Odiosa,Odiosa,10058965,831,2
+CL-01109,Chile,La Atrapada,La Atrapada,10058966,745,1
+CL-01111,Chile,Generosa,Generosa Y Socavon,10104536,758,1
+CL-01112,Chile,Farola (Altair),Farola,10058967,442,2
+CL-01115,Chile,Esperanza I,Esperanza,10058968,772,1
+CL-01117,Chile,Cafetal,Cafetal,10058970,977,1
+CL-01118,Chile,Miyaray,Miyaray,10058971,899,1
+CL-01122,Chile,Cerro Petaquitas,Cerro Petaquitas,10058986,926,1
+CL-01123,Chile,Hildebrando,Hildebrando,10058991,813,1
+CL-01124,Chile,Mantos de La Rosa,Mantos De La Rosa,10058990,821,1
+CL-01126,Chile,Santa Teresita,Santa Teresita,10107001,726,1
+CL-01146,Chile,Los Plomos,Los Plomos,10104549,892,1
+CL-01153,Chile,Empego,Empego,10059660,845,1
+CL-01168,Chile,Las Negritas,Las Negritas,10059990,826,1
+CL-01172,Chile,Jote,Jote,10060037,392,2
+CL-01173,Chile,Luisa,Luisa,10105072,803,1
+CL-01183,Chile,San Pedro,San Pedro,10059129,879,1
+CL-01192,Chile,Capacho I y II,Capacho I Y Ii,10059087,837,3
+CL-01196,Chile,Sonia,Sonia,10059102,548,1
+CL-01198,Chile,Escondida,Escondida,10059114,878,1
+CL-01201,Chile,Defensa,Defensa,10059116,810,1
+CL-01202,Chile,Escondida,Escondida-Portezuelo,10104813,842,2
+CL-01204,Chile,Verano 70,Verano 70,10059126,888,1
+CL-01208,Chile,Pisagua,Pisagua,10104812,921,1
+CL-01214,Chile,Desolada,Desolada,10107004,820,1
+CL-01215,Chile,Milagros,Milagros,10059021,887,1
+CL-01223,Chile,San Pedro,San Pedro,10059181,817,1
+CL-01235,Chile,Jardín,El Jardin,10106996,924,1
+CL-01251,Chile,La Brillante,La Brillante,10059853,777,3
+CL-01252,Chile,La Flor del Llano,Flor Del Llano,10059796,918,1
+CL-01255,Chile,Escondida,La Escondida,10059953,996,1
+CL-01262,Chile,Marte W,Marte,10182170,903,1
+CL-01267,Chile,Quebrada de Vizcachas,Quebrada De Vizcachas,10058573,797,1
+CL-01268,Chile,La Turca,La Turca,10059034,822,1
+CL-01270,Chile,La Leona,La Leona Y Azufrada,10059173,318,1
+CL-01306,Chile,La Coipa Vieja,La Coipa,10206675,736,1
+CL-01315,Chile,Kuroki,Kuroki,10104529,34,2
+CL-01316,Chile,Laura,Laura,10058080,326,4
+CL-01322,Chile,Montecristo,Monte Cristo,10058081,447,3
+CL-01333,Chile,Bolaco,Bolaco,10104819,807,1
+CL-01340,Chile,Morena,La Morena,10104707,869,1
+CL-01345,Chile,Pirula,Pirula,10078134,342,1
+CL-01350,Chile,Escapada,Escapada,10104551,992,1
+CL-01355,Chile,San Manuel,San Manuel I,10059329,772,2
+CL-01358,Chile,San Manuel II,San Manuel Ii,10059436,804,1
+CL-01361,Chile,San Juan,San Juan,10059759,913,1
+CL-01362,Chile,Santa Teresita,Santa Teresita,10059581,809,1
+CL-01389,Chile,Santa Laura II,Santa Laura,10059296,943,1
+CL-01391,Chile,Carmencita,Carmencita,10058951,777,1
+CL-01394,Chile,La Fortuna,La Fortuna,10059584,868,1
+CL-01400,Chile,Coloso,El Coloso,10059000,450,1
+CL-01405,Chile,Punta de Lobos,Punta De Lobos,10104862,631,1
+CL-01406,Chile,Bella Ester,Bella Ester,10097442,428,1
+CL-01408,Chile,Longotoma,Longotoma,10104921,908,1
+CL-01409,Chile,Amada,Amada,10059583,913,1
+CL-01411,Chile,Berta,Berta Iv,10059655,916,1
+CL-01429,Chile,Golondrina,Golondrina,10058716,865,1
+CL-01432,Chile,Caballo Muerto,Caballo Muerto,10058851,206,1
+CL-01453,Chile,Judith,Judith - Alaska,10059621,611,2
+CL-01471,Chile,Porvenir 1,Porvenir,10058868,490,2
+CL-01473,Chile,Descubridora de Quebrada Seca,Descubridora,10059041,751,1
+CL-01477,Chile,Lobas 1,Lobas,10059179,501,1
+CL-01491,Chile,Hugo 1,Hugo,10058867,909,1
+CL-01497,Chile,Pepa de Oro,Pepa De Oro,10059302,838,1
+CL-01561,Chile,Costa Rica 2,Costa Rica,10058184,290,1
+CL-01570,Chile,San Carlos,San Carlos,10059954,864,1
+CL-01575,Chile,Santa Rosa 1,Santa Rosa,10059993,800,1
+CL-01600,Chile,Valenciana 2,Valencia,10060039,522,1
+CL-01653,Chile,Flor del Llano,La Flor Del Llano,10058183,713,1
+CL-01662,Chile,Volcàn,Volcan,10058638,391,1
+CL-01665,Chile,Viviana,Viviana Sur,10059190,522,2
+CL-01667,Chile,La Culebra Norte,La Culebra,10059600,562,2
+CL-01671,Chile,San Carlos,San Carlos-San Florencio,10059420,558,1
+CL-01675,Chile,Descarpada,Descarpada,10104970,794,2
+CL-01679,Chile,Alemana Norte,Alemana Norte,10059860,794,1
+CL-01684,Chile,La Verde,La Verde,10104673,795,1
+CL-01687,Chile,Las Breas,Las Breas,10058640,795,1
+CL-01695,Chile,Elena,Elena,10059419,793,1
+CL-01696,Chile,Magdalena,Magdalena,10059506,794,1
+CL-01700,Chile,Algarrobo,Algarrobo,10060036,793,1
+CL-01704,Chile,Cumbre,Cumbre,10059422,794,2
+CL-01706,Chile,Minilla,Minillas,10059602,529,2
+CL-01708,Chile,La Negrita,La Negrita,10104971,794,1
+CL-01711,Chile,K 23,K 23,10059862,793,1
+CL-01714,Chile,Rosario,Rosario,10059916,794,1
+CL-01718,Chile,Rosita,Rosita,10059998,794,1
+CL-01721,Chile,Esperanza,Esperanza,10107025,794,1
+CL-01724,Chile,El Salto,El Salto,10060103,794,1
+CL-01727,Chile,Fresia,Fresia,10060128,794,2
+CL-01731,Chile,Santa Rosa,Santa Rosa,10104566,794,1
+CL-01734,Chile,Angela,Angela O Santa Teresa,10059264,794,1
+CL-01741,Chile,Mantos San Jose,Mantos San Jose,10058803,793,1
+CL-01744,Chile,Despreciada,Despreciada,10058147,794,1
+CL-01745,Chile,Dos Amigos,Dos Amigos,10058988,794,1
+CL-01747,Chile,San Antonio,San Antonio,10059667,794,1
+CL-01749,Chile,Caldera,Caldera,10058882,795,1
+CL-01752,Chile,La Pepa,La Pepa,10059315,795,1
+CL-01755,Chile,Manto Verde,Manto Verde,10059421,794,1
+CL-01756,Chile,Fortuna,Fortuna,10059669,793,1
+CL-01762,Chile,Chifute,Chifute,10107026,793,1
+CL-01763,Chile,Los Manganesos,Los Manganesos,10104670,795,1
+CL-01764,Chile,Andacollo,Andacollo,10059046,794,1
+CL-01765,Chile,Cariola,Cariola,10059262,510,1
+CL-01766,Chile,El Plomo,El Plomo,10059183,794,1
+CL-01767,Chile,Galena,Galena,10059308,794,1
+CL-01768,Chile,Abastecedora,Abastecedora,10059413,794,1
+CL-01769,Chile,Bronce,Bronce,10059502,794,1
+CL-01770,Chile,Nueva Farellon,Nueva Farellon,10059911,794,1
+CL-01773,Chile,Amarilla,Amarilla,10107005,795,1
+CL-01777,Chile,Amolanas,Amolanas,10079708,814,1
+CL-01779,Chile,Andacollo,Andacollo,10059663,794,1
+CL-01781,Chile,Mirador,Mirador,10059744,794,1
+CL-01782,Chile,El Rincón,El Rincon,10059856,794,1
+CL-01783,Chile,Santa Rosa 1,Santa Rosa,10059049,761,2
+CL-01785,Chile,La Bronce,La Bronce,10058633,794,1
+CL-01787,Chile,Santa Elena,Santa Elena,10059187,794,1
+CL-01788,Chile,Homa,Homa,10059415,794,2
+CL-01790,Chile,Santa Ana,Santa Ana,10107014,794,1
+CL-01791,Chile,Reina,Reina,10059664,793,1
+CL-01792,Chile,La Bronce,La Bronce,10104980,794,1
+CL-01793,Chile,Dolores,Dolores,10059798,793,1
+CL-01794,Chile,Rosario,Rosario,10058632,795,2
+CL-01795,Chile,Rosario 1,Rosario 1,10104753,795,2
+CL-01796,Chile,Fiel Rosita,Fiel Rosita,10104800,794,1
+CL-01797,Chile,Estrella,Estrella,10059186,510,1
+CL-01858,Chile,Pique Pardo,Pique Pardo,10104968,319,4
+CL-01859,Chile,Rodime,Rodime,10104770,343,2
+CL-01860,Chile,Rivera,Rivera,10104771,291,2
+CL-01861,Chile,El Granate,El Granate,10058989,188,1
+CL-01868,Chile,Veta Negra,Veta Negra,10059589,406,1
+CL-01869,Chile,Abandonada,Abandonada,10059026,236,2
+CL-01901,Chile,Andacollo,Andacollo,10058852,455,2
+CL-01907,Chile,San Elias,San Elias,10059579,325,4
+CL-01923,Chile,Fresia,Fresia,10059952,529,6
+CL-01924,Chile,Esmeralda,Esmeralda I,10059257,661,2
+CL-01925,Chile,Mantos Gloria,Mantos Gloria,10058787,127,2
+CL-01931,Chile,Dos Amigos,Dos Amigos,10107013,239,2
+CL-01942,Chile,Piojenta,Piojenta,10107003,346,1
+CL-01950,Chile,Carrizalillo,Carrizalillo De Las Bombas Cu Mine,10068729,719,1
+CL-01957,Chile,Arenillas,Arenillas,10058534,202,1
+CL-01963,Chile,Todos Los Santos,Todos Los Santos,10058596,502,2
+CL-01964,Chile,Manto Ruso,Manto Ruso,10059344,471,2
+CL-01970,Chile,Argentina,Argentina,10058907,541,1
+CL-02091,Chile,Sicuni,Sicuni,10058223,696,2
+CL-02092,Chile,Quiullere,Quiullere,10058224,689,1
+CL-02098,Chile,San Sebastián,San Sebastian,10058236,931,1
+CL-02107,Chile,Mónica,Santa Monica,10057464,640,1
+CL-02122,Chile,Campanani,Campanani,10057467,623,1
+CL-02127,Chile,San Lorenzo,San Lorenzo,10057472,758,1
+CL-02128,Chile,Guanaco,Guanaco,10057471,698,1
+CL-02129,Chile,Patiño,Patino,10058226,349,1
+CL-02131,Chile,Cutipa,Cutipa,10058233,240,1
+CL-02132,Chile,Santa Isabel,Santa Isabel De Acha,10057473,194,1
+CL-02137,Chile,Sabinaya,Sabinaya,10058241,999,1
+CL-02138,Chile,Apacheta,Apacheta,10057564,715,1
+CL-02145,Chile,Prospecto Ticnámar,Ticnamar,10057454,699,1
+CL-02153,Chile,Gina Norte,Gina Norte,10058237,964,2
+CL-02158,Chile,San Javier,San Javier,10058281,563,1
+CL-02175,Chile,El Salar,El Salar,10104412,709,1
+CL-02186,Chile,Casa Grande,Casa Grande,10057577,778,1
+CL-02187,Chile,Miramar,Miramar,10058263,876,1
+CL-02189,Chile,San Luis de la Pampa,San Luis,10058258,850,1
+CL-02201,Chile,El Chino,El Chino,10058265,577,1
+CL-02204,Chile,Tana,Tana,10057477,976,1
+CL-02225,Chile,Quebrada Guacesiña,Quebrada Guacesina,10058269,950,1
+CL-02226,Chile,Guacesiña,Guacesina,10058270,755,1
+CL-02231,Chile,Vilta,Vilta,10057566,674,1
+CL-02235,Chile,San Lorenzo de Huara,San Lorenzo,10057546,751,1
+CL-02248,Chile,San Juan de Mocha-Esmeralda,San Juan,10057574,703,1
+CL-02251,Chile,Violeta,Violeta,10057569,756,1
+CL-02256,Chile,Chiflón,Chiflon,10057548,595,2
+CL-02257,Chile,Tres Puntas,Tres Puntas,10058297,683,2
+CL-02264,Chile,Cucho,Cucho,10058300,296,2
+CL-02266,Chile,Santa Rosa,Santa Rosa,10058302,912,1
+CL-02272,Chile,Contacto,Contacto,10058313,862,1
+CL-02273,Chile,Guantaca,Guantaca,10058310,687,1
+CL-02278,Chile,Huantajaya,Huantajaya,10057561,626,1
+CL-02287,Chile,Cerro Colorado,Cerro Colorado,10279968,471,1
+CL-02295,Chile,Gualchagua,Gualchagua,10058306,841,1
+CL-02296,Chile,Columtucsa,Columtucsa,10057541,965,1
+CL-02298,Chile,Rio Tinto Norte,Rio Tinto Norte,10104401,452,1
+CL-02304,Chile,Jauja,Jauja,10104408,641,1
+CL-02307,Chile,Pila,Pila,10057537,202,1
+CL-02309,Chile,Santiago,Santiago,10058220,338,1
+CL-02312,Chile,Labranza,Labranza,10104400,780,2
+CL-02313,Chile,Infiernillo,Infiernillo,10057536,392,1
+CL-02314,Chile,Hundida,Hundida,10057535,405,1
+CL-02316,Chile,Sofía,Sofia,10057533,416,1
+CL-02318,Chile,Sitilca Vieja,Sitilca,10104399,524,1
+CL-02319,Chile,Socavón,Socavon,10104583,681,1
+CL-02321,Chile,Rosa,Rosamelia,10057531,93,1
+CL-02323,Chile,Santa Rosa,Santa Rosa,10106978,149,1
+CL-02327,Chile,Morro,Morro,10058314,862,1
+CL-02331,Chile,San Carlos,San Carlos,10057486,869,1
+CL-02348,Chile,Victoria,Victoria,10057527,801,1
+CL-02349,Chile,Punta Malla II,Punta Malla Ii,10058316,582,1
+CL-02350,Chile,Punta Malla,Punta Malla,10058317,314,1
+CL-02353,Chile,Caballuno,Caballuno,10104410,983,1
+CL-02355,Chile,Carmen,Carmen,10058318,670,1
+CL-02357,Chile,Caturra Norte,Caturra Norte,10058320,818,1
+CL-02361,Chile,Caturra Vieja,Caturra Vieja,10058321,315,1
+CL-02367,Chile,Desafío,Desafio,10057498,340,1
+CL-02369,Chile,Géminis,Geminis,10058330,667,1
+CL-02371,Chile,Salinas Río Seco,Salinas Rio Seco,10058334,854,2
+CL-02373,Chile,Torrecilla,Torrecilla,10058332,859,1
+CL-02379,Chile,Palmira,Palmira,10058274,748,1
+CL-02384,Chile,Majala,Majala,10057493,955,1
+CL-02387,Chile,San Guillermo,San Guillermo,10058339,989,1
+CL-02388,Chile,Las Porfiadas,Las Porfiadas,10057494,720,1
+CL-02389,Chile,Catigña,Catigna,10104390,860,2
+CL-02391,Chile,Pasaca,Pasaca,10104587,998,1
+CL-02395,Chile,Flor de Tarapacá Baja,Flor De Tarapaca Baja,10058325,607,1
+CL-02397,Chile,Cóndor,Condor,10058327,487,1
+CL-02401,Chile,Malta,Malta,10057565,539,1
+CL-02403,Chile,Colcol,Colcol,10057492,850,1
+CL-02410,Chile,Huinquintipa,Huinquintipa Cu Mine,10068733,630,1
+CL-02426,Chile,Ascensión,Ascension,10079715,125,1
+CL-02436,Chile,Haydeé,Haydee,10057507,941,1
+CL-02439,Chile,Miura,Miura,10104394,634,1
+CL-02440,Chile,Los Granados,Los Granados,10057505,695,1
+CL-02442,Chile,Pirula,Pirula,10058355,722,1
+CL-02443,Chile,Anita,Anita,10058359,832,1
+CL-02447,Chile,Hundida,Hundida,10104594,585,1
+CL-02449,Chile,Jovita,Jovita,10058352,589,1
+CL-02458,Chile,La Esperanza,La Esperanza,10058360,931,1
+CL-02467,Chile,La Borracha,La Borracha,10058349,661,1
+CL-02487,Chile,Poderosa,La Poderosa,10057570,329,3
+CL-02489,Chile,San Nicolás,San Nicolas,10058337,682,1
+CL-02490,Chile,Don Manuel,Don Manuel,10104589,638,1
+CL-02494,Chile,Jilguero,Jilguero,10058340,561,3
+CL-02512,Chile,Inesperada,Inesperada,10058486,832,1
+CL-02514,Chile,San pedro,San Pedro,10058577,898,1
+CL-02515,Chile,Riverana,Riverana Potrero,10058052,582,1
+CL-02518,Chile,Amapola,Amapola Dalia,10059281,902,1
+CL-02522,Chile,Don Rupa,Don Rupa,10104961,872,1
+CL-02523,Chile,Milarka,Milarka,10059725,707,2
+CL-02524,Chile,Despreciada,Despreciada,10059781,957,1
+CL-02525,Chile,Francia II,Francia Ii,10105016,729,1
+CL-02526,Chile,San juan,San Juan,10105023,642,1
+CL-02529,Chile,Hortensia,Hortensia,10059013,829,2
+CL-02533,Chile,Veta Gruesa,Veta Gruesa,10059477,653,2
+CL-02534,Chile,Sofia,Sofia,10059572,815,1
+CL-02536,Chile,La Luisa,La Luisa,10104973,724,1
+CL-02537,Chile,Descubridora,Descubridora,10058044,560,2
+CL-02538,Chile,Ema Luisa,Ema Luisa,10104516,840,1
+CL-02539,Chile,Farellon,Farellon,10059897,766,1
+CL-02541,Chile,Candelaria,Candelaria,10059982,657,1
+CL-02542,Chile,Los Marios,Los Marios,10078143,717,1
+CL-02544,Chile,Franklin,Franklin,10105057,639,1
+CL-02545,Chile,Teresa,Teresa,10105070,841,1
+CL-02547,Chile,Sierra Cachiyuyal Este,Sierra Cachiyuyal Este,10058837,706,1
+CL-02548,Chile,Sierra Cachiyuyal Sur,Sierra Cachiyuyal Sur,10104638,724,1
+CL-02549,Chile,Cerro de La Peineta,Cerro De La Peineta,10104786,690,1
+CL-02550,Chile,Sandon,Sandon,10058575,760,1
+CL-02551,Chile,Juana,Juana O  Vaquillas,10058058,643,1
+CL-02553,Chile,Corpus Cristi,Corpus Cristi,10058842,679,1
+CL-02554,Chile,Juana,Juana,10059017,647,1
+CL-02555,Chile,Clementina,Clementina,10059161,377,2
+CL-02556,Chile,Ecuatoriana,Ecuatoriana,10104857,708,1
+CL-02557,Chile,Cifuncho,Cifuncho,10059387,484,1
+CL-02559,Chile,San Luis,San Luis,10104934,779,1
+CL-02561,Chile,Aguada,Aguada,10059728,598,1
+CL-02562,Chile,Luzbel,Luzbel,10058581,793,1
+CL-02563,Chile,Silvita,Silvita,10058841,765,1
+CL-02565,Chile,Argolla,Argolla,10059160,739,1
+CL-02566,Chile,Santa fe,Santa Fe,10059284,471,1
+CL-02567,Chile,Vicuña Mackena,Vicuna Mackena,10059386,486,1
+CL-02568,Chile,Química,Quimica,10104917,732,1
+CL-02570,Chile,Unión,Union,10059646,735,1
+CL-02574,Chile,California,California,10059899,639,3
+CL-02583,Chile,Jackie,Jackie,10104724,895,1
+CL-02585,Chile,Inesperada,Inesperada,10059784,671,1
+CL-02586,Chile,Porvenir,Porvenir,10058768,734,1
+CL-02592,Chile,Renato,Renato,10104714,620,8
+CL-02597,Chile,Altamira,Altamira,10058774,785,1
+CL-02598,Chile,Los Angelitos,Los Angelitos,10058779,537,1
+CL-02601,Chile,Huantajayita,Huantajayita,10057587,748,1
+CL-02604,Chile,Azulillo,Azulillo,10104414,939,1
+CL-02605,Chile,Lala,Lala,10104725,786,1
+CL-02606,Chile,Recuperación,Recuperacion,10058771,742,1
+CL-02608,Chile,Fairuz,Fairuz,10058772,591,1
+CL-02610,Chile,Atahualpa,Atahualpa,10058839,854,1
+CL-02612,Chile,Ronald,Ronald,10104742,765,1
+CL-02613,Chile,Coca,Coca,10058845,904,1
+CL-02618,Chile,Despreciada,Despreciada,10104741,993,1
+CL-02619,Chile,Eva,Eva,10059018,685,1
+CL-02620,Chile,Dudosa,Dudosa,10104826,576,1
+CL-02621,Chile,Mercurio,Mercurio,10059285,946,1
+CL-02623,Chile,San Gregorio,San Gregorio O San Jose,10104740,907,1
+CL-02624,Chile,Maruja,Maruja,10059016,906,1
+CL-02625,Chile,Megaton,Megaton,10059159,696,1
+CL-02626,Chile,Don Hugo,Don Hugo,10059283,652,1
+CL-02628,Chile,Merceditas,Merceditas,10059479,563,2
+CL-02629,Chile,Cuchufleta,Cuchufleta,10059574,709,1
+CL-02630,Chile,Arenillas,Arenillas O Filomena,10059645,707,2
+CL-02632,Chile,Santa Rita,Santa Rita,10104994,780,1
+CL-02633,Chile,Los Marito,Los Marito,10059834,564,1
+CL-02634,Chile,San pedro,San Pedro,10104694,243,1
+CL-02635,Chile,Rosario del Llano,Rosario Del Llano,10058840,572,1
+CL-02637,Chile,Carmen Rosa,Carmen Rosa,10104825,764,1
+CL-02638,Chile,Gladys,Gladys,10058055,543,1
+CL-02639,Chile,Victoria,Victoria,10059158,940,1
+CL-02641,Chile,Santa Ana,Santa Ana,10059384,737,1
+CL-02642,Chile,Pirula,Pirula,10059478,415,1
+CL-02646,Chile,Flor de Te,Flor De Te,10059782,697,1
+CL-02648,Chile,Quebrada del Manto,Quebrada Del Manto,10104787,743,1
+CL-02651,Chile,Incahuasi,Incahuasi,10104668,594,1
+CL-02653,Chile,Hidalgo,Hidalgo,10058588,887,1
+CL-02654,Chile,Cobrizas,Cobrizas,10104743,799,1
+CL-02655,Chile,Mantos Overos,Mantos Overos,10059649,206,2
+CL-02656,Chile,Simple vista,Simple Vista,10059165,708,2
+CL-02659,Chile,Pabla,Pabla,10059484,724,2
+CL-02660,Chile,Don Rigoberto,Don Rigoberto,10059578,690,2
+CL-02662,Chile,Las Teteras,Las Teteras,10104693,688,1
+CL-02663,Chile,Blanca Torres,Blanca Torres,10104522,862,1
+CL-02664,Chile,Barcaza,Barcaza,10059838,725,2
+CL-02665,Chile,Paula,Paula,10059901,289,2
+CL-02667,Chile,Arbia,Arbia,10059985,648,4
+CL-02673,Chile,Republicana,Republicana,10058827,678,1
+CL-02674,Chile,Berta,Berta,10058836,910,1
+CL-02676,Chile,Despreciada,Despreciada,10104791,479,4
+CL-02679,Chile,Austriaca,Austriaca,10104715,682,2
+CL-02680,Chile,Pilarica Este y Oeste,Pilarica Este Y Oeste,10058781,469,1
+CL-02681,Chile,Huanillos,Huanillos,10105077,777,1
+CL-02682,Chile,Los Alfonsos,Los Alfonsos,10058587,702,1
+CL-02684,Chile,Los Pepes,Los Pepes,10059164,803,1
+CL-02685,Chile,Olga,Olga,10059288,874,1
+CL-02686,Chile,Cuatro Amigos,Cuatro Amigos,10059391,743,1
+CL-02687,Chile,Anita,Anita-Consuelo,10059483,623,1
+CL-02688,Chile,Patricia,Patricia,10104935,674,1
+CL-02689,Chile,San Antonio,San Antonio,10104963,955,1
+CL-02692,Chile,Prospecto Sierra Overa,Sierra Overa,10059900,600,1
+CL-02693,Chile,Chatal,Chatal,10059390,756,1
+CL-02694,Chile,Mateo,Mateo,10105969,604,1
+CL-02695,Chile,Pampa Sierra Overa,Pampa Sierra Overa,10059577,529,1
+CL-02696,Chile,San Pablo,San Pablo,10059648,751,1
+CL-02697,Chile,Zapatilla,Zapatilla,10104975,891,1
+CL-02698,Chile,Teresa de Colmo,Teresa De Colmo,10058046,627,1
+CL-02699,Chile,Liliana,Liliana,10104995,512,1
+CL-02701,Chile,Teresa de Colmo Chica,Teresa De Colmo Chica,10104827,677,1
+CL-02702,Chile,Corea,Corea,10104677,747,1
+CL-02712,Chile,Gladys,Gladys,10058805,724,1
+CL-02715,Chile,Leonidas,Leonidas,10104727,768,3
+CL-02720,Chile,Felix Peña,Felix Pena,10058651,703,1
+CL-02726,Chile,El Aromo,El Aromo,10104422,817,1
+CL-02728,Chile,Guacazul,Guacazul,10057612,717,1
+CL-02733,Chile,Prospecto Quebrada Aguas Blancas,Quebrada Aguas Blancas,10057609,731,1
+CL-02735,Chile,Mal Paso,Mal Paso,10104421,762,1
+CL-02742,Chile,Chesterfield,Chesterfield,10104420,873,1
+CL-02743,Chile,Galenosa,Galenosa,10057600,245,1
+CL-02745,Chile,Prospecto Sector Este de Cerro El Ancla,Este De Cerro El Ancla,10057604,905,1
+CL-02747,Chile,Tovakú,Tovaku,10057602,675,1
+CL-02750,Chile,Campamento,Campamento,10057599,782,1
+CL-02751,Chile,Romulo,Romulo,10104418,668,1
+CL-02752,Chile,Valenciana,Valenciana,10057598,853,1
+CL-02759,Chile,El Abra,El Abra,10157931,910,1
+CL-02761,Chile,Prospecto Exótico,Exotico,10057588,617,1
+CL-02764,Chile,Lagarto,Lagarto,10057584,673,1
+CL-02767,Chile,Rica Aventura,Rica Aventura,10057822,771,1
+CL-02768,Chile,Rincon,Rincon,10057821,487,1
+CL-02771,Chile,Rakelmar,Rakelmar,10057814,649,1
+CL-02772,Chile,Restauradora,Restauradora,10057813,752,2
+CL-02778,Chile,Esperanza,Esperanza,10057590,964,1
+CL-02779,Chile,Conchi Viejo,Conchi Viejo,10104462,323,1
+CL-02781,Chile,Diogenes,Diogenes,10104413,738,1
+CL-02785,Chile,Africana,Africana,10104488,787,1
+CL-02787,Chile,Etelvina,Etelvina,10057918,637,1
+CL-02797,Chile,Condor,Condor,10057924,793,1
+CL-02807,Chile,Fortuna,Fortuna,10057931,872,1
+CL-02809,Chile,Riqueza,Riqueza,10057932,720,4
+CL-02813,Chile,Esperanza,Esperanza,10057935,888,1
+CL-02814,Chile,Atlas II,Atlas,10057936,674,1
+CL-02816,Chile,Pilar,Pilar,10057937,951,1
+CL-02817,Chile,San Manuel,San Manuel,10104498,676,2
+CL-02818,Chile,Rosita,Rosita,10057938,794,1
+CL-02819,Chile,San Juan,San Juan,10057939,884,1
+CL-02822,Chile,Manto Libertad,Manto Libertad,10057941,610,1
+CL-02823,Chile,diana,Diana,10057849,877,1
+CL-02826,Chile,Veleidosa,Veleidosa,10104500,726,4
+CL-02829,Chile,Dos Hermanos,Dos Hermanos,10057945,878,1
+CL-02830,Chile,Domeyko,Domeyko-Aurora-Caseron,10057946,559,1
+CL-02831,Chile,Santa Angela,Santa Angela,10057947,847,1
+CL-02832,Chile,Paz,Paz,10104502,855,1
+CL-02834,Chile,Maria,Maria,10058031,648,2
+CL-02836,Chile,Mirador Norte,Mirador Norte,10057980,769,1
+CL-02837,Chile,La Flor de la Suerte,Flor De La Suerte,10057979,812,1
+CL-02839,Chile,Mujer,Mujer,10058032,619,1
+CL-02840,Chile,Andina,Andina,10058033,730,1
+CL-02841,Chile,Tornasol,Tornasol,10057850,619,1
+CL-02842,Chile,La Americana,La Americana,10057948,670,1
+CL-02843,Chile,Prospecto Las Vegas,Las Vegas,10057949,652,1
+CL-02845,Chile,Jarosita,Jarosita,10057950,721,1
+CL-02847,Chile,Texas,Texas,10104461,751,1
+CL-02848,Chile,Calameña,Calamena,10057842,867,1
+CL-02852,Chile,Santa Monica,Santa Monica,10057833,757,3
+CL-02853,Chile,Mantos de la Luna,Mantos De La Luna,10057834,966,1
+CL-02854,Chile,Omega,Omega,10104457,791,2
+CL-02855,Chile,Carmen,Carmen-Florencia,10104514,561,1
+CL-02856,Chile,Pajarito,Pajarito,10057830,550,2
+CL-02859,Chile,Bandurrias,Bandurrias,10079741,640,1
+CL-02863,Chile,Sofia,Sofia,10057823,589,3
+CL-02865,Chile,Lealtad,Lealtad,10057820,609,1
+CL-02867,Chile,Copa,Copa,10057812,651,5
+CL-02872,Chile,Buena Vista,Buena Vista,10057811,684,1
+CL-02873,Chile,Santa Malvina,Santa Malvina,10057805,768,1
+CL-02875,Chile,Irene,Irene,10104460,989,1
+CL-02876,Chile,Prospecto El Inca,El Inca,10057952,646,2
+CL-02884,Chile,Porvenir,Porvenir,10057957,758,1
+CL-02885,Chile,Santa Genoveva,Santa Genoveva,10057958,776,1
+CL-02886,Chile,Tres compadres,Tres Compadres,10057959,491,1
+CL-02887,Chile,San Salvador,San Salvador,10057960,764,1
+CL-02889,Chile,La Fiesta,La Fiesta,10057962,860,1
+CL-02891,Chile,San Manuel,San Manuel,10057964,755,1
+CL-02893,Chile,Carmen,Carmen,10057966,735,4
+CL-02898,Chile,Alicia Victoria,Alicia Victoria,10057971,689,2
+CL-02907,Chile,Leonor,Leonor/Tesoro,10304212,290,1
+CL-02911,Chile,Andacollo,Andacollo,10057977,553,1
+CL-02914,Chile,Incahuasi,Incahuasi,10057832,809,1
+CL-02915,Chile,Agua Verde,Agua Verde,10057825,807,1
+CL-02917,Chile,Mirijte,Mirijte,10057815,890,1
+CL-02919,Chile,Cerro Verde,Cerro Verde,10104459,729,2
+CL-02920,Chile,San Santiago,San Santiago,10057837,791,1
+CL-02921,Chile,Santa Clara,Santa Clara,10104452,441,1
+CL-02922,Chile,Santa Juana,Santa Juana-Marina,10057781,341,1
+CL-02924,Chile,Andacollo,Andacollo,10057767,945,1
+CL-02928,Chile,Buena Esperanza,Buena Esperanza,10057797,717,1
+CL-02929,Chile,Mantos del Pacífico,Mantos Del Pacifico,10057794,320,1
+CL-02930,Chile,Mantos del Sol,Mantos Del Sol,10057795,687,1
+CL-02932,Chile,Santa Ana,Santa Ana,10104451,769,1
+CL-02933,Chile,Flor de Tames,Flor De Tames,10057777,498,1
+CL-02934,Chile,Numancia,Numancia,10057796,618,1
+CL-02936,Chile,Rio Tinto,Rio Tinto,10057772,922,1
+CL-02937,Chile,Susana,Susana,10058034,939,1
+CL-02938,Chile,de los toros,De Los Toros,10104449,756,1
+CL-02945,Chile,Polo Artico y Polo Norte,Polo Artico Y Polo Norte,10057766,300,2
+CL-02948,Chile,Prospectos de Mantos Contreras,Mantos Contreras,10057754,840,1
+CL-02949,Chile,Las Urbinas,Urbina,10057752,900,1
+CL-02951,Chile,Cerritos Bayos,Cerritos Bayos I,10057778,598,1
+CL-02952,Chile,La Princesa,La Princesa,10057769,848,1
+CL-02954,Chile,Dolores,Dolores,10057788,886,1
+CL-02958,Chile,Santa Rosa,Santa Rosa,10057802,682,1
+CL-02959,Chile,Angelica,Angelica,10104456,116,1
+CL-02961,Chile,Dinko I,Dinko Ii,10057792,491,3
+CL-02964,Chile,San Martin,San Martin,10057790,739,1
+CL-02976,Chile,Farellon,Farellon,10057789,722,2
+CL-02977,Chile,Copihue,Copihue,10057784,702,1
+CL-02982,Chile,La Esperanza,La Esperanza,10057776,635,1
+CL-02983,Chile,Santa Rosa,Santa Rosa,10057793,726,1
+CL-02985,Chile,San Eduardo,San Eduardo,10104450,886,1
+CL-02986,Chile,Prospecto Pelón,Pelon,10057759,862,1
+CL-02988,Chile,San Porfirio,San Porfirio,10104446,943,1
+CL-02991,Chile,Mercedes,Mercedes-Problema,10057740,898,1
+CL-02992,Chile,Viruca,Viruca,10057731,662,1
+CL-02993,Chile,Viruca,Viruca Ii,10057773,797,1
+CL-02994,Chile,Seis de Mayo,Seis De Mayo,10057719,887,1
+CL-02995,Chile,Vinchuca,Vinchuca,10057715,646,1
+CL-02996,Chile,Escondida,Escondida,10057705,808,1
+CL-02997,Chile,Elenita,Elenita,10280096,809,1
+CL-02998,Chile,Gregoria,Gregoria,10057749,595,3
+CL-02999,Chile,Pampa Lina,Pampa Lina,10057748,854,1
+CL-03003,Chile,Millonaria,Millonaria,10057742,663,1
+CL-03006,Chile,Salvadora,Salvadora,10057737,686,2
+CL-03010,Chile,Catalina,Catalina -Santiaguina,10106980,888,1
+CL-03017,Chile,Copuchita,Copuchita,10104440,986,1
+CL-03019,Chile,La Compañía,La Compania,10057717,886,1
+CL-03021,Chile,Marietta,Marietta,10057716,497,1
+CL-03022,Chile,Codiciada,Codiciada,10057714,973,1
+CL-03025,Chile,Chulacao,Chulacao,10057720,742,1
+CL-03028,Chile,Vieja,Vieja,10104437,802,1
+CL-03029,Chile,Rosario,Rosario,10057864,816,1
+CL-03035,Chile,Millonaria,Millonaria,10057866,848,1
+CL-03052,Chile,Cruz de Oro,Cruz De Oro-Magdalena-Resguardo,10057877,816,1
+CL-03056,Chile,Desesperación,Desesperacion,10104433,597,1
+CL-03057,Chile,Angel Bello,Angel Bello,10104474,977,1
+CL-03060,Chile,Vetas Corridas,Vetas Corridas,10057880,887,1
+CL-03061,Chile,Mina Rencoret,Mina Rencoret,10104475,998,1
+CL-03064,Chile,Rosario del Llano,Rosario Del Llano,10057881,788,1
+CL-03067,Chile,Luisa,Luisa,10057884,650,1
+CL-03068,Chile,Grupo Casa de Tablas,Casa De Tablas,10057699,704,1
+CL-03069,Chile,Sudamerica,Sudamerica,10057693,657,1
+CL-03070,Chile,Grupo La Isla,La Isla,10057690,765,1
+CL-03071,Chile,San Juan,San Juan,10057888,869,1
+CL-03072,Chile,Fortuna,Fortuna,10057687,812,1
+CL-03074,Chile,Burocracia,Burocracia-Transito,10057906,644,1
+CL-03075,Chile,Pilarica,Pilarica,10057907,877,1
+CL-03082,Chile,Centinela,Centinela,10104434,828,1
+CL-03083,Chile,Los Amigos,Los Amigos,10057885,925,1
+CL-03084,Chile,San José,San Jose,10057682,812,1
+CL-03086,Chile,Colque,Colque,10057701,694,1
+CL-03091,Chile,El Bordo,El Bordo,10057889,722,1
+CL-03092,Chile,Parnaso,Parnaso,10104478,682,1
+CL-03094,Chile,Prospecto Nevados de Poquis,Nevados De Poquis,10057891,520,1
+CL-03097,Chile,Siete de Enero,Siete De Enero,10057896,972,1
+CL-03098,Chile,Fortuna,Fortuna,10104480,971,1
+CL-03099,Chile,El Morado,El Morado-Colo Colo,10057897,938,1
+CL-03100,Chile,Diva II,Diva Ii,10057672,894,1
+CL-03102,Chile,Emperatriz,Emperatriz,10057898,852,1
+CL-03104,Chile,Diva III,Diva Iii,10104481,945,1
+CL-03106,Chile,Malvina,Malvina,10104430,846,1
+CL-03109,Chile,Barros Arana,Barros Arana,10104482,780,1
+CL-03110,Chile,Santa Margarita,Santa Margarita,10057646,806,1
+CL-03118,Chile,Porvenir,Porvenir,10057667,737,3
+CL-03119,Chile,Huanaquito,Huanaquito,10057656,661,1
+CL-03120,Chile,Argentina,Argentina,10057908,656,1
+CL-03121,Chile,Mantos Blancos,Mantos Blancos,10230771,530,1
+CL-03125,Chile,Aventura,Aventura,10057649,775,1
+CL-03126,Chile,Fortuna,Fortuna,10057647,541,1
+CL-03128,Chile,Julia,Julia,10057892,866,1
+CL-03130,Chile,Nueva York,Nueva York,10057654,792,1
+CL-03131,Chile,La Paloma,La Paloma,10057650,714,1
+CL-03132,Chile,San Manuel,San Manuel,10057894,780,1
+CL-03135,Chile,Querico,Querico,10057911,722,1
+CL-03136,Chile,Aurora,Aurora,10057912,734,1
+CL-03138,Chile,Despreciada,Despreciada,10104486,572,2
+CL-03141,Chile,u.t.e.,U.T.E.,10104487,882,1
+CL-03143,Chile,Jotecito Blanco,Jotecito Blanco,10057982,730,1
+CL-03144,Chile,Andacollo,Andacollo,10057983,760,1
+CL-03146,Chile,Lechuza,Lechuza,10057634,917,1
+CL-03150,Chile,Maria Cristina,Maria Cristina,10057988,752,1
+CL-03153,Chile,Jesus,Jesus,10057631,834,2
+CL-03160,Chile,Escondida,Escondida,10057995,791,2
+CL-03170,Chile,Buena Suerte,Buena Suerte,10058002,773,1
+CL-03181,Chile,Guacolda,Guacolda,10058009,750,1
+CL-03183,Chile,Montserrat,Montserrat,10104508,567,1
+CL-03188,Chile,Chunar Sur,Chunar Sur,10058013,743,1
+CL-03189,Chile,Sicipo,Sicipo,10058014,665,1
+CL-03190,Chile,Prospecto Nacimiento,Nacimiento,10058015,717,1
+CL-03192,Chile,Lanquir,Lanquir,10104509,864,1
+CL-03193,Chile,Cachito,Cachito,10058020,844,1
+CL-03194,Chile,Quebrada Jorgillo,Quebrada Jorgillo,10058021,958,1
+CL-03195,Chile,Martuja,Martuja,10058022,837,1
+CL-03196,Chile,Ensueño,Ensueno,10104511,732,1
+CL-03197,Chile,Capas Verdes,Capas Verdes,10058023,746,1
+CL-03198,Chile,Don Linco,Don Linco,10058024,871,1
+CL-03199,Chile,San Luis,San Luis,10104512,914,1
+CL-03201,Chile,Jardin,Jardin-Magallanes,10058027,700,2
+CL-03205,Chile,Cristales Grandes,Cristales Grandes,10058029,814,1
+CL-03206,Chile,San Vicente Alto,San Vicente Alto,10096457,393,1
+CL-03209,Chile,Laco Sur,Laco Sur,10078139,373,2
+CL-03210,Chile,Laquito,Laquito,10058030,745,1
+CL-03211,Chile,Poderosa,Poderosa-Placeres-Mascota,10058040,544,1
+CL-03212,Chile,Me Olvide,Me Olvide,10058362,586,1
+CL-03214,Chile,El monstruo,El Monstruo,10057619,617,1
+CL-03218,Chile,Prospecto Cerro 1605,Cerro 1605,10058371,519,1
+CL-03219,Chile,San Antonio,San Antonio-Maria Antonieta,10104598,864,1
+CL-03221,Chile,Santa fe,Santa Fe,10058363,588,1
+CL-03225,Chile,Alicia,Alicia,10058369,710,1
+CL-03226,Chile,Tres amigos,Tres Amigos,10058366,708,1
+CL-03227,Chile,Mercedes,Mercedes,10058372,706,1
+CL-03228,Chile,San Carlos,San Carlos-Lola,10104611,709,1
+CL-03229,Chile,Africana,Africana-Copete Atomico,10104605,620,2
+CL-03231,Chile,Camilo Henriquez,Camilo Henriquez,10058380,699,1
+CL-03233,Chile,Quebrada Remiendos,Quebrada Remiendos,10058492,715,1
+CL-03235,Chile,Sorpresa,Sorpresa,10058378,653,1
+CL-03236,Chile,Graciela Ines,Graciela Ines,10058381,728,1
+CL-03238,Chile,Mala Suerte,Mala Suerte,10058383,672,1
+CL-03240,Chile,Blanco Encalada,Blanco Encalada,10058385,914,2
+CL-03242,Chile,San antonio,San Antonio,10058386,671,1
+CL-03243,Chile,Fatima,Fatima,10058387,558,1
+CL-03244,Chile,Aurora,Aurora-Varios Amigos,10058399,676,1
+CL-03245,Chile,Nora,Nora,10104614,848,1
+CL-03246,Chile,Estrella,Estrella,10058400,618,1
+CL-03249,Chile,Cuatro Socios,Cuatro Socios,10104607,768,1
+CL-03251,Chile,Pochola,Pochola,10104423,742,1
+CL-03253,Chile,Santa Teresa,Santa Teresa,10104601,839,1
+CL-03258,Chile,Corona,Corona,10058377,730,2
+CL-03259,Chile,Izcuña,Izcuna,10058398,734,1
+CL-03260,Chile,San roman,San Roman,10058406,242,1
+CL-03263,Chile,Sonia,Sonia,10058409,767,1
+CL-03266,Chile,La Escondida,La Escondida,10058041,457,1
+CL-03267,Chile,La CasuaLidad,La Casualidad,10058393,743,1
+CL-03268,Chile,Manto Botija,Manto Botija,10058401,654,3
+CL-03269,Chile,Manto Escondido,Manto Escondido,10104615,566,1
+CL-03270,Chile,Chile Nuevo,Chile Nuevo,10058402,852,1
+CL-03271,Chile,Marina,Marina,10058403,508,1
+CL-03272,Chile,San Felipe,San Felipe,10104616,745,1
+CL-03273,Chile,La CoLorada,La Colorada,10058404,673,1
+CL-03274,Chile,Punta de Plata,Punta De Plata,10104617,598,1
+CL-03275,Chile,Olgas,Olgas,10058410,795,1
+CL-03280,Chile,Escondida,Escondida,10104521,714,1
+CL-03281,Chile,Rosario,Rosario,10058413,798,1
+CL-03283,Chile,Despreciada,Despreciada,10058414,599,1
+CL-03284,Chile,Cerro Yumbes,Cerro Yumbes,10104621,606,1
+CL-03285,Chile,El Macizo,El Macizo,10058415,588,1
+CL-03286,Chile,Andacollo,Andacollo,10058416,489,1
+CL-03287,Chile,Soledad,Soledad,10104622,527,1
+CL-03292,Chile,Bilbao,Bilbao,10058420,814,1
+CL-03296,Chile,Rosario,Rosario,10058424,648,1
+CL-03297,Chile,Miramar,Miramar,10058425,654,1
+CL-03298,Chile,Emma,Emma,10058430,462,1
+CL-03311,Chile,Fortuna,Fortuna,10058441,901,1
+CL-03312,Chile,Mantos Porvenir,Mantos Porvenir,10058442,684,1
+CL-03313,Chile,Montecristo,Montecristo,10058443,597,2
+CL-03316,Chile,Centinela,Centinela,10058445,764,1
+CL-03319,Chile,Brilladora,Brilladora,10058449,979,1
+CL-03321,Chile,Liverpool,Liverpool,10058450,891,2
+CL-03325,Chile,Socavón,Socavon,10058453,640,1
+CL-03326,Chile,Gallofa,Gallofa,10058465,850,1
+CL-03327,Chile,Jote,Jote,10058466,536,2
+CL-03328,Chile,El Porvenir,El Porvenir,10104630,761,1
+CL-03329,Chile,Picados El Agua Buena,Picados El Agua Buena,10058468,932,1
+CL-03330,Chile,La Bolsa,La Bolsa-Descubridora,10058469,697,1
+CL-03334,Chile,Bellavista,Bellavista,10104625,848,2
+CL-03335,Chile,Teresa,Teresa,10058454,602,1
+CL-03337,Chile,Grupo Mariposa,Grupo Mariposa,10058455,768,1
+CL-03339,Chile,Dulia Gladys,Dulia Gladys,10104627,762,1
+CL-03342,Chile,Andacollo,Andacollo,10058054,810,1
+CL-03343,Chile,Prospecto Cerro 2160,Cerro 2160,10058436,581,1
+CL-03344,Chile,El Soldado,El Soldado,10058056,623,1
+CL-03350,Chile,Cachinal de la Sierra,Cachinal De La Sierra,10058057,407,3
+CL-03354,Chile,Pamelita,Panchita-Pamelita,10058064,729,1
+CL-03356,Chile,San Andres,San Andres,10104631,685,1
+CL-03357,Chile,Matancilla,Matancilla,10058470,856,1
+CL-03360,Chile,Solitaria,Solitaria,10104632,767,1
+CL-03361,Chile,Santo Domingo,Santo Domingo,10058472,732,1
+CL-03362,Chile,Mantos Dolores,Mantos Dolores,10058473,762,1
+CL-03363,Chile,Delfina,Delfina,10058065,603,1
+CL-03364,Chile,Mantos Potrerillos,Mantos Potrerillos,10058474,769,1
+CL-03365,Chile,Bandurrias,Bandurrias-Antofagasta,10078156,681,1
+CL-03366,Chile,Millonaria,Millonaria,10058475,614,1
+CL-03367,Chile,Carmen Alto,Carmen Alto,10058063,818,1
+CL-03368,Chile,Andacollo,Andacollo,10104519,909,1
+CL-03369,Chile,Guasquiña,Guasquina,10104633,753,1
+CL-03372,Chile,Santa Zulema,Santa Zulema,10058846,769,1
+CL-03594,Chile,Salar de Aguas Calientes Norte,Salar De Aguas Calientes Norte,60000453,995,1
+CL-03689,Chile,Las Escobas,Las Escobas,10065935,208,1
+CL-03728,Chile,Reserva 1/10,Reserva 1-10,10065941,710,1
+CL-04206,Chile,San Juan,San Juan Alto,10059276,788,1
+CL-04256,Chile,La Coipa,Coipa,10107012,623,2
+CL-04258,Chile,La Florida,La Florida,10058118,480,2
+CL-04299,Chile,El Zapallo,El Zapallo,10104903,826,1
+CL-04323,Chile,La Condesa,Condesa,10059546,730,1
+CL-04324,Chile,Incienso,Incienso,10058119,249,2
+CL-04328,Chile,La Dina,La Dina,10059064,911,1
+CL-04331,Chile,Santa Marta,Santa Marta,10058914,501,1
+CL-04338,Chile,La China,La China,10059333,929,1
+CL-04342,Chile,Profesora,Profesora,10059439,710,1
+CL-04345,Chile,La Dura,La Dura,10058110,476,1
+CL-04357,Chile,Caupolicán,Caupolican,10060081,747,1
+CL-04361,Chile,Las Abandonadas,Las Abandonadas,10059245,847,1
+CL-04390,Chile,Casa de Piedra,Casa De Piedra,10058648,974,1
+CL-04391,Chile,Estrella,Estrella,10058684,731,1
+CL-04403,Chile,Felicidad,Felicidad,10104901,752,1
+CL-04456,Chile,Poderosa,Poderosa Y Bienvenido,10058993,257,1
+CL-04460,Chile,La Liga de Talcuna,Liga De Talcuna,10065232,610,2
+CL-04464,Chile,El Chivato,Chivato,10104849,812,1
+CL-04478,Chile,San Carlos,San Carlos,10058689,698,3
+CL-04481,Chile,El Romero,El Romero,10058918,426,1
+CL-04484,Chile,Purísima,Purisima-El Volcan,10059287,293,1
+CL-04515,Chile,Fusión,Fusion,10059440,915,2
+CL-04518,Chile,San Vicente,San Vicente,10104949,536,1
+CL-04524,Chile,Claritas,Claritas 1 Al 6,10059686,808,2
+CL-04526,Chile,Cubana,Tilo Y Cubana,10058548,796,1
+CL-04534,Chile,Adriana,Adriana,10059148,830,1
+CL-04535,Chile,San Juan,San Juan,10059272,781,1
+CL-04537,Chile,Graciela 1,Graciela,10058747,793,1
+CL-04603,Chile,Jorge,Jorge,10059320,739,1
+CL-04621,Chile,San Antonio,San Antonio,10059918,241,2
+CL-04626,Chile,La Gitanilla,La Gitanilla,10059230,750,1
+CL-04628,Chile,Águila,Aguila,10059241,766,2
+CL-04634,Chile,Los Loros,Los Loros,10058111,721,1
+CL-04639,Chile,Cachetona,Cachetona,10058690,766,1
+CL-04658,Chile,La Unión,La Union,10058748,526,2
+CL-04663,Chile,Clara,Clara,10059259,750,1
+CL-04673,Chile,Alaska,Alaska,10104847,863,1
+CL-04676,Chile,Cubana,Cubana,10059561,454,2
+CL-04679,Chile,Corazón de María,Corazon De Maria,10104675,752,1
+CL-04681,Chile,San Judas,San Judas,10059633,312,2
+CL-04686,Chile,Perlitas,Perlitas,10059057,912,1
+CL-04687,Chile,Luz Esperanza,Luz Esperanza,10104910,777,1
+CL-04721,Chile,María,Maria,10058105,747,1
+CL-04722,Chile,El Faro,El Faro,10104839,771,1
+CL-04725,Chile,Los Tres Sapitos,Los Tres Sapitos,10058810,606,1
+CL-04726,Chile,Rosario,Rosario,10058917,480,3
+CL-04727,Chile,Pajonales,Pajonales,10060011,942,1
+CL-04733,Chile,Huachalalume,Huachalalume,10059331,636,1
+CL-04788,Chile,Variola,Variola,10059898,394,1
+CL-04807,Chile,Arrayán,Arrayan,10057525,537,2
+CL-04808,Chile,Corral Quemado,Corral Quemado,10058152,324,1
+CL-04810,Chile,Esperanza,Esperanza,10060012,555,2
+CL-04811,Chile,Yume 1,Yume,10059336,591,1
+CL-04813,Chile,Santa Ana,Santa Ana,10059879,450,1
+CL-04847,Chile,Farellones,Farellon,10059222,927,1
+CL-05056,Chile,Lo Aguirre,Mina Lo Aguirre  Chile,10079701,751,2
+CL-05110,Chile,La Africana,La Africana Cu Mine,10068476,518,1
+CL-05272,Chile,Alcaparra,Alcaparra,10104823,832,1
+CL-05279,Chile,Veta Salvadora,Veta Salvadora,10059847,597,2
+CL-05281,Chile,La Iglesia,La Iglesia,10058699,986,1
+CL-05282,Chile,Pacífico,Pacifico,10058660,820,1
+CL-05286,Chile,La Pinta,La Pinta,10058561,737,2
+CL-05288,Chile,Betty,Betty,10059884,706,1
+CL-05293,Chile,Disputada - Los Leones,Disputada,10059447,283,2
+CL-05302,Chile,La Plata,La Plata,10059945,467,2
+CL-05304,Chile,Villa Casque,Villa Casque,10059950,672,1
+CL-05317,Chile,Farellón,Nueva Farellon,10059008,738,3
+CL-05318,Chile,Rosario,Escondida-Rosario-Narbona,10059721,508,2
+CL-05319,Chile,Los Ranchitos,Los Ranchitos,10059830,624,1
+CL-05322,Chile,Altamira,Altamira,10059844,656,2
+CL-05323,Chile,Bronce - El Peñon,El Penon,10105068,971,2
+CL-05342,Chile,Guayacán,Guayacan,10058974,691,1
+CL-05343,Chile,Favorecedora,Favorecedora,10058719,765,1
+CL-05354,Chile,Remolinos,Remolinos,10059099,516,1
+CL-05365,Chile,Cocinera,Cocinera,10059679,421,1
+CL-05371,Chile,La Peligrosa,Peligrosa,10059203,786,1
+CL-05373,Chile,La Joya,Joya,10059432,856,1
+CL-05379,Chile,Mina 8,Mina 8,10059549,764,1
+CL-05380,Chile,Santa Cecilia,Santa Cecilia,10058501,660,1
+CL-05389,Chile,Calchona,Calchona,10059642,734,1
+CL-05390,Chile,El Toro,El Toro,10059780,738,1
+CL-05393,Chile,La Quintrala - Carmen,La Quintrala-Carmen,10058569,819,3
+CL-05399,Chile,Despreciada,Despreciada,10059724,787,1
+CL-05403,Chile,Los Buques,Los Buques,10059475,727,3
+CL-05414,Chile,La Mar,La Mar,10059521,500,2
+CL-05419,Chile,Las Tazas,Las Tazas,10104641,984,1
+CL-05424,Chile,Mantos Verdes,Mantos Verdes,10058902,816,2
+CL-05455,Chile,Transito,Las Palmas-Transito,10058127,838,1
+CL-05458,Chile,Cerro Iman,Cerro Iman  Longotoma,10105974,479,1
+CL-05462,Chile,Manto de Abalo,Manto De Abalo,10058515,953,1
+CL-05466,Chile,Boton de Oro,Boton De Oro Mine,10058201,161,2
+CL-05478,Chile,Dulcinea,Dulcinea,10058126,318,1
+CL-05488,Chile,Rodrigo,Rodrigo,10059237,870,1
+CL-05490,Chile,El Maiten,Maiten,10059697,624,1
+CL-05499,Chile,Resguardo,Resguardo,10104542,212,1
+CL-05520,Chile,Torre,Torre,10058132,749,3
+CL-05526,Chile,Quisco,Quisco,10105017,630,1
+CL-05531,Chile,El Salto,El Salto,10060139,963,1
+CL-05537,Chile,Prosperidad,Prosperidad,10058517,402,1
+CL-05546,Chile,Algarrobal,Algarrobal,10104805,570,1
+CL-05547,Chile,Salinas,Salinas,10059623,489,1
+CL-05551,Chile,Cuesta Vieja,Cuesta Vieja,10059543,665,2
+CL-05564,Chile,Los Perales,Los Perales,10059239,649,1
+CL-05570,Chile,Los Burros,Los Burros,10058519,729,1
+CL-05575,Chile,Andacollo,Andacollo,10058129,586,2
+CL-05625,Chile,El Cerrado,El Cerrado,10104547,729,2
+CL-05628,Chile,Comuna,Comuna Quene,10058524,663,1
+CL-05630,Chile,Suerte,Suerte,10104647,901,1
+CL-05631,Chile,Cebada - Rosario,Cebada-Rosario,10079749,792,1
+CL-05633,Chile,Guayacan,Guayacan,10058134,460,2
+CL-05636,Chile,Los Mantos,Los Mantos,10060056,854,1
+CL-05640,Chile,El Soldado,Soldado,10068473,420,2
+CL-05641,Chile,Veta Negra,Veta Negra,10058137,309,1
+CL-05643,Chile,Patagua,La Patagua,10106136,436,1
+CL-05645,Chile,Cardenilla,Cardenilla,10058528,679,1
+CL-05652,Chile,Florida y Miraflores,Florida,10060085,629,3
+CL-05656,Chile,La Poza Norte,Poza,10058530,723,2
+CL-05667,Chile,Palqui,Palqui,10059973,674,1
+CL-05669,Chile,Los Pequenes,Los Pequenes,10059242,688,1
+CL-05670,Chile,Veta Grande,Veta Grande,10058527,669,1
+CL-05672,Chile,El Salado,El Salado,10104548,599,1
+CL-05688,Chile,Felicidad,Felicidad,10059243,516,1
+CL-05693,Chile,Veta Grande,Veta Grande,10058736,388,2
+CL-05706,Chile,Pronosticada,Pronosticada,10104807,784,1
+CL-05723,Chile,Caracoles,Caracoles,10058139,550,1
+CL-05724,Chile,Santa Ana,Santa Ana,10058955,539,1
+CL-05725,Chile,Los Maitenes,Los Maitenes,10059113,770,1
+CL-05735,Chile,California,California,10058742,911,1
+CL-05742,Chile,Río Blanco,Rio Blanco Cu Mine,10068481,974,1
+CL-05869,Chile,Los Cristales,Los Cristales-Los Castillos,10104712,321,1
+CL-05910,Chile,La Fortuna,La Fortuna,10058559,747,1
+CL-05913,Chile,Violeta,Violeta,10058894,741,2
+CL-05915,Chile,Dos Amigos,Dos Amigos,10059201,747,2
+CL-05918,Chile,Colocolina,Colocolina,10059831,497,1
+CL-05919,Chile,Gaucho Choapa,Gaucho Choapa,10059571,784,1
+CL-05922,Chile,San Conrado II,Conrado I,10058506,461,3
+CL-05927,Chile,MINAS 43-68-69,Minas 43-68-69,10058755,716,1
+CL-05930,Chile,San José,San Jose,10059723,750,1
+CL-05931,Chile,Rosario,Rosario,10058503,752,1
+CL-05932,Chile,El Durazno,El Durazno,10059612,964,1
+CL-05955,Chile,Panal,El Panal,10065689,49,1
+CL-05964,Chile,Anita,Anita,10093313,425,1
+CL-05968,Chile,El Inglés,El Ingles,10065691,713,1
+CL-05971,Chile,La Leona,La Leona,10065692,703,1
+CL-05995,Chile,Olvidada,Olvidada,10065690,568,1
+CL-06003,Chile,El Teniente,El Teniente,10068475,903,1
+CL-06004,Chile,La Juanita,Juanita,10065693,660,1
+CL-06038,Chile,San José,San Jose,10093316,756,1
+CL-06092,Chile,Rosario de Rengo,Rosario De Rengo,10065704,812,1
+CL-06107,Chile,Fortuna,Fortuna,10078124,390,1
+CL-06216,Chile,Panimávida,Panimavida,10065629,337,1
+CL-06217,Chile,Fortuna,Fortuna Docamavida,10065622,337,1
+CL-06218,Chile,Las Palmas,Las Palmas,10065623,337,1
+CL-06219,Chile,Loma Blanca,Loma Blanca,10065624,338,1
+CL-06221,Chile,El Chivato,El Chivato,10065626,881,1
+CL-06222,Chile,Nirivilo,Nirivilo,10065627,337,1
+CL-06249,Chile,Pocuno,Pocuno,10065664,329,1
+CL-06250,Chile,Mahuilque,Mahuilque,10065665,329,1
+CL-06251,Chile,Relún,Relun,10096458,510,1
+CL-06255,Chile,Minas del Prado,Minas Del Prado,10065662,470,1
+CL-06504,Chile,Lastarria,Lastarria,10065630,328,1
+CL-06544,Chile,Proyecto Arroyo Hernández (Mallín Chico),Proyecto Arroyo Hernandez,10065666,314,1
+CL-06604,Chile,Isla Hind,Isla Hind,10065638,416,1
+CL-06609,Chile,Ventisquero,Ventisquero Chico,10065672,255,1
+CL-06612,Chile,Lago Cochrane,Lago Cochrane,10065674,875,1
+CL-06613,Chile,Cordón Soler,Cordon Soler,10065673,301,1
+CL-06614,Chile,San Sebastian,San Sebastian,10065688,300,1
+CL-06616,Chile,Valle del Río Avilés,Valle Del Rio Aviles,10093311,302,1
+CL-06618,Chile,Arroyo Pedregoso,Arroyo Pedregoso,10065686,303,1
+CL-06619,Chile,Paulina,Paulina,10065685,303,1
+CL-06620,Chile,La Poza,La Poza,10065684,303,1
+CL-06621,Chile,Olga,Olga,10065681,301,1
+CL-06623,Chile,El Toro,El Toro,10065682,302,2
+CL-06624,Chile,El Pelado,El Pelado,10093308,303,1
+CL-06625,Chile,Veta Cascada Murta,Veta Cascada Murta,10065679,302,1
+CL-06626,Chile,Río Engaño (Bahía del Murta),Rio Engano,10065678,303,1
+CL-06627,Chile,Cerro Ovando,Cerro Ovando,10093307,304,1
+CL-06628,Chile,Long,Long,10065677,303,1
+CL-06630,Chile,Río Correntoso,Rio Correntoso,10065669,308,1
+CL-06631,Chile,Nireguao (Katterfeld),Niregua,10065668,312,1
+CL-06632,Chile,Cerro Estatuas,Cerro Estatuas,10065667,310,1
+CL-06634,Chile,Silva,Mina Silva Pb  Zn  Ag Mine,10068743,615,1
+CL-06635,Chile,Rosillo,Rosillo,10065680,303,1
+CL-06636,Chile,Las Chivas,Las Chivas,10093310,301,1
+CL-06637,Chile,Lago Negro,Lago Negro,10065683,301,1
+CL-06638,Chile,Veta Bandera,Bandera,10065671,306,1
+CL-06639,Chile,Lago Atravezado,Lago Atravezado,10065670,306,1
+CL-06646,Chile,Isabel,Isabel,10065635,324,2
+CL-06647,Chile,San Joaquín,San Joaquin,10065632,324,1
+CL-06648,Chile,Santo Domingo,Santo Domingo,10065631,325,1
+CL-06649,Chile,Bellavista,Bellavista,10065634,324,1
+CL-06650,Chile,Piedra Negra,Piedra Negra,10065633,324,1
+CL-07029,Chile,EL INDIO / TAMBO,El Indio/Tambo,10305099,733,1
+CL-07030,Chile,TAMBO,Tambo,10058193,287,2
+CL-07040,Chile,Zaldivar (AMSA,Zaldivar,10058061,599,1
+CL-07059,Chile,SANCARRON,Sancarron,10058192,287,1
+CL-07075,Chile,ALCAPARROSA,Alcaparrosa,10059766,583,1
+CL-07076,Chile,ALTAMIRA,Altamira,10093319,279,1
+CL-07078,Chile,ANACONDA,Anaconda,10093320,349,1
+CL-07082,Chile,AUCO,Auco,10059570,771,2
+CL-07094,Chile,CHUQUI CHICO,Chuqui Chico,10059999,673,1
+CL-07114,Chile,EL SOBERADO,El Soberado,10104698,603,1
+CL-07129,Chile,JUPITER,Jupiter,10093317,882,1
+CL-07142,Chile,LAS PLACETAS,Las Placetas,10093315,509,1
+CL-07143,Chile,LAS YARETAS,Las Yaretas,10058929,452,1
+CL-07144,Chile,LOMA CHICA,Loma Chica,10065702,277,1
+CL-07146,Chile,LOS CERRILLOS,Los Cerrillos,10059098,866,1
+CL-07149,Chile,LOS PEUMOS,Los Peumos,10065701,260,1
+CL-07153,Chile,MERCEDITA,Mercedita,10105004,664,1
+CL-07172,Chile,QUISCAL,Quiscal,10060054,429,1
+CL-07174,Chile,RETORNO,Retorno,10058738,875,1
+CL-07193,Chile,VERDE BAJO,Verde Bajo,10105081,411,1
+CL-07199,Chile,CHIRIPA,Chiripa,10059206,384,1
+CL-07204,Chile,EL GAUCHO,El Gaucho,10058667,78,1
+CL-07209,Chile,LAS RAMADAS,Las Ramadas 1-23,10059434,96,1
+CL-07230,Chile,PULPICAL,Pulpical,10105071,382,1
+CL-07235,Chile,AGUADA LA BREA,Aguada La Brea,10059984,831,1
+CL-07248,Chile,CERRO VERDE,Cerro Verde,10057816,301,1
+CL-07256,Chile,EL CARMEN,El Carmen,10104704,105,1
+CL-07261,Chile,JAPONESA,Japonesa,10059576,462,2
+CL-07265,Chile,LA EXPLORADORA,La Exploradora,10058844,85,1
+CL-07268,Chile,LA PICOTA,La Picota,10059785,868,1
+CL-07275,Chile,MANTO LOS MOLLES,Manto Los Molles 1-20,10059199,195,1
+CL-07296,Chile,SAN ANTONIO,San Antonio,10058819,74,2
+PE-00133,Peru,Palma,Palma Prospect,10065212,767,1
+PE-00595,Peru,Cuajone,Cuajone Mine,10079723,386,2
+PE-01053,Peru,Chapi,Chapi,10158446,738,1
+PE-01055,Peru,Perubar (Leonila Graciela),Leonila-Graciela,10065202,773,3
+PE-01088,Peru,Monterrosas,Monterrosas Mine,10085151,340,7
+PE-01197,Peru,Huarangullo,Concesion Aurifera Mariela Carmen - Aurifera Huarangullo S.A.,10086869,647,1
+PE-01495,Peru,Hierro Morrito,Hierro Morrito Yacimiento Veta B,10056316,933,7
+PE-01682,Peru,CERRO VERDE,Cerro Verde,10068755,621,1
+SGB-10240,Brasil,Serra Branca,Serra Branca,10182632,609,1
+SGB-10635,Brasil,Serra Dourada Pela Ema Burití,Pela Ema,10279840,552,1
+SGB-11634,Brasil,Morro Feio,Morro Feio-Hidrolandia,10279692,661,1
+SGB-12215,Brasil,Rio Bagagem,Rio Bagagem,10066458,804,1
+SGB-12319,Brasil,Cauê,Caue,10064755,887,2
+SGB-13091,Brasil,Mutuca,Mutuca Ii,10078078,456,1
+SGB-13101,Brasil,Zoroastro,Zoroastro Pasos,10255256,621,1
+SGB-13113,Brasil,Mina Santo Antônio,Santo Antonio,10255310,888,1
+SGB-13138,Brasil,Fazenda Nhotim  Inhotim,Inhotim,10206689,781,1
+SGB-13148,Brasil,Bocaina  Serra Três Irmãos,Bocaina,10182485,293,1
+SGB-13151,Brasil,Samambaia,Samambaia,10134369,674,1
+SGB-13152,Brasil,FazendaS Jangada E Samambaia,Jangada,10206654,808,2
+SGB-13154,Brasil,Córrego do Feijão,Corrego Do Feijao,10182434,545,2
+SGB-13156,Brasil,Serradão,Serradao,10182235,427,1
+SGB-13160,Brasil,Fazenda Tamanduá - Capitão do Mato E Morro do Gama,Tamandua,10065469,559,1
+SGB-13182,Brasil,Abóboras (Pico),Aboboras,10182741,612,1
+SGB-13183,Brasil,Fazenda Vila Nova  Pau Branco,Pau Branco,10207149,525,1
+SGB-13188,Brasil,Andaime  Serra dos Inconfidentes,Andaime,10182214,708,1
+SGB-13201,Brasil,Mutuca  Pião,Piao,10279904,468,1
+SGB-13216,Brasil,Conta História Norte,Conta Historia,10100878,554,1
+SGB-13224,Brasil,Serra da Moeda - Várzea do Lopes,Varzea Do Lopes,10118086,677,1
+SGB-13311,Brasil,Capitão do Mato,Capitao Do Mato,10207271,332,1
+SGB-13340,Brasil,Sapecado,Sapecado Mine,10133910,741,1
+SGB-13447,Brasil,Mina Bela Fama,Bela Fama,10064762,709,2
+SGB-13488,Brasil,Mina Cata Branca,Cata Branca,10105315,806,1
+SGB-13561,Brasil,Tapera,Tapera,10062060,858,1
+SGB-13608,Brasil,Bico de Pedra,Bico De Pedra,10064761,737,1
+SGB-13960,Brasil,Pitangui (Fazenda Pitangui),Pitangui,10158337,806,2
+SGB-13966,Brasil,Morro da Mina - Fazendão,Morro Da Mina,10230798,734,1
+SGB-14029,Brasil,Pitangui,Pitangui,10064759,705,1
+SGB-14069,Brasil,Morro do Santana - Rocinha,Rocinha,10064780,816,2
+SGB-14323,Brasil,Rio Pardo Pequeno,Rio Pardo Pequeno,10066471,347,1
+SGB-15010,Brasil,Morro do Adão,Adao,10064789,521,1
+SGB-15111,Brasil,Morro Velho (Mina Velha),Morro Velho,10158561,448,2
+SGB-16406,Brasil,Fazenda Brucutu,Brucutu,10105319,74,1
+SGB-16413,Brasil,Conceição,Conceicao/Dos Corregos,10182453,823,2
+SGB-16414,Brasil,Dois Córregos,Dois Corregos,10084865,759,1
+SGB-16418,Brasil,Chacrinha  Cirino E Paciência,Chacrinha,10065471,509,2
+SGB-16440,Brasil,Água Limpa,Morro Da Agua Limpa,10303803,704,1
+SGB-16508,Brasil,Taquaril (Serra de Cocais),Taquaril,10064778,521,1
+SGB-18113,Brasil,Pirulito /Fazenda Sertãozinho,Pirulito,10065487,962,1
+SGB-18676,Brasil,Fazenda Tombador,Fazenda Tombador,10066948,227,1
+SGB-18845,Brasil,Fazenda Lagoa do Mel,Fazenda Lagoa Do Mel,10066927,701,1
+SGB-19132,Brasil,Coité / Cordeiros / São Lourenco / Sa. das Éguas,Coite,10065522,562,1
+SGB-19304,Brasil,Tuntum,Tuntum,10066966,325,1
+SGB-19750,Brasil,Antas III,Alvo Antas Iii,10065494,249,3
+SGB-19808,Brasil,Morro do Vento,Morro Do Vento,10065236,631,1
+SGB-20918,Brasil,Fazenda Brasileiro,Fazenda Brasileiro,10106956,635,1
+SGB-20921,Brasil,Canavieiras,Canavieiras Mine,10065234,882,1
+SGB-20936,Brasil,Bananeiras,Bananeira,10100907,816,1
+SGB-20951,Brasil,Surubim,Surubim Copper Deposit,10068852,959,1
+SGB-20964,Brasil,Mina do Padre,Mina Do Padre,10066962,577,1
+SGB-20991,Brasil,Fazenda Formosa (Fazenda Mandacaru),Fazenda Mandacaru,10066887,322,1
+SGB-24915,Brasil,Mina do Japo  Mina Nova Guarimanzal  Igarapé Chega,Mina Do Japo,10060805,638,1
+SGB-24917,Brasil,Montes Aureos,Montes Aureos,10105139,535,1
+SGB-24997,Brasil,Vila Bela,Vila Bela,10060661,802,1
+SGB-24998,Brasil,Rio Branco,Rio Branco,10105136,648,1
+SGB-25004,Brasil,Rio Manuel Alves,Rio Manuel Alves,10061751,676,1
+SGB-25040,Brasil,Paus,Paus,10061769,173,1
+SGB-25282,Brasil,Votorantim,Votorantim,10060662,288,1
+SGB-25578,Brasil,Igarapé Preto,Igarape Preto-Tiririca,10060759,294,1
+SGB-27079,Brasil,Rio Uraricaá,Rio Uraricaa,10105128,228,1
+SGB-27140,Brasil,Garimpo São Domingos,Garimpo Sao Domingos,10060718,289,1
+SGB-27256,Brasil,Surucucus,Surucucus,10060626,230,1
+SGB-27271,Brasil,Rio Urariquera,Rio Urariquera,10105129,228,1
+SGB-27280,Brasil,Rio Tacutu (Sw da Serra do Tucano),Rio Tacutu,10060625,230,1
+SGB-27375,Brasil,Rio Tacutu,Rio Tacutu,10060622,238,1
+SGB-40220,Brasil,Boa Vista,Boa Vista  Siri  Piuma  Ponta Do Caju,10061775,371,1
+SGB-40322,Brasil,Araçuaí/Maravilha,Aracuai,10024730,354,1
+SGB-4266,Brasil,Arroio das Lavras (Volta Grande),Volta Grande,10062050,804,1
+SGB-53220,Brasil,Timbaúba,Timbauba  Alto Alegre,10061742,912,1
+SGB-60140,Brasil,Alagoinha,Alagoinhas,10066958,829,1
+SGB-60142,Brasil,Boa Vista,Boa Vista,10096149,513,1
+SGB-60168,Brasil,Barro Vermelho,Barro Vermelho,10066953,721,1
+SGB-60201,Brasil,Morro,Morro Dos Marruas,10066954,403,1
+SGB-60481,Brasil,Boqueirão,Boqueirao,10061728,579,1
+SGB-67670,Brasil,Mamoal/ Nazario/ Igarapé Arraias,Mamoal  Nazario  Igarape Arraias,10060716,229,1
+SGB-67766,Brasil,Garimpo Maené Farias,Garimpo Maene Farias,10060713,227,1
+SGB-68605,Brasil,Porção centro-leste da Serra do Sereno  ramal da estrada para Serra Pelada,Serra Do Sereno,10060666,514,1
+SGB-70777,Brasil,Estrada que dá acesso a Mina Espírito Santo a partir de Raposos  em uma cava abandonada,Espirito Santo,10064785,640,3
+SGB-70790,Brasil,Estrada de terra a partir de Santa Rita (Honório Bicalho)  passando pela Mina Urubú (Au),Urubu,10064788,540,1
+SGB-70793,Brasil,Mina Cata Preta,Cata Preta,10105321,763,1
+SGB-70823,Brasil,Cava Mina Fernandes,Fernandes,10062057,622,1
+SGB-73929,Brasil,Fazenda Monte Alegre / Cemitério,Fazenda Monte Alegre,10066917,534,2
+SGB-73947,Brasil,Fazenda Riacho Tapado (Sul da Fazenda Praça),Fazenda Praca,10066919,553,1
+SGB-75444,Brasil,Garimpo em aluvião que corta o ramal que contorna o Granito Mocambo,Mocambo,10060678,683,1
+SGB-7753,Brasil,Santa Cruz,Santa Cruz,10061774,368,1
+SGC-1572,Colombia,Peñas Blancas,Penas Blancas Prospect,10066012,0,1
+SGC-1919,Colombia,Chameza y Recetor,Chameza Y Recetor,10066098,0,1
+SGC-1993,Colombia,El Alisal,El Alisal Farm,10066023,0,2
+SGC-250,Colombia,La Cancana,La Cancana Mines,10110169,0,1
+SGC-3387,Colombia,Concherí,Concheri Prospect,10066062,0,1
+SGC-3412,Colombia,El Algarrobo,El Algarrobo Deposit,10065411,0,1
+SGC-3445,Colombia,La Quiebra,La Quiebra,10066670,0,1
+SGC-3447,Colombia,Los Andes,Los Andes Prospect,10065398,541,1
+SGC-3506,Colombia,La Cristalina,La Cristalina Prospect,10065365,621,1
+SGC-3508,Colombia,La Gruta,La Gruta Prospect,10065366,397,1
+SGC-3942,Colombia,Cerro de Cobre_2,Cerro De Cobre,10133451,0,2
+SGC-4027,Colombia,Hierro de Perico,Perico,10303723,0,1
+SGC-410,Colombia,San Pablo,San Pablo Mines,10064617,214,1
+SGC-4105,Colombia,La Siberia_1,La Siberia,10254919,0,1
+SGC-4190,Colombia,Cerro Volador,Cerro Volador,10254923,0,1
+SGC-4294,Colombia,Pacho_Pacho,Pacho,10158275,0,2
+SGC-4311,Colombia,La Betania,La Betania Farm,10066027,0,1
+SGC-4320,Colombia,Sesquilé 1,Sesquile,10066094,588,1
+SGC-4419,Colombia,La Pradera,La Pradera,10066017,112,2
+SGC-4584,Colombia,Cerro de Montecristo,Cerro De Montecristo,10206522,0,1
+SGC-4588,Colombia,Cuevo Oscuro,Cuevo Oscuro,10206064,0,2
+SGC-4722,Colombia,Choco,Platinum Placers of Choco Department,10107269,554,1
+SGC-59,Colombia,Morro Gacho,Morro Gacho Mines,10064636,0,1
+SGC-6053,Colombia,Barreto,Barreto,10066555,801,1
+SGC-6064,Colombia,El Tesoro,El Tesoro,10066570,359,1
+SGC-6065,Colombia,Calamonte,Calamonte,10066571,655,1
+SGC-6070,Colombia,Frías,Frias,10066576,797,1
+SGC-6072,Colombia,La Quebradona,La Quebradona,10066579,847,1
+SGC-6082,Colombia,La Bornita,La Bornita,10066644,772,1
+SGC-6093,Colombia,El Lugo,El Lugo,10066750,993,1
+SGC-7052,Colombia,Lagunilla,Lagunilla,10066671,971,1
+SGC-7053,Colombia,Alto Cielo,Alto Cielo,10066672,866,1
+SGC-7054,Colombia,El Morro,El Morro,10066673,911,1
+SGC-850,Colombia,Espíritu Santo,Espiritu Santo Deposits,60001458,863,1
+SGC-980,Colombia,Yalí,Yali Mines,60001393,160,1
+SGC-oid214,Colombia,Tesorero,Tesorero Deposits,10100854,832,1
+SGC-oid251,Colombia,Santa Fé de Antioquia,Santa Fe De Antioquia Mines,10100855,658,1

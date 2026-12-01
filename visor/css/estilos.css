@@ -1,0 +1,502 @@
+/* =========================================================================
+   Visor de Yacimientos Mineros
+   Paleta: instancia de referencia validada (light/dark seleccionados aparte)
+   ========================================================================= */
+
+:root {
+  color-scheme: light;
+  --surface-1:      #fcfcfb;
+  --page:           #f9f9f7;
+  --text-primary:   #0b0b0b;
+  --text-secondary: #52514e;
+  --muted:          #898781;
+  --grid:           #e1e0d9;
+  --baseline:       #c3c2b7;
+  --border:         rgba(11,11,11,.10);
+  --series-1:       #2a78d6;
+  --series-2:       #eb6834;
+  --series-3:       #1baf7a;
+  --wash:           rgba(42,120,214,.08);
+  --sombra:         0 1px 2px rgba(11,11,11,.06), 0 4px 12px rgba(11,11,11,.04);
+
+  --r:    8px;
+  --r-sm: 4px;
+  --gap:  14px;
+  --fuente: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface-1:      #1a1a19;
+    --page:           #0d0d0d;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --muted:          #898781;
+    --grid:           #2c2c2a;
+    --baseline:       #383835;
+    --border:         rgba(255,255,255,.10);
+    --series-1:       #3987e5;
+    --series-2:       #d95926;
+    --series-3:       #199e70;
+    --wash:           rgba(57,135,229,.14);
+    --sombra:         0 1px 2px rgba(0,0,0,.5), 0 4px 12px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface-1:      #1a1a19;
+  --page:           #0d0d0d;
+  --text-primary:   #ffffff;
+  --text-secondary: #c3c2b7;
+  --muted:          #898781;
+  --grid:           #2c2c2a;
+  --baseline:       #383835;
+  --border:         rgba(255,255,255,.10);
+  --series-1:       #3987e5;
+  --series-2:       #d95926;
+  --series-3:       #199e70;
+  --wash:           rgba(57,135,229,.14);
+  --sombra:         0 1px 2px rgba(0,0,0,.5), 0 4px 12px rgba(0,0,0,.35);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-primary);
+  background: var(--page);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.01em; }
+a { color: var(--series-1); }
+
+/* ------------------------------------------------------------- cabecera */
+/* Tres franjas: título y botones arriba, continentes, países.
+   Antes era un flex con wrap y los tres bloques se repartían solos: quedaba
+   media cabecera vacía a la derecha del título, y los botones terminaban
+   colgando al final de la última fila de pestañas, cambiando de altura según
+   cuántos países hubiera. Con grid cada cosa tiene su franja.
+   La cabecera es sticky, así que cada fila de más se paga en todo el scroll:
+   por eso las pestañas van apretadas (ver .tabs button).
+
+   TODO HIJO DE .cab NECESITA SU grid-area. Cuando se agregó .fila-cont sin
+   una, el navegador la auto-colocó en una fila nueva de la PRIMERA columna,
+   la estiró a 1.060px y dejó la columna de los países en 0px de ancho: cada
+   país caía en su propio renglón y la cabecera medía 804px de alto, tapando
+   el mapa entero. Si se agrega otra fila acá, agregarla también a
+   grid-template-areas. */
+.cab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "id   acc"
+    "cont cont"
+    "tabs tabs";
+  align-items: center;
+  column-gap: var(--gap); row-gap: 5px;
+  padding: 8px 16px;
+  background: var(--surface-1);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 20;
+}
+.cab-id { grid-area: id; min-width: 0; }
+.cab-id h1 { font-size: 16px; }
+.cab-sub { margin: 1px 0 0; font-size: 12px; color: var(--text-secondary); }
+/* los botones se quedan clavados arriba a la derecha. Con el flex de antes
+   iban colgando del final de la última fila de pestañas y cambiaban de altura
+   según cuántos países hubiera */
+.cab-acc { grid-area: acc; display: flex; gap: 8px; }
+/* las pestañas de país ocupan el ancho completo de la última franja */
+.cab > .tabs { grid-area: tabs; }
+
+.tabs { display: flex; gap: 2px; flex-wrap: wrap; }
+.tabs button {
+  font: inherit; font-size: 12px;
+  /* apretado a propósito. Son 17 pestañas de país y 9 de continente en una
+     cabecera sticky: cada píxel de padding se multiplica por las filas que
+     ocupan y se le resta al mapa durante todo el scroll */
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  /* flex por la bandera. Las pestañas ya eran hijas de un flex, así que esto
+     no cambia cómo se reparten entre ellas */
+  display: inline-flex; align-items: center;
+}
+.bandera {
+  width: 16px; height: 11px; flex: none;
+  margin-right: 4px;
+  border-radius: 1.5px;
+  /* anillo gris: se ve igual contra el fondo claro, el oscuro y el azul de la
+     pestaña activa. Sin él, Uruguay y la franja blanca de Perú desaparecen */
+  box-shadow: 0 0 0 .5px rgba(125, 125, 125, .65);
+}
+.tabs button:hover { background: var(--wash); color: var(--text-primary); }
+.tabs button.on {
+  background: var(--series-1); color: #fff; font-weight: 600;
+}
+.tabs button .n { opacity: .75; margin-left: 5px; font-variant-numeric: tabular-nums; }
+
+/* Fila de continentes. Va encima de la de países y tiene que leerse como el
+   nivel de arriba, no como otra fila de pestañas iguales: por eso el texto
+   más chico, en mayúsculas, y una línea que la separa de los países. */
+/* el borde y el margen los pone ahora .fila-cont, que envuelve esta fila
+   junto con el botón de Estados Unidos */
+.tabs-cont button { font-size: 11px; letter-spacing: .02em; text-transform: uppercase; }
+.tabs-cont button.on { background: var(--text-primary); }
+
+/* Fila de continentes con el botón de Estados Unidos al final.
+   Lleva su propia área de grid: sin ella se auto-coloca y rompe la cabecera
+   (ver el comentario de .cab). */
+.fila-cont {
+  grid-area: cont;
+  display: flex; align-items: flex-start; gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.fila-cont .tabs-cont {
+  flex: 1 1 auto; margin-bottom: 0; padding-bottom: 0; border-bottom: 0;
+}
+.btn-us {
+  flex: 0 0 auto;
+  font: inherit; font-size: 11px;
+  padding: 3px 9px;
+  border: 1px dashed var(--border);
+  border-radius: 999px;
+  background: transparent; color: var(--text-secondary);
+  cursor: pointer; white-space: nowrap;
+}
+.btn-us:hover:not(:disabled) { background: var(--wash); color: var(--text-primary); }
+.btn-us:disabled { cursor: default; opacity: .7; }
+.btn-us.ok { border-style: solid; border-color: var(--series-1); color: var(--series-1); }
+
+/* Casilla de tamaño, al lado del selector de color en la barra del mapa */
+.chk-tam {
+  font-size: 12px; color: var(--text-secondary);
+  display: inline-flex; align-items: center; gap: 5px;
+  cursor: pointer; white-space: nowrap;
+}
+.chk-tam input { cursor: pointer; }
+.chk-tam .sub { opacity: .7; }
+/* El modo de tonelaje cambia qué se ve en el mapa, no sólo cómo se ve, así que
+   se marca cuando está activo. Si no, es fácil olvidar que el mapa está
+   mostrando 2.802 puntos de 54.718 y creer que faltan datos. */
+.chk-ton:has(input:checked) {
+  background: rgba(42, 120, 214, .12);
+  border-radius: 999px;
+  padding: 2px 9px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Aviso de los países que no entran en la fila */
+.tabs-mas {
+  font-size: 12px; color: var(--text-secondary);
+  align-self: center; margin-left: 8px; font-style: italic;
+}
+
+.btn {
+  font: inherit; font-size: 13px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-1);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.btn:hover { background: var(--wash); border-color: var(--series-1); }
+.btn-icono { padding: 6px 9px; line-height: 1; font-size: 15px; }
+.btn-sutil {
+  border: none; background: transparent; color: var(--series-1);
+  padding: 2px 6px; font-size: 12px;
+}
+.btn-sutil:hover { background: var(--wash); }
+
+/* ----------------------------------------------------------------- KPIs */
+.kpis {
+  display: grid; gap: var(--gap);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  padding: var(--gap) 18px 0;
+}
+.kpi {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 12px 14px;
+  box-shadow: var(--sombra);
+}
+.kpi .v { font-size: 26px; font-weight: 600; line-height: 1.1; }
+.kpi .k { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.kpi .d { font-size: 11px; color: var(--muted); margin-top: 3px; }
+
+/* --------------------------------------------------------------- layout */
+.grid {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 280px minmax(0, 1fr) 330px;
+  padding: var(--gap) 18px;
+  align-items: start;
+}
+@media (max-width: 1280px) {
+  .grid { grid-template-columns: 260px minmax(0, 1fr); }
+  .graficos { grid-column: 1 / -1; display: grid; gap: var(--gap);
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+}
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+  .graficos { grid-column: auto; }
+}
+
+.panel {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  box-shadow: var(--sombra);
+}
+.panel-cab {
+  display: flex; align-items: center; gap: 10px;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.panel-cab h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); }
+.panel-cab .btn-sutil { margin-left: auto; }
+.cuenta { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+
+/* -------------------------------------------------------------- filtros */
+.filtros { padding-bottom: 10px; position: sticky; top: 74px; max-height: calc(100vh - 90px); overflow-y: auto; }
+@media (max-width: 860px) { .filtros { position: static; max-height: none; } }
+
+.campo { padding: 10px 14px 0; }
+.campo label { display: block; font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+.campo input[type="search"], .campo select, .mini-buscar {
+  width: 100%; font: inherit; font-size: 13px;
+  padding: 6px 9px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--page);
+  color: var(--text-primary);
+}
+.campo input:focus, .campo select:focus, .mini-buscar:focus {
+  outline: 2px solid var(--series-1); outline-offset: -1px; border-color: transparent;
+}
+.campo-check { padding-top: 12px; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; color: var(--text-primary); }
+.check input { accent-color: var(--series-1); width: 15px; height: 15px; margin: 0; flex: none; }
+
+.grupo-filtro { border-top: 1px solid var(--border); margin-top: 12px; }
+.grupo-filtro summary {
+  padding: 9px 14px; cursor: pointer; font-size: 12px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary);
+  display: flex; justify-content: space-between; gap: 8px;
+}
+.grupo-filtro summary::-webkit-details-marker { display: none; }
+.grupo-filtro summary::before { content: "▸"; margin-right: 6px; color: var(--muted); }
+.grupo-filtro[open] summary::before { content: "▾"; }
+.mini-buscar { width: calc(100% - 28px); margin: 0 14px 8px; }
+.ops { padding: 0 14px 10px; display: flex; flex-direction: column; gap: 5px; }
+.ops-scroll { max-height: 230px; overflow-y: auto; }
+.op { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+.op input { accent-color: var(--series-1); width: 15px; height: 15px; margin: 0; flex: none; }
+.op .et { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.op .n { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+/* el nombre del commodity al lado del símbolo: secundario, para que el símbolo
+   siga siendo lo que se lee primero */
+.op .et .sub { color: var(--muted); }
+.op .pt { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+
+/* ----------------------------------------------------------------- mapa */
+.panel-mapa { display: flex; flex-direction: column; overflow: hidden; }
+.mapa-barra {
+  display: flex; align-items: center; gap: var(--gap); flex-wrap: wrap;
+  padding: 9px 14px; border-bottom: 1px solid var(--border);
+}
+.seg { display: flex; border: 1px solid var(--border); border-radius: var(--r-sm); overflow: hidden; }
+.seg button {
+  font: inherit; font-size: 12px; padding: 5px 11px;
+  border: none; background: var(--surface-1); color: var(--text-secondary); cursor: pointer;
+}
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button.on { background: var(--series-1); color: #fff; font-weight: 600; }
+
+/* selector de qué representa el color del punto */
+.sel-color { display: flex; align-items: center; gap: 7px; font-size: 12px; }
+.sel-color > span { color: var(--text-secondary); }
+.sel-color select {
+  font: inherit; font-size: 12px;
+  padding: 4px 7px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--page);
+  color: var(--text-primary);
+}
+.sel-color select:focus { outline: 2px solid var(--series-1); outline-offset: 1px; }
+
+.leyenda { display: flex; gap: 13px; flex-wrap: wrap; margin-left: auto; font-size: 12px; }
+.leyenda span { display: flex; align-items: center; gap: 6px; color: var(--text-secondary); }
+.leyenda i { width: 10px; height: 10px; border-radius: 50%; display: block; flex: none; }
+.leyenda b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+
+#mapa { height: 560px; min-height: 380px; }
+@media (max-width: 860px) { #mapa { height: 420px; } }
+.nota-mapa {
+  margin: 0; padding: 8px 14px; font-size: 11.5px; color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+/* ------------------------------------------------------------- gráficos */
+.graficos { display: flex; flex-direction: column; gap: var(--gap); background: none; border: none; box-shadow: none; }
+.gr {
+  margin: 0; padding: 13px 15px 15px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  box-shadow: var(--sombra);
+}
+.gr figcaption { margin-bottom: 11px; }
+.gr h3 { font-size: 13px; }
+.gr figcaption p { margin: 1px 0 0; font-size: 11.5px; color: var(--muted); }
+
+.barras { display: flex; flex-direction: column; gap: 2px; }
+.barra {
+  display: grid; grid-template-columns: 84px minmax(0,1fr) 44px;
+  align-items: center; gap: 9px;
+  padding: 2px 0; cursor: default; position: relative;
+}
+.barra .et {
+  font-size: 12px; color: var(--text-secondary);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right;
+}
+.barra .pista {
+  /* es un <span>; display block explícito. Hoy lo blockifica el grid del
+     padre, pero si .barra dejara de ser grid la pista se volvería inline y se
+     perdería el alto */
+  display: block;
+  height: 13px; background: var(--grid); border-radius: var(--r-sm); overflow: hidden;
+}
+.barra .fill {
+  /* SIN ESTE display LA BARRA NO SE VE. Es un <span>, o sea inline por
+     defecto, y los elementos inline ignoran width y height: el relleno se
+     dibujaba con 0 px de ancho y quedaba sólo la pista gris, haciendo que
+     todas las barras se vieran iguales. */
+  display: block;
+  height: 100%; background: var(--series-1);
+  border-radius: var(--r-sm);
+  min-width: 3px;
+}
+.barra .v { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+.barra:hover .et { color: var(--text-primary); }
+.barra[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute; left: 92px; bottom: 100%; z-index: 5;
+  background: var(--text-primary); color: var(--surface-1);
+  font-size: 11.5px; padding: 4px 8px; border-radius: var(--r-sm);
+  white-space: nowrap; pointer-events: none;
+}
+.vacio { font-size: 12.5px; color: var(--muted); padding: 8px 0; }
+
+/* ---------------------------------------------------------------- tabla */
+.tabla-wrap { margin: 0 18px var(--gap); }
+.tabla-scroll { overflow-x: auto; max-height: 430px; overflow-y: auto; }
+.tabla { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tabla th, .tabla td { padding: 7px 12px; text-align: left; border-bottom: 1px solid var(--grid); }
+.tabla thead th {
+  position: sticky; top: 0; z-index: 1;
+  background: var(--surface-1);
+  font-size: 11.5px; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--text-secondary); font-weight: 600; cursor: pointer; white-space: nowrap;
+}
+.tabla thead th:hover { color: var(--series-1); }
+.tabla tbody tr { cursor: pointer; }
+.tabla tbody tr:hover { background: var(--wash); }
+.tabla td.num { font-variant-numeric: tabular-nums; color: var(--text-secondary); white-space: nowrap; }
+.tabla .id { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.pill {
+  display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px;
+  background: var(--wash); color: var(--text-secondary); margin: 0 3px 2px 0;
+  border: 1px solid var(--border);
+}
+/* Aviso de dato que el origen declara pero que no es creíble. Va en ámbar y no
+   en rojo: no es un error del visor, es una cifra del origen sin verificar.
+   El ámbar funciona sobre el fondo claro y el oscuro sin cambiarlo. */
+.pill.aviso {
+  background: rgba(208, 139, 31, .14);
+  border-color: rgba(208, 139, 31, .55);
+  color: #a9680f;
+  cursor: help;
+}
+html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .pill.aviso { color: #e2a33f; }
+}
+.pag { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-secondary); }
+.pag button { font: inherit; font-size: 12px; padding: 3px 9px; border: 1px solid var(--border);
+              border-radius: var(--r-sm); background: var(--surface-1); color: var(--text-primary); cursor: pointer; }
+.pag button:disabled { opacity: .4; cursor: default; }
+
+/* ---------------------------------------------------------------- ficha */
+.ficha {
+  position: fixed; top: 0; right: 0; bottom: 0; width: 380px; max-width: 92vw;
+  background: var(--surface-1);
+  border-left: 1px solid var(--border);
+  box-shadow: -8px 0 28px rgba(0,0,0,.14);
+  z-index: 40; display: flex; flex-direction: column;
+}
+.ficha[hidden] { display: none; }
+.ficha-cab {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 14px 16px; border-bottom: 1px solid var(--border);
+}
+.ficha-cab h2 { font-size: 16px; flex: 1; }
+.ficha-cuerpo { padding: 4px 16px 20px; overflow-y: auto; }
+.ficha dl { margin: 0; }
+.ficha dt {
+  font-size: 11px; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--muted); margin-top: 13px;
+}
+.ficha dd { margin: 2px 0 0; font-size: 13.5px; color: var(--text-primary); }
+.aviso {
+  margin-top: 14px; padding: 9px 11px; font-size: 12px;
+  background: var(--wash); border-left: 3px solid var(--series-2);
+  border-radius: var(--r-sm); color: var(--text-secondary);
+}
+
+/* -------------------------------------------------------------- varios */
+.pie { padding: 6px 18px 22px; font-size: 11.5px; color: var(--muted); }
+.pie p { margin: 3px 0; }
+
+.cargando {
+  position: fixed; inset: 0; z-index: 60;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  background: var(--page); color: var(--text-secondary); font-size: 14px;
+}
+.cargando[hidden] { display: none; }
+.cargando span {
+  width: 17px; height: 17px; border-radius: 50%;
+  border: 2px solid var(--grid); border-top-color: var(--series-1);
+  animation: giro .8s linear infinite;
+}
+@keyframes giro { to { transform: rotate(360deg); } }
+
+.maplibregl-popup-content {
+  background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: var(--r);
+  font-family: var(--fuente); font-size: 13px; padding: 11px 13px;
+  box-shadow: var(--sombra);
+}
+.maplibregl-popup-content strong { display: block; margin-bottom: 3px; }
+.maplibregl-popup-content .mini { font-size: 12px; color: var(--text-secondary); }
+.maplibregl-popup-content button {
+  margin-top: 8px; font: inherit; font-size: 12px; padding: 4px 10px;
+  border: 1px solid var(--border); border-radius: var(--r-sm);
+  background: var(--series-1); color: #fff; cursor: pointer;
+}
+.maplibregl-popup-tip { border-top-color: var(--surface-1) !important; }
+.maplibregl-ctrl-group { background: var(--surface-1) !important; }
+.maplibregl-ctrl-group button + button { border-top-color: var(--border) !important; }

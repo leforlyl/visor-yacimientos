@@ -1,0 +1,1908 @@
+id,pais,nombre_visor,nombre_mrds_descartado,dep_id,dist_m,candidatos,motivo
+AR-00357,Argentina,Agua Rica; Mi Vida; Cerro Rico; Montenegro; Cerro Negro,Agua Rica Occurence,10004235,847,2,nombre no calza
+AR-00369,Argentina,Bajo de San Lucas,Bajo San Lucas,10182630,840,2,nombre no calza
+AR-00370,Argentina,Bajo El Durazno,Bajo Del Duranzo,10182784,1000,1,nombre no calza
+AR-00375,Argentina,Capillitas (Restauradora  Ortiz  otras),Capillitas District,60000106,554,1,nombre no calza
+AR-00410,Argentina,Grupo El Salto(Andacolla Portezuelo Blanco  otras),Andacolla Mine,10004288,742,1,nombre no calza
+AR-00412,Argentina,Grupo San Antonio (San Antonio Santa Delia otras,San Antonio Mine,10056506,302,1,nombre no calza
+AR-00423,Argentina,La Culpable,Reflejos Del Mar,10004201,967,1,nombre no calza
+AR-00464,Argentina,Rumi Rayán,Cristina Mine,10004300,938,1,nombre no calza
+AR-00486,Argentina,Virgen del Valle,Don Alberto Mine,10004315,548,1,nombre no calza
+AR-00706,Argentina,Cerro San Lorenzo,Resistencia Y El Destino,10061557,937,1,nombre no calza
+AR-01202,Argentina,Cerro Chutanay,Cerro Escaya,10004477,711,1,nombre no calza
+AR-01216,Argentina,Chocaya; Rachaite,El Quemado Mine,10004479,848,1,nombre no calza
+AR-01225,Argentina,Colpayoc,Colpitayoc Mine,10004418,987,1,nombre no calza
+AR-01236,Argentina,El Aguilar,La Purisima Mine,10004407,855,1,nombre no calza
+AR-01272,Argentina,La Blanquita,Candelaria Mine,10004408,740,1,nombre no calza
+AR-01283,Argentina,La Novedad; Volcán,La Purisima Mine,10004407,714,1,nombre no calza
+AR-01287,Argentina,La Sanguinaria,Yareta Mine,10004581,577,1,nombre no calza
+AR-01343,Argentina,Pirca Amarilla,Pirquitas  Mina,10004166,448,1,nombre no calza
+AR-01345,Argentina,Pirita,Pircas Mine,10068835,732,1,nombre no calza
+AR-01360,Argentina,Punta del Quivil,La Purisima Mine,10004407,312,1,nombre no calza
+AR-01378,Argentina,Rosario  Cruz del Sur,La Purisima Mine,10004407,744,1,nombre no calza
+AR-01386,Argentina,San Francisco Sur,San Jose De Rinconada Mine,10107563,844,1,nombre no calza
+AR-01435,Argentina,Veta Alejandro,Luisito Prospect,10004471,978,1,nombre no calza
+AR-01442,Argentina,Veta del Medio,La Belgica Mine,10004466,831,1,nombre no calza
+AR-01447,Argentina,Veta La Perla,La Pulpera Mine,10004467,830,2,nombre no calza
+AR-01452,Argentina,Veta Nueva Bélgica,Luisito Prospect,10004471,745,2,nombre no calza
+AR-01472,Argentina,El Sombrero,Pabellon Mine,10004410,655,1,nombre no calza
+AR-01473,Argentina,Pabelloncito,Penas Negras Mine,10004411,738,2,nombre no calza
+AR-01474,Argentina,Peñas Negras,San Jose Mine,10004409,841,1,nombre no calza
+AR-01526,Argentina,Gaucho Chico-Esperanza,Cerro Negro District,60001739,543,3,nombre no calza
+AR-01532,Argentina,Grupo Ñoqueves; Mina Santa María,Cerro Negro District,60001739,774,2,nombre no calza
+AR-01547,Argentina,La Estrechura,Nevados Del Famatina,10097341,56,1,nombre no calza
+AR-01557,Argentina,La Ramada,La Verdiona Mine,10004639,648,1,nombre no calza
+AR-01582,Argentina,Offir,La Aragonesa,10090283,646,1,nombre no calza
+AR-01585,Argentina,Peñas Negras,Peregrina Mine,10105336,333,3,nombre no calza
+AR-01588,Argentina,Poncho,Santo Domingo  Grupo,60000081,675,1,nombre no calza
+AR-01607,Argentina,San Juan  Santa Rosa  Malaquita,San Carlos Mine,10004722,988,1,nombre no calza
+AR-01614,Argentina,Santa Margarita,Santa Rita Mine,10004632,723,1,nombre no calza
+AR-01615,Argentina,Santa Rita,Santo Domingo  Grupo,60000081,686,1,nombre no calza
+AR-01672,Argentina,Cerro Agua del Guanaco (Grupo San Pedro),Cerro Canario,10056563,390,1,nombre no calza
+AR-01803,Argentina,La Negrita,Cortaderas,10056566,661,1,nombre no calza
+AR-01806,Argentina,La Pablita; Vicent,La Paisanita,10004868,934,1,nombre no calza
+AR-01817,Argentina,La Torre-Matilde-Chichi-Beatriz-El Caballo-Cariña,Celina Group  Sierra De Las Cortaderas,10056544,586,1,nombre no calza
+AR-01861,Argentina,Paramillos de Uspallata,La Negrita Group,60001276,879,1,nombre no calza
+AR-01862,Argentina,Paramillos Norte,Paramillos Sur Cu Prospect,10068834,434,2,nombre no calza
+AR-01892,Argentina,Río Diamante ; ex Las Picazas,Rio Diamante Group,60001275,998,1,nombre no calza
+AR-01896,Argentina,Rosario,Grupo Inierno  Descubridora,10094145,558,1,nombre no calza
+AR-01897,Argentina,Rosarito,Cortaderas,10056566,356,1,nombre no calza
+AR-01919,Argentina,San Romeleo Agua Amarga El Alambre(G.San Romeleo),El Sol  La Tierra,10004991,976,1,nombre no calza
+AR-01930,Argentina,Santa Teresa,San Eduardo  Sto. Tomas,10004995,976,1,nombre no calza
+AR-02012,Argentina,Arroyo Nuevo,Hercules,10090330,949,1,nombre no calza
+AR-02024,Argentina,Carreri III y IV,Carren 1   Atravesado Tig,10005072,276,1,nombre no calza
+AR-02286,Argentina,Acazoque,Hornillos Prospect,10005329,650,1,nombre no calza
+AR-02465,Argentina,Papachacra,Vizcachani Mine,10100618,639,1,nombre no calza
+AR-02569,Argentina,Yavihuaico,Amancay  Mina,10004173,863,1,nombre no calza
+AR-02578,Argentina,Altar (Quebrada de la Mina),Amancay  Mina,10004173,395,1,nombre no calza
+AR-02615,Argentina,Cerro Mercedario,San Francisco De Los Andes,10005549,910,1,nombre no calza
+AR-02673,Argentina,Gualcamayo,Mina Gualilan,60000124,540,1,nombre no calza
+AR-02723,Argentina,Los Caballos,La Sanjuanina,10056634,534,1,nombre no calza
+AR-02758,Argentina,Nicolás Avellaneda,Juan Lavalle,10004161,707,1,nombre no calza
+AR-02759,Argentina,Ojos de Plomo,El Pachon,10142529,287,2,nombre no calza
+AR-03036,Argentina,Los Cocos  Libertad  La Argentina  otras,Loma Blanca,10056629,291,2,nombre no calza
+AU-00191,Australia,Coomalie,Rum Jungle Field,10009881,322,1,nombre no calza
+BO-00032,Bolivia,JUANITA,Ana Rosario Mine,10006195,129,2,nombre no calza
+BO-00043,Bolivia,MALLCU_KHOTA,Cobra Mine,10006390,745,1,nombre no calza
+BO-00045,Bolivia,LA_SALVADORA,Concepcion Mine,10006284,440,1,nombre no calza
+BO-00047,Bolivia,EL_PORVENIR_(La_Joya),La Joya Mine,10006140,668,1,nombre no calza
+BO-00052,Bolivia,SAYARI_(Edma-Bella_Esperanza),Viluyo-Fabulosa Prospect,10094217,295,1,nombre no calza
+BO-00098,Bolivia,EL_CHORRO,El Choro Mine,10097763,344,1,nombre no calza
+BO-00112,Bolivia,MOKHO_TORO,Reconquista Mine,10006252,772,1,nombre no calza
+BO-00176,Bolivia,SAN_ANTONIO-MERCEDES_DEL_ILLAM,San Antonio Mine,10006123,837,1,nombre no calza
+BO-00195,Bolivia,HUALLATANI_(Dist.),Huallatani Mine,10080453,609,2,nombre no calza
+BO-00197,Bolivia,KELLUANI,Kellhuani Mine,10006314,515,1,nombre no calza
+BO-00200,Bolivia,COLQUECAHUA_(La_Soluciï¿½n),Colquechaca Mine,10100660,326,1,nombre no calza
+BO-00207,Bolivia,ENSUEï¿½O,Ensueno Mine,10006455,550,1,nombre no calza
+BO-00218,Bolivia,URANIA,Senor De Mayo Mine,10097744,693,1,nombre no calza
+BO-00234,Bolivia,COTACUCHO_(Dist.),Hilda Mine,10107593,881,2,nombre no calza
+BO-00237,Bolivia,DON_JUAN,Victoria Mine,10006179,285,2,nombre no calza
+BO-00238,Bolivia,LA_RIQUEZA,Virgen De Patrocinia Mine,10006442,851,2,nombre no calza
+BO-00239,Bolivia,COLORADA,Estano Nuevo Mine,10107600,814,1,nombre no calza
+BO-00273,Bolivia,CONDE_AUQUE_NW_(Dist.),Santa Isabel Mine,10106196,511,2,nombre no calza
+BO-00279,Bolivia,JAPO,Negro Pabellon Mine,10006422,392,3,nombre no calza
+BO-00297,Bolivia,BOLIVAR_(Antequera/El_Salvador,Venus Mine,10107608,920,2,nombre no calza
+BO-00305,Bolivia,JANKHO_LAYME,La Porfia Mine,10006339,321,3,nombre no calza
+BO-00306,Bolivia,CAPACIRCA,Marquina Placer,10086981,879,1,nombre no calza
+BO-00308,Bolivia,PUCRO,Espiritu Santo Mine,10006224,785,1,nombre no calza
+BO-00309,Bolivia,VILA_APACHETA,Rosario Mine,10100654,522,1,nombre no calza
+BO-00324,Bolivia,CHURIï¿½A,Los Zorros Mine,10097739,757,1,nombre no calza
+BO-00326,Bolivia,GESKAPA-PUCAMAYU,Geskapa Mine,10006583,594,1,nombre no calza
+BO-00350,Bolivia,WALTER_(Dist.),Koriticka Prospect,10006199,372,1,nombre no calza
+BO-00364,Bolivia,CHOCAYA,Animas Mine,10080438,476,1,nombre no calza
+BO-00370,Bolivia,ASUNTA_(San_Mateo),San Mateo Mine,10006056,510,1,nombre no calza
+BO-00371,Bolivia,SAN_VICENTE-MONSERRAT,San Vicente Mine,10005875,520,1,nombre no calza
+BO-00379,Bolivia,LIPEï¿½A,Lipe?a Mine,10005936,290,2,nombre no calza
+BO-00392,Bolivia,CRISTOBAL_COLON,Cerro Zapaleri Prospect,10006004,277,1,nombre no calza
+BO-00395,Bolivia,QUETENA,Quetana Grande District,60000165,233,1,nombre no calza
+BO-00397,Bolivia,SOL_DE_MAï¿½ANA,Sol De Ma?ana Occurrence,10006082,401,1,nombre no calza
+BO-00403,Bolivia,SAN_ANTONIO_DE_LIPEZ,Mesa De Plata Mine,10089904,367,1,nombre no calza
+BO-00408,Bolivia,HIMALAYA,Morokho Mine,10005934,495,1,nombre no calza
+BO-00409,Bolivia,BUENA_VISTA,Leoplan Mine,10005893,392,1,nombre no calza
+BO-00413,Bolivia,DON_PIOT,San Pedro Mine,10005924,288,1,nombre no calza
+BO-00418,Bolivia,BOLIVAR,San Salvador Mine,10006058,389,2,nombre no calza
+BO-00419,Bolivia,LINARES_Y_CERRO_NEGRO,Linares Mine,10005879,726,1,nombre no calza
+BO-00422,Bolivia,ANTONIA,Antonio Mine,10005886,613,1,nombre no calza
+BO-00437,Bolivia,MINA_NEGRA,Negra Mine,10005914,305,1,nombre no calza
+BO-00438,Bolivia,ESKAPA,Escapa Mine,10086916,304,1,nombre no calza
+BO-00445,Bolivia,SAN_CRISTOBAL_(Dist.),Bertha Mine,10097682,128,3,nombre no calza
+BO-00449,Bolivia,SAILICA,Plasmar Mine,10005878,532,1,nombre no calza
+BO-00450,Bolivia,SOLUCION_(Malil),Solucion Mine,10005905,303,1,nombre no calza
+BO-00458,Bolivia,VETA_KHOLLU,Veta Kkollu Mine,10086958,301,1,nombre no calza
+BO-00464,Bolivia,TAMBILLO_(Hislata),Tambillo Mine,10006039,589,1,nombre no calza
+BO-00485,Bolivia,ORURO_(San_Josï¿½-Itos),San Jose De Oruro Mine,10068796,470,1,nombre no calza
+BO-00489,Bolivia,KORI_KOLLO,Kori Kollu Mine,10056482,269,1,nombre no calza
+BO-00490,Bolivia,LA_JOYA,San Pablo and Carmen Mines,10006000,587,1,nombre no calza
+BO-00494,Bolivia,LLANQUERA,San Miguel Prospect,10005921,730,1,nombre no calza
+BO-00495,Bolivia,JANKHO_VILLQUE,Jankho Vilque Mine,10006046,272,1,nombre no calza
+BO-00518,Bolivia,EL_NORTEï¿½O,El Norte?o Prospect,10005829,677,1,nombre no calza
+BO-00519,Bolivia,BERENGUELA_(Dist.),San Jose De Berenguela Mine,10005977,225,2,nombre no calza
+BO-00520,Bolivia,ATAHUALLPA,Choquepina Mines,10005920,587,1,nombre no calza
+BO-00524,Bolivia,ANACONDA,Pisakheri Mine,10094207,517,1,nombre no calza
+BO-00525,Bolivia,PACHEKALA_(Miriquiri),Pachekhala Prospect,10086907,334,1,nombre no calza
+BO-00539,Bolivia,TOMUYO,Tomuto Deposit,10094205,355,1,nombre no calza
+BO-00561,Bolivia,ESPIRITU_SANTO,Espirito Santo,10182565,658,1,nombre no calza
+BO-00567,Bolivia,SUDAMERICANA,Emusa Mine,10006075,398,1,nombre no calza
+BO-00598,Bolivia,CERRO_MANGANESO_(Cerro_Mochong,Cerro Manganeso Deposit,10006605,399,1,nombre no calza
+BO-00606,Bolivia,CENTINELA,Tin Occurrence,10006697,553,1,nombre no calza
+BO-00646,Bolivia,LA_ESPAï¿½OLA,La Espanola Mine,10006417,228,2,nombre no calza
+BO-00695,Bolivia,REY_DEL_PLOMO,Rosa Maragua Mine,10006385,769,1,nombre no calza
+BO-00737,Bolivia,MONTE_CRISTO,California Mine,10100679,448,1,nombre no calza
+BO-00788,Bolivia,EULOGIO_Y_SUCESIVAS,Espiritu Santo Mine,10006258,437,2,nombre no calza
+BO-00823,Bolivia,KESï¿½IRI,La Pinta Mine,10006232,454,1,nombre no calza
+BO-00828,Bolivia,LIPEZ_HUAYCO_(Prim.),Ocuri Mine,10080454,580,1,nombre no calza
+BO-00844,Bolivia,CHULCHUCANI_(Dist.),Chulchucani Mine,10006111,645,1,nombre no calza
+BO-00847,Bolivia,CERRO_RICO_DE_POTOSI,San Luis Mine,10006369,555,2,nombre no calza
+BO-00874,Bolivia,CERRO_EL_PRADO,Iron Occurrence,10006699,311,1,nombre no calza
+CL-00005,Chile,Japonesa,Sierra Del Jardin,10059481,690,1,nombre no calza
+CL-00006,Chile,Sierra del Jardín,Rebote,10058938,729,1,nombre no calza
+CL-00019,Chile,Arteaga,Teresita,10059050,416,2,nombre no calza
+CL-00031,Chile,Negrito José 1/10,Mina Norte,10104755,800,1,nombre no calza
+CL-00039,Chile,Manto Aracena,Santa Rosa,10059134,750,3,nombre no calza
+CL-00042,Chile,La Cuadra,Los Verdes,10104754,673,4,nombre no calza
+CL-00043,Chile,Los verdes,Dos Hermanos,10059362,538,2,nombre no calza
+CL-00045,Chile,Lea,Rosa Amelia,10058982,573,3,nombre no calza
+CL-00046,Chile,Socavón,Constituyente,10059559,484,4,nombre no calza
+CL-00049,Chile,El Algarrobo,El Penoso,10078126,945,1,nombre no calza
+CL-00054,Chile,Muñequita,Jarillita,10059915,944,1,nombre no calza
+CL-00055,Chile,Jarillas,Jarillita,10059915,591,1,nombre no calza
+CL-00056,Chile,Engreída,Jarillita,10059915,574,1,nombre no calza
+CL-00059,Chile,Nueve X,Jarillita,10059915,940,1,nombre no calza
+CL-00068,Chile,San Bernardo,Carmen,10058106,982,1,nombre no calza
+CL-00069,Chile,Torres,Carmen,10058106,928,1,nombre no calza
+CL-00070,Chile,Prosperidad,Carmen,10058106,835,1,nombre no calza
+CL-00071,Chile,San Jorge,Carmen,10058106,764,1,nombre no calza
+CL-00072,Chile,Roma,Carmen,10058106,737,1,nombre no calza
+CL-00073,Chile,San José,Carmen,10058106,563,1,nombre no calza
+CL-00074,Chile,La Trece,Carmen,10058106,694,1,nombre no calza
+CL-00075,Chile,Blanca,Carmen,10058106,142,1,nombre no calza
+CL-00076,Chile,Ángela,Carmen,10058106,557,1,nombre no calza
+CL-00077,Chile,Génova,Carmen,10058106,650,1,nombre no calza
+CL-00078,Chile,Bellavista,Carmen,10058106,774,1,nombre no calza
+CL-00079,Chile,Mariposa,Carmen,10058106,213,1,nombre no calza
+CL-00080,Chile,San Pedro,Carmen,10058106,301,1,nombre no calza
+CL-00081,Chile,Porvenir,Carmen,10058106,509,1,nombre no calza
+CL-00082,Chile,Luisa,Carmen,10058106,522,1,nombre no calza
+CL-00084,Chile,Carmen Alto,Carmen,10058106,642,1,otro punto quedo mas cerca del mismo dep_id
+CL-00087,Chile,Manto Elvira,Mantos San Jose,10058803,136,2,nombre no calza
+CL-00088,Chile,Mantos San Jose,Mantos San Jose,10058803,794,1,otro punto quedo mas cerca del mismo dep_id
+CL-00089,Chile,Zona Alteración Domeyko (C),Mina Tricolor,10058730,546,1,nombre no calza
+CL-00090,Chile,Zona Alteración Domeyko (D),Mina Tricolor,10058730,308,1,nombre no calza
+CL-00092,Chile,Zona Alteración Domeyko (Tricolor),Mina Tricolor,10058730,790,1,nombre no calza
+CL-00093,Chile,Zona Alteración Domeyko (E),Zona E Norte,10058674,797,2,nombre no calza
+CL-00101,Chile,San Lorenzo,California,10107006,568,2,nombre no calza
+CL-00123,Chile,Pórfido Norte,Potrerillos Cu Mine,10110362,624,1,nombre no calza
+CL-00130,Chile,Pórfido González,Cerro El Hueso,10058718,567,1,nombre no calza
+CL-00135,Chile,María Eugenia,Abundancia,10058599,654,1,nombre no calza
+CL-00139,Chile,Sin Nombre,Pepita,10059143,820,1,nombre no calza
+CL-00141,Chile,Nano,San Jorge,10059369,626,2,nombre no calza
+CL-00142,Chile,S. Putunchara 2,Sierra Puntunchara 2,10058996,942,1,nombre no calza
+CL-00145,Chile,Sin Nombre,San Jorge,10059369,515,1,nombre no calza
+CL-00148,Chile,Pata de Cabra,Santa Fe,10059269,827,1,nombre no calza
+CL-00150,Chile,Sin Nombre,Santa Fe,10059269,930,1,nombre no calza
+CL-00154,Chile,Sin Nombre,Santa Fe,10059269,991,1,nombre no calza
+CL-00172,Chile,Sin Nombre,El Lagarto,10059653,550,4,nombre no calza
+CL-00174,Chile,Las Negritas,Candelaria,10104996,633,3,nombre no calza
+CL-00176,Chile,Sin Nombre,La Rincon,10104829,70,3,nombre no calza
+CL-00177,Chile,Sin Nombre,La Rincon,10104829,277,2,nombre no calza
+CL-00178,Chile,Sin Nombre,La Gallo,10059293,241,3,nombre no calza
+CL-00179,Chile,El Quisco,La Gallo,10059293,350,3,nombre no calza
+CL-00180,Chile,Sin Nombre,La Gallo,10059293,433,3,nombre no calza
+CL-00185,Chile,Rincón,La Gallo,10059293,780,2,nombre no calza
+CL-00186,Chile,Sin Nombre,La Gallo,10059293,832,1,nombre no calza
+CL-00187,Chile,Sin Nombre,Sierra Chinchilla 1,10104920,197,2,nombre no calza
+CL-00188,Chile,Providencia de Los Matta,La Gallo,10059293,748,1,nombre no calza
+CL-00189,Chile,La Dura,La Gallo,10059293,842,1,nombre no calza
+CL-00190,Chile,Sin Nombre,Sierra Chinchilla 1,10104920,289,2,nombre no calza
+CL-00191,Chile,Sin Nombre,Sierra Chinchilla 4,10059395,709,1,nombre no calza
+CL-00193,Chile,Sin Nombre,Sierra Chinchilla 2,10059580,591,2,nombre no calza
+CL-00194,Chile,Sin Nombre,Sierra Chinchilla 4,10059395,807,1,nombre no calza
+CL-00198,Chile,Sin Nombre,Sierra Chinchilla 4,10059395,970,1,nombre no calza
+CL-00200,Chile,Sin Nombre,Sierra Chinchilla 2,10059580,507,2,nombre no calza
+CL-00201,Chile,Sin Nombre,Sierra Chinchilla 2,10059580,254,1,nombre no calza
+CL-00202,Chile,Sin Nombre,Sierra Chinchilla 2,10059580,386,1,nombre no calza
+CL-00203,Chile,Sin Nombre,Sierra Chinchilla 3,10059733,414,1,nombre no calza
+CL-00204,Chile,Sin Nombre,Sierra Chinchilla 3,10059733,454,1,nombre no calza
+CL-00205,Chile,Sin Nombre,Sierra Chinchilla 3,10059733,501,1,nombre no calza
+CL-00206,Chile,Sin Nombre,Sierra Chinchilla 3,10059733,482,2,nombre no calza
+CL-00207,Chile,Sierra Chinchilla 3,Delirio,10059841,625,2,nombre no calza
+CL-00208,Chile,Sierra Chinchilla 3,Delirio,10059841,596,3,nombre no calza
+CL-00209,Chile,Sierra Chinchilla 3,Delirio,10059841,347,3,nombre no calza
+CL-00211,Chile,Sin Nombre,Delirio,10059841,92,2,nombre no calza
+CL-00216,Chile,El Quisco,Tucumana,10059788,167,2,nombre no calza
+CL-00218,Chile,Sin Nombre,Providencia O San Pablo,10060032,452,4,nombre no calza
+CL-00219,Chile,Sin Nombre,Tucumana,10059788,645,4,nombre no calza
+CL-00220,Chile,delirio,Manto Cuba,10104530,500,3,nombre no calza
+CL-00221,Chile,Tucumana,Manto Cuba,10104530,493,2,nombre no calza
+CL-00224,Chile,Sin Nombre,Manto Cuba,10104530,782,2,nombre no calza
+CL-00226,Chile,Sin Nombre,San Pedro  Cachiyuyo Cu Mine,10068742,906,2,nombre no calza
+CL-00227,Chile,Manto Cuba 1,Manto Cuba,10104530,732,1,otro punto quedo mas cerca del mismo dep_id
+CL-00228,Chile,Manto Cuba 2,Manto Cuba,10104530,785,1,otro punto quedo mas cerca del mismo dep_id
+CL-00232,Chile,Claudia,El Pimiento,10058814,566,1,nombre no calza
+CL-00234,Chile,El Jardín,La Guanaca,10104779,901,1,nombre no calza
+CL-00247,Chile,Mantos Mostazal,Los Mantos De Mostazal,10059292,684,1,nombre no calza
+CL-00249,Chile,Dos Amigos,Aguada Chinche,10059394,621,1,nombre no calza
+CL-00254,Chile,Lolol,Complemento,10104793,584,2,nombre no calza
+CL-00256,Chile,Cantón,Portena,10104655,284,1,nombre no calza
+CL-00258,Chile,Porteña,Primavera,10058817,258,1,nombre no calza
+CL-00259,Chile,Diamante,Primavera,10058817,25,1,nombre no calza
+CL-00260,Chile,Cuatro Amigos,Primavera,10058817,701,1,nombre no calza
+CL-00261,Chile,Dinamarquesa,Cuba,10104912,494,2,nombre no calza
+CL-00262,Chile,Ximena,Santa Rosa-San Pedro-Colorada-Recoveco,10059564,798,2,nombre no calza
+CL-00263,Chile,Reina de Mar,San Rafael,10059976,610,1,nombre no calza
+CL-00264,Chile,Consuelo,Santa Rosa-San Pedro-Colorada-Recoveco,10059564,112,4,nombre no calza
+CL-00265,Chile,Cuba,Cirujana,10059937,363,5,nombre no calza
+CL-00266,Chile,Copiapina,Santa Rosa-San Pedro-Colorada-Recoveco,10059564,540,5,nombre no calza
+CL-00267,Chile,Cirujana,Pochita,10059891,476,4,nombre no calza
+CL-00268,Chile,Liverpool,San Rafael,10059976,501,1,nombre no calza
+CL-00269,Chile,Santa Rosa,Cirujana,10059937,945,1,nombre no calza
+CL-00270,Chile,Emilia,Pochita,10059891,517,5,nombre no calza
+CL-00271,Chile,Reina,Pochita,10059891,710,5,nombre no calza
+CL-00273,Chile,Emilia,Lautaro,10104772,367,2,nombre no calza
+CL-00274,Chile,Guías de California,Lautaro,10104772,364,3,nombre no calza
+CL-00275,Chile,Cobriza,Las Guias De California- San Juan-Beatriz,10106987,127,2,nombre no calza
+CL-00276,Chile,Candelaria,Las Guias De California- San Juan-Beatriz,10106987,67,2,nombre no calza
+CL-00277,Chile,Cantera,Sonia Alta  Sonia Baja,10104528,682,1,nombre no calza
+CL-00278,Chile,Princesa,Lautaro,10104772,479,6,nombre no calza
+CL-00280,Chile,Cerquita,Condor-Paulina-Estrella Naciente,10107019,863,1,nombre no calza
+CL-00281,Chile,Angelita,Condor-Paulina-Estrella Naciente,10107019,136,6,nombre no calza
+CL-00283,Chile,Condor,Amalia,10059947,395,4,nombre no calza
+CL-00284,Chile,María Antonia,Amalia,10059947,270,4,nombre no calza
+CL-00285,Chile,Maria Luisa,Quebradita,10060033,175,3,nombre no calza
+CL-00286,Chile,SebaSantopol,Amalia,10059947,395,3,nombre no calza
+CL-00288,Chile,Sin Nombre,Cerro Tres Puntas 1,10060095,733,4,nombre no calza
+CL-00289,Chile,Princesa,Cerro Tres Puntas 1,10060095,704,5,nombre no calza
+CL-00290,Chile,La Abandonada,Cerro Tres Puntas 1,10060095,482,2,nombre no calza
+CL-00293,Chile,Lavadero de Oro,Rhodesia,10058079,580,1,nombre no calza
+CL-00294,Chile,Rhodesia,Cerro Tres Puntas 2,10058060,689,2,nombre no calza
+CL-00295,Chile,La Alfín Hallada,Germania,10060123,741,2,nombre no calza
+CL-00296,Chile,Tres Puntas 1,Cerro Tres Puntas 2,10058060,737,1,nombre no calza
+CL-00304,Chile,Rosa,Margaret,10058935,319,2,nombre no calza
+CL-00305,Chile,Sin Nombre,Margaret,10058935,303,1,nombre no calza
+CL-00306,Chile,Hilda,Margaret,10058935,946,1,nombre no calza
+CL-00310,Chile,Cecilia,Margaret,10058935,981,1,nombre no calza
+CL-00311,Chile,Buena Esperanza,Cerro Del Bonete 1,10058936,811,1,nombre no calza
+CL-00312,Chile,Buena Esperanza Sur,Cerro Del Bonete 1,10058936,763,1,nombre no calza
+CL-00317,Chile,Sin Nombre,Reconquista,10104762,485,4,nombre no calza
+CL-00318,Chile,Sin Nombre,Ch-1,10059032,333,2,nombre no calza
+CL-00320,Chile,Los Marantes,Rosalia-Soledad,10104730,609,2,nombre no calza
+CL-00324,Chile,Quebrada de Varas 3,Aurora,10058602,587,2,nombre no calza
+CL-00326,Chile,Quebrada El Salto 3,Quebrada Del Salto 1,10059294,508,3,nombre no calza
+CL-00327,Chile,Quebrada El Salto 1,Quebrada Del Salto 1,10059294,762,3,nombre no calza
+CL-00329,Chile,Quebrada El Salto 2,Quebrada Del Salto 2,10059397,618,2,nombre no calza
+CL-00332,Chile,Quebrada Varas 2,Quebrada De Varas 1,10104965,537,2,nombre no calza
+CL-00333,Chile,Sin Nombre,Quebrada De Varas 1,10104965,823,1,nombre no calza
+CL-00335,Chile,Humitos 2,El Humito 2,10059789,568,1,nombre no calza
+CL-00336,Chile,Humitos 1,El Humito 1,10059843,593,1,nombre no calza
+CL-00343,Chile,Dos Banderas,Clo Clo,10059106,921,1,nombre no calza
+CL-00349,Chile,Ecuador 1,Paraguaya-Rosa Helena,10058725,406,1,nombre no calza
+CL-00350,Chile,Ecuador 2,Paraguaya-Rosa Helena,10058725,240,1,nombre no calza
+CL-00352,Chile,Sin Nombre,Paraguaya-Rosa Helena,10058725,925,1,nombre no calza
+CL-00353,Chile,Don Roberto,Paraguaya-Rosa Helena,10058725,622,1,nombre no calza
+CL-00354,Chile,Sin Nombre,La Viuda,10104804,486,2,nombre no calza
+CL-00355,Chile,Roberto 2,La Viuda,10104804,644,2,nombre no calza
+CL-00356,Chile,Algarrobo 1,La Viuda,10104804,844,1,nombre no calza
+CL-00357,Chile,Sin Nombre,Descubridora Nueva,10059345,406,3,nombre no calza
+CL-00358,Chile,Roberto 1,La Viuda,10104804,413,3,nombre no calza
+CL-00359,Chile,Algarrobo 2,La Viuda,10104804,653,2,nombre no calza
+CL-00360,Chile,Algarrobo 3,La Viuda,10104804,495,3,nombre no calza
+CL-00361,Chile,Elisa 1,La Viuda,10104804,786,2,nombre no calza
+CL-00362,Chile,Elisa 2,La Estaca,10059236,549,3,nombre no calza
+CL-00363,Chile,La Viuda,La Estaca,10059236,467,2,nombre no calza
+CL-00364,Chile,Sin Nombre,La Estaca,10059236,393,2,nombre no calza
+CL-00365,Chile,Estaca 3,La Estaca,10059236,542,2,nombre no calza
+CL-00366,Chile,Sin Nombre,La Estaca,10059236,271,1,nombre no calza
+CL-00367,Chile,Sin Nombre,La Estaca,10059236,261,1,nombre no calza
+CL-00368,Chile,Estaca 1,La Estaca,10059236,417,1,nombre no calza
+CL-00369,Chile,Estaca 2,La Estaca,10059236,606,1,nombre no calza
+CL-00383,Chile,Coral 1,San Carlos,10058544,892,1,nombre no calza
+CL-00388,Chile,Rosario 1,Carmen I,10058727,574,2,nombre no calza
+CL-00390,Chile,Sin Nombre,Carmen I,10058727,894,1,nombre no calza
+CL-00410,Chile,Ocho Mil,Palo Negro,10058092,537,3,nombre no calza
+CL-00411,Chile,Sin Nombre,Palo Negro,10058092,864,2,nombre no calza
+CL-00412,Chile,Zorraquina,Caseron,10104535,324,3,nombre no calza
+CL-00413,Chile,Palo Negro,Caseron,10104535,576,3,nombre no calza
+CL-00415,Chile,Desatierra,Caseron,10104535,992,1,nombre no calza
+CL-00439,Chile,Andacolla,Andacollo,10058875,266,1,nombre no calza
+CL-00442,Chile,Beatriz,Oriente,10104564,861,2,nombre no calza
+CL-00443,Chile,Copihue,Imperio,10104891,421,2,nombre no calza
+CL-00444,Chile,Huasquina,Oriente,10104564,376,1,nombre no calza
+CL-00445,Chile,Imperio,Esmeralda,10059309,527,2,nombre no calza
+CL-00447,Chile,Santa Filomena,Oriente,10104564,960,1,nombre no calza
+CL-00448,Chile,Oriente,Esmeralda,10059309,867,1,nombre no calza
+CL-00452,Chile,Rincon,Leonor,10059184,950,1,nombre no calza
+CL-00454,Chile,Restauradora,Leonor,10059184,276,2,nombre no calza
+CL-00455,Chile,Araña,Eureka,10059047,730,2,nombre no calza
+CL-00461,Chile,Cortada Araña,Contadora Baja,10105028,308,4,nombre no calza
+CL-00462,Chile,Portezuelo,Toro,10104969,703,3,nombre no calza
+CL-00463,Chile,Veta de Agua,Contadora Baja,10105028,390,4,nombre no calza
+CL-00464,Chile,Mondaca,Armonia-Santa Rosa,10058100,646,3,nombre no calza
+CL-00465,Chile,Toro,Contadora Baja,10105028,449,4,nombre no calza
+CL-00466,Chile,Santa Rita,Contadora Baja,10105028,136,4,nombre no calza
+CL-00467,Chile,Bezanilla,Armonia-Santa Rosa,10058100,364,3,nombre no calza
+CL-00470,Chile,Contadora Baja,Carrizal Alto Mining District,60001807,718,3,nombre no calza
+CL-00473,Chile,Teresa,Guanaca,10105096,216,4,nombre no calza
+CL-00474,Chile,Santa Tersa,Guanaca,10105096,201,4,nombre no calza
+CL-00475,Chile,Delirio,Guanaca,10105096,210,4,nombre no calza
+CL-00476,Chile,Vuleana,Farellon Bajo,10060126,319,3,nombre no calza
+CL-00477,Chile,Farellón Alto,Farellon Bajo,10060126,319,3,nombre no calza
+CL-00482,Chile,Veta 8,Veta Ocho,10058679,794,1,nombre no calza
+CL-00492,Chile,Chuschampis 1,Chuschampes 1,10104799,794,1,nombre no calza
+CL-00496,Chile,Taisanita 3,Taisanita 2,10059051,185,2,nombre no calza
+CL-00501,Chile,Chiguilloma,Chiquillona,10104926,795,1,nombre no calza
+CL-00503,Chile,Leoncito Alto,Las Canas,10059598,653,2,nombre no calza
+CL-00507,Chile,San Pedro,Gitana,10059208,627,2,nombre no calza
+CL-00508,Chile,Plomiza 2,Plomiza 1 & 2,10104559,766,1,nombre no calza
+CL-00509,Chile,San José,La Fortuna,10058572,638,1,nombre no calza
+CL-00510,Chile,Santa Rosa,San Jose 2,10059078,665,4,nombre no calza
+CL-00513,Chile,San José 2,Gitana,10059208,616,2,nombre no calza
+CL-00514,Chile,Santa Rosa 2,La Fortuna,10058572,939,1,nombre no calza
+CL-00517,Chile,Los Abuelitos,La Cobre Blanco,10059417,654,4,nombre no calza
+CL-00518,Chile,Andacollo,Por Si Acaso,10059504,119,3,nombre no calza
+CL-00519,Chile,Carrizalina,Topon,10059597,309,6,nombre no calza
+CL-00523,Chile,Topón,Alberto,10059799,204,6,nombre no calza
+CL-00526,Chile,Santa Cruz,Tocopilla,10059859,511,4,nombre no calza
+CL-00527,Chile,Alberto,Tocopilla,10059859,211,5,nombre no calza
+CL-00528,Chile,La Cobre Blanco,Tocopilla,10059859,373,3,nombre no calza
+CL-00529,Chile,Alemania,Tocopilla,10059859,260,2,nombre no calza
+CL-00531,Chile,Sin Nombre,San Juan,10058185,223,1,nombre no calza
+CL-00532,Chile,Tocopilla,San Juan,10058185,136,2,nombre no calza
+CL-00534,Chile,Capote,San Juan,10058185,632,1,nombre no calza
+CL-00541,Chile,La Negra,Porvenir,10057518,778,1,nombre no calza
+CL-00549,Chile,Sin Nombre,La Compania,10104672,952,1,nombre no calza
+CL-00550,Chile,Sin Nombre,La Compania,10104672,904,2,nombre no calza
+CL-00552,Chile,La Compañía Uno,La Compania Uno,10058796,611,2,otro punto quedo mas cerca del mismo dep_id
+CL-00554,Chile,Principal,La Compania Uno,10058796,609,2,nombre no calza
+CL-00555,Chile,Filipina,La Compania Uno,10058796,949,1,nombre no calza
+CL-00563,Chile,Colorada,Arteaga,10058877,640,2,nombre no calza
+CL-00565,Chile,Consuelo,Maria Bonita,10107008,442,2,nombre no calza
+CL-00566,Chile,Calarera Alta,San Pedro,10059746,594,2,nombre no calza
+CL-00567,Chile,Sin Nombre,Maria Bonita,10107008,909,1,nombre no calza
+CL-00569,Chile,Arteaga,Maria Bonita,10107008,787,2,nombre no calza
+CL-00571,Chile,Amarilla,Maria Bonita,10107008,773,2,nombre no calza
+CL-00572,Chile,Maria Jose,San Pedro,10059746,991,1,nombre no calza
+CL-00575,Chile,Japón,La Cobre,10059858,431,2,nombre no calza
+CL-00579,Chile,San Bartolome,Victoria,10059995,634,2,nombre no calza
+CL-00585,Chile,Santo Domingo,Ch-3,10059401,243,1,nombre no calza
+CL-00587,Chile,Sin Nombre,Constancia,10059297,905,1,nombre no calza
+CL-00588,Chile,Suerte,Constancia,10059297,404,2,nombre no calza
+CL-00589,Chile,Constancia,Norma,10059491,127,2,nombre no calza
+CL-00590,Chile,Norma,Sarita,10058542,560,5,nombre no calza
+CL-00591,Chile,Escondida,Dos Amigos,10104966,685,1,nombre no calza
+CL-00593,Chile,Sin Nombre,San Manuel,10104531,325,1,nombre no calza
+CL-00596,Chile,Viva Chile,La Verde,10059172,971,1,nombre no calza
+CL-00597,Chile,Juanita Bronce,La Verde,10059172,958,1,nombre no calza
+CL-00598,Chile,Cristina,La Llanos,10058791,710,2,nombre no calza
+CL-00599,Chile,Sin Nombre,La Llanos,10058791,726,2,nombre no calza
+CL-00600,Chile,Manto Hediondo,La Hedionda,10058789,724,2,nombre no calza
+CL-00601,Chile,Sor Teresa,Mina Flor Del Llano,10255387,641,1,nombre no calza
+CL-00606,Chile,Sin Nombre,San Carlos,10058601,283,2,nombre no calza
+CL-00607,Chile,Flor de Puquios,Rosario,10058675,680,3,nombre no calza
+CL-00611,Chile,Mauricio,Carmen Alto,10058786,560,2,nombre no calza
+CL-00612,Chile,Sin Nombre,Sofia,10104717,950,1,nombre no calza
+CL-00616,Chile,Sofia,Farellones,10104716,623,1,nombre no calza
+CL-00617,Chile,Mariela,Las Rosas,10058783,787,1,nombre no calza
+CL-00627,Chile,Dos Hermanos,Tucucara,10059493,85,2,nombre no calza
+CL-00628,Chile,Relincho,Miliana,10059299,759,1,nombre no calza
+CL-00631,Chile,Garin Nuevo,Los Ninos,10058614,849,1,nombre no calza
+CL-00632,Chile,Santa Rosa,Victoria,10059586,482,1,nombre no calza
+CL-00635,Chile,San Lorenzo Este,San Lorenzo,10059739,522,1,otro punto quedo mas cerca del mismo dep_id
+CL-00636,Chile,Sin Nombre,Estrella,10104967,282,4,nombre no calza
+CL-00637,Chile,Porsiacaso,Estrella,10104967,398,3,nombre no calza
+CL-00638,Chile,Sin Nombre,Estrella,10104967,708,1,nombre no calza
+CL-00640,Chile,Zulema,Garin Viejo,10058164,132,3,nombre no calza
+CL-00641,Chile,Veta Gruesa,Alicia 1-14,10060035,595,2,nombre no calza
+CL-00642,Chile,Alicia,Paola,10060097,203,1,nombre no calza
+CL-00655,Chile,San Lorenzo,La Luna,10059061,863,1,nombre no calza
+CL-00657,Chile,Chanchita,La Luna,10059061,922,1,nombre no calza
+CL-00660,Chile,Adelina,Adelinda,10104728,322,1,nombre no calza
+CL-00664,Chile,Sin Nombre,Danny Sur and Danny Norte,10078117,586,1,nombre no calza
+CL-00666,Chile,Dany Sur,Danny Sur,10058053,308,1,nombre no calza
+CL-00670,Chile,Fe 1,Fresia,10110064,529,1,nombre no calza
+CL-00678,Chile,Amor,Patricia,10058597,977,1,nombre no calza
+CL-00681,Chile,Quebrada Saladito,Quebrada Del Saladito,10058853,618,1,nombre no calza
+CL-00685,Chile,Sin Nombre,Abandonada,10059026,352,2,nombre no calza
+CL-00686,Chile,Estaca,San Pedro,10058995,468,4,nombre no calza
+CL-00687,Chile,Anónima,Mercedes,10104860,169,3,nombre no calza
+CL-00689,Chile,Pique Hondo,Descubridora,10059393,573,1,nombre no calza
+CL-00690,Chile,Mercedes,Descubridora,10059393,603,2,nombre no calza
+CL-00692,Chile,Limbo,Descubridora,10059393,515,3,nombre no calza
+CL-00694,Chile,San Pablo,San Agustin,10059485,954,1,nombre no calza
+CL-00695,Chile,La Ranchera,Capitana,10059651,865,2,nombre no calza
+CL-00698,Chile,Altamira Oeste,Altamira,10079707,575,1,otro punto quedo mas cerca del mismo dep_id
+CL-00706,Chile,Regalada,Reserva,10058067,255,3,nombre no calza
+CL-00708,Chile,San Juan,Reserva,10058067,303,4,nombre no calza
+CL-00710,Chile,Silvita,San Jorge,10104919,545,3,nombre no calza
+CL-00718,Chile,Cecilia,La Estrellita,10060030,329,2,nombre no calza
+CL-00727,Chile,Norma,Margarita Y Consuelo,10104820,663,1,nombre no calza
+CL-00735,Chile,San Antonio,San Jose Viejo,10058087,574,1,nombre no calza
+CL-00736,Chile,Cachagua,Cachegua,10059657,922,1,nombre no calza
+CL-00745,Chile,Lautaro,El Lunar,10105964,428,2,nombre no calza
+CL-00746,Chile,Lautaro 2,El Lunar,10105964,308,2,nombre no calza
+CL-00756,Chile,Sin Nombre,India,10058860,987,1,nombre no calza
+CL-00758,Chile,Sin Nombre,India,10058860,899,1,nombre no calza
+CL-00759,Chile,Veinte de Junio,La Lagarto,10110067,674,1,nombre no calza
+CL-00760,Chile,Vinchuca,Angolinas,10059402,844,1,nombre no calza
+CL-00762,Chile,Sin Nombre,Mina Flor Del Llano,10255387,834,3,nombre no calza
+CL-00765,Chile,Sin Nombre,Claudia,10107016,926,1,nombre no calza
+CL-00766,Chile,Araña 1/5,Claudia,10107016,929,1,nombre no calza
+CL-00770,Chile,Inesperada,Maria Antonieta,10059791,941,1,nombre no calza
+CL-00773,Chile,San Juan de Patacones,Piojenta Ii,10058909,954,1,nombre no calza
+CL-00774,Chile,Frente Popular,Cerro Iman,10078151,897,1,nombre no calza
+CL-00775,Chile,Fortuna 3º Sector,Cerro Iman,10078151,907,1,nombre no calza
+CL-00778,Chile,Piojenta II,Piojenta,10107003,850,1,otro punto quedo mas cerca del mismo dep_id
+CL-00784,Chile,Siglo XXI 1/5,Marion,10105054,625,1,nombre no calza
+CL-00788,Chile,Sin Nombre,Providencia,10059710,723,1,nombre no calza
+CL-00791,Chile,Vetas,Galenos,10059036,616,3,nombre no calza
+CL-00797,Chile,Amapola 1/5,Fe,10059406,816,1,nombre no calza
+CL-00802,Chile,Sin Nombre,Rebeca Elisa,10059906,614,1,nombre no calza
+CL-00803,Chile,Fortuna,Rebeca Elisa,10059906,208,3,nombre no calza
+CL-00816,Chile,Tirana,Ojos Del Salado,10206814,838,4,nombre no calza
+CL-00818,Chile,Santa Cecilia,San Carlos,10104750,178,2,nombre no calza
+CL-00819,Chile,Abundancia,Agustinas Cu Mine,10096168,514,2,nombre no calza
+CL-00824,Chile,Manto Cobrizo,Popeye,10058615,272,2,nombre no calza
+CL-00826,Chile,Popeye,La Muneca,10059614,662,1,nombre no calza
+CL-00827,Chile,María Luisa,Mantos Cobrizos,10059683,691,2,nombre no calza
+CL-00828,Chile,San Pedro,Sol Naciente,10059874,444,3,nombre no calza
+CL-00830,Chile,Restauradora,Santa Helena,10059175,277,1,nombre no calza
+CL-00836,Chile,Chela,San Jose,10105033,470,1,nombre no calza
+CL-00837,Chile,Santa Elena,Santa Helena,10059175,692,1,nombre no calza
+CL-00847,Chile,Margarita Soledad 1/20,Rebote,10059357,927,1,nombre no calza
+CL-00848,Chile,Pasaje Freire,Mantos Esperanza,10058977,324,2,nombre no calza
+CL-00853,Chile,Sin Nombre,Santos,10058096,921,1,nombre no calza
+CL-00854,Chile,Socavón Trinidad,Resguardo,10059461,419,6,nombre no calza
+CL-00855,Chile,Buena Esperanza,Bateas-Augustinas,10104533,110,6,nombre no calza
+CL-00856,Chile,Resguardo,Bateas-Augustinas,10104533,493,2,nombre no calza
+CL-00857,Chile,Socavón Rampa,Bateas-Augustinas,10104533,775,1,nombre no calza
+CL-00860,Chile,Fraguita,Fraguita,10059423,794,1,otro punto quedo mas cerca del mismo dep_id
+CL-00864,Chile,La Isla,Las Flores,10058721,626,1,nombre no calza
+CL-00879,Chile,Pellejas,Pellejos,10059191,831,2,nombre no calza
+CL-00880,Chile,Sin Nombre,Culebra,10104893,942,1,nombre no calza
+CL-00884,Chile,Sin Nombre,Culebra,10104893,129,1,nombre no calza
+CL-00886,Chile,Huasquina,Rosita,10104944,235,2,nombre no calza
+CL-00892,Chile,Sin Nombre,Porvenir,10059861,950,1,nombre no calza
+CL-00894,Chile,Perseverancia,Pool,10105046,455,6,nombre no calza
+CL-00896,Chile,Victoria,Pool,10105046,420,6,nombre no calza
+CL-00897,Chile,San Jorge,Porvenir,10059861,648,3,nombre no calza
+CL-00898,Chile,Sin Nombre,Canutillo,10058187,443,4,nombre no calza
+CL-00900,Chile,Santa Rosa,Manto Aracena,10060073,99,3,nombre no calza
+CL-00901,Chile,Panules,Cuadra,10060102,236,4,nombre no calza
+CL-00904,Chile,Arco Molle,Los Verdes,10104754,391,2,nombre no calza
+CL-00905,Chile,San Josè,Los Verdes,10104754,297,2,nombre no calza
+CL-00906,Chile,La Cuadra,Dos Hermanos,10059362,812,2,nombre no calza
+CL-00908,Chile,La Leva,Lea,10060127,540,1,nombre no calza
+CL-00911,Chile,Rosa Amelia,La Negra,10058799,434,2,nombre no calza
+CL-00918,Chile,Quebradita,Moratona-Rincon-Carmen Alto-Purisima,10059044,876,3,nombre no calza
+CL-00920,Chile,Carmen Alto,Estaca,10058104,284,3,nombre no calza
+CL-00921,Chile,Rincón,Cruz,10059130,237,3,nombre no calza
+CL-00923,Chile,Estaca,Cruz,10059130,424,2,nombre no calza
+CL-00925,Chile,Sin Nombre,Valdivia,10059411,740,1,nombre no calza
+CL-00927,Chile,Andacollo,Cruz,10059130,714,2,nombre no calza
+CL-00932,Chile,La Bandera,Berta,10059193,262,1,nombre no calza
+CL-00949,Chile,Inès,Amanda,10059603,655,1,nombre no calza
+CL-00960,Chile,Domeyko,Asia,10058107,648,2,nombre no calza
+CL-00961,Chile,Carmelita,Carmelita,10058884,793,1,otro punto quedo mas cerca del mismo dep_id
+CL-00963,Chile,Ratones,Asia,10058107,730,1,nombre no calza
+CL-00972,Chile,Quebrada Los Pastenes,Quebrada De Los Pastenes,10059671,793,1,nombre no calza
+CL-00976,Chile,Sin Nombre,Piojo,10059424,821,1,nombre no calza
+CL-00979,Chile,La Dieciocho,Hamburgo,10104757,987,1,nombre no calza
+CL-00981,Chile,Sector Los Cristales,Cerro Negro-Tunillas-Pocitos  Cristales,10105973,609,1,nombre no calza
+CL-01009,Chile,Porfiada,Quiteria,10107007,735,2,nombre no calza
+CL-01012,Chile,Sin Nombre,Bellavista,10107011,822,1,nombre no calza
+CL-01013,Chile,Los Azules,San Antonio,10058619,595,2,nombre no calza
+CL-01014,Chile,San Antonio,Santa Rosa,10059038,690,1,nombre no calza
+CL-01017,Chile,Sin Nombre,San Jorge Y Mantos Abandonados,10059494,785,1,nombre no calza
+CL-01019,Chile,Resto de Oro,Anaconda Y Protectora,10059659,55,3,nombre no calza
+CL-01020,Chile,California Norte,Rejas De Oro,10059850,525,2,nombre no calza
+CL-01021,Chile,Lázaro,Rejas De Oro,10059850,429,1,nombre no calza
+CL-01022,Chile,California Sur,Rejas De Oro,10059850,868,2,nombre no calza
+CL-01023,Chile,Sin Nombre,Anaconda Y Protectora,10059659,818,1,nombre no calza
+CL-01024,Chile,Sin Nombre,Anaconda Y Protectora,10059659,840,2,nombre no calza
+CL-01026,Chile,Anaconda,Rejas De Oro,10059850,798,1,nombre no calza
+CL-01027,Chile,Buena Esperanza,Anaconda Y Protectora,10059659,849,1,nombre no calza
+CL-01029,Chile,Rosario,La Despreciada,10105060,691,1,nombre no calza
+CL-01039,Chile,Sin Nombre,Retamo,10058166,805,1,nombre no calza
+CL-01040,Chile,Sin Nombre,Retamo,10058166,400,1,nombre no calza
+CL-01059,Chile,Milagro,Barrabas,10058794,488,2,nombre no calza
+CL-01060,Chile,La Escondida,Barrabas,10058794,403,1,nombre no calza
+CL-01063,Chile,Bateas,Agustinas Cu Mine,10096168,721,1,nombre no calza
+CL-01064,Chile,Porvenir,San Federico Y Carmen Alto,10058090,458,6,nombre no calza
+CL-01065,Chile,San Francisco,San Federico Y Carmen Alto,10058090,760,2,nombre no calza
+CL-01068,Chile,Rinconcito,Pique Pardo,10104968,101,4,nombre no calza
+CL-01070,Chile,Carmen Alto,Esperanza,10059991,798,2,nombre no calza
+CL-01071,Chile,Resguardo,Union,10104833,466,5,nombre no calza
+CL-01072,Chile,San Carlos,La Tigresa,10059301,225,5,nombre no calza
+CL-01073,Chile,Victoria de Cobre,Esperanza,10059991,518,3,nombre no calza
+CL-01074,Chile,Tránsito,Andacollo,10104718,203,3,nombre no calza
+CL-01075,Chile,San José,Rosario Sur,10104940,125,7,nombre no calza
+CL-01076,Chile,Unión,Boton De Oro,10058181,244,5,nombre no calza
+CL-01077,Chile,La Tigresa,Boton De Oro,10058181,265,5,nombre no calza
+CL-01079,Chile,Puntilla,Boton De Oro,10058181,569,2,nombre no calza
+CL-01080,Chile,Andacollo,Marta,10104765,592,2,nombre no calza
+CL-01081,Chile,Esperancita,Buena,10106998,157,3,nombre no calza
+CL-01082,Chile,Botón de Oro,Chimoza,10058958,212,1,nombre no calza
+CL-01085,Chile,María Catalina,Recuerdo,10060125,912,1,nombre no calza
+CL-01097,Chile,La Soplona,Carmen Bajo,10079746,776,1,nombre no calza
+CL-01099,Chile,Recompensa,Pintadas,10105970,208,1,nombre no calza
+CL-01101,Chile,Eda,Rodime,10104770,349,2,nombre no calza
+CL-01103,Chile,La Escondida,La Atrapada,10058966,396,3,nombre no calza
+CL-01104,Chile,Veta Gruesa,Laura-Triunfo-Josefina,10058964,823,2,nombre no calza
+CL-01106,Chile,Patricia,Laura-Triunfo-Josefina,10058964,998,1,nombre no calza
+CL-01108,Chile,La Increíble,Rodime,10104770,372,1,nombre no calza
+CL-01114,Chile,Aguada,Las Tortolas,10106999,964,1,nombre no calza
+CL-01116,Chile,Esperanza,Esperanza,10058968,869,2,otro punto quedo mas cerca del mismo dep_id
+CL-01120,Chile,Sonia,Hildebrando,10058991,472,1,nombre no calza
+CL-01121,Chile,Sin Nombre,Cerro Petaquitas,10058986,943,1,nombre no calza
+CL-01128,Chile,Flor,Novecientos Cincuenta,10059001,626,1,nombre no calza
+CL-01134,Chile,Limarí,Vieja Mina,10058620,601,2,nombre no calza
+CL-01135,Chile,María 1/2,Vieja Mina,10058620,205,4,nombre no calza
+CL-01137,Chile,Mina Vieja,Carlos Condell Y Elisa,10104864,570,4,nombre no calza
+CL-01138,Chile,Pique Chulo,Carlos Condell Y Elisa,10104864,711,3,nombre no calza
+CL-01139,Chile,Santos,Carlos Condell Y Elisa,10104864,578,4,nombre no calza
+CL-01140,Chile,Descubridora,Carlos Condell Y Elisa,10104864,594,4,nombre no calza
+CL-01141,Chile,Descubridora,Carlos Condell Y Elisa,10104864,678,2,nombre no calza
+CL-01142,Chile,Mandiola,Carlos Condell Y Elisa,10104864,708,2,nombre no calza
+CL-01148,Chile,Sin Nombre,Empego,10059660,335,1,nombre no calza
+CL-01156,Chile,Alianza,San Vicente,10058980,533,3,nombre no calza
+CL-01161,Chile,Descubridora,Maria Catalina,10105084,508,2,nombre no calza
+CL-01162,Chile,Alacrán,Maria Catalina,10105084,755,2,nombre no calza
+CL-01163,Chile,Estrella,Remolino Viejo,10104666,436,4,nombre no calza
+CL-01164,Chile,Botón de Oro,Las Negritas,10059990,539,1,nombre no calza
+CL-01165,Chile,Veta Negra,Luisa,10105072,414,2,nombre no calza
+CL-01169,Chile,María Catalina,Luisa,10105072,592,2,nombre no calza
+CL-01170,Chile,San Pablo,Japonesa,10058097,258,5,nombre no calza
+CL-01171,Chile,Remolino Viejo,Mantos Varnes,10058216,107,5,nombre no calza
+CL-01174,Chile,Japonesa,Mantos Varnes,10058216,196,3,nombre no calza
+CL-01175,Chile,Mantos Varnes,San Pedro,10059129,515,2,nombre no calza
+CL-01177,Chile,Lucero,San Pedro,10059129,640,1,nombre no calza
+CL-01180,Chile,Juliana,No Me Olvides,10058217,517,1,nombre no calza
+CL-01184,Chile,Estrella,San Pedro,10059129,919,1,nombre no calza
+CL-01185,Chile,Sin Nombre,No Me Olvides,10058217,691,1,nombre no calza
+CL-01188,Chile,Sin Nombre,Estrella De Venus,10104802,738,1,nombre no calza
+CL-01189,Chile,Sin Nombre,Estrella De Venus,10104802,422,2,nombre no calza
+CL-01191,Chile,Bella,Capacho I Y Ii,10059087,602,2,nombre no calza
+CL-01193,Chile,Estrella de Venus,La Tita,10059115,798,2,nombre no calza
+CL-01194,Chile,La Tita,Escondida,10059114,760,2,nombre no calza
+CL-01197,Chile,La Verde,Escondida-Portezuelo,10104813,923,1,nombre no calza
+CL-01200,Chile,Los Cuatro Amigos,Escondida-Portezuelo,10104813,947,1,nombre no calza
+CL-01203,Chile,Los Cuatro Amigos,Escondida-Portezuelo,10104813,776,2,nombre no calza
+CL-01217,Chile,Sin Nombre,Chanarcillo,60001320,665,1,nombre no calza
+CL-01218,Chile,Sin Nombre,Chanarcillo,60001320,821,1,nombre no calza
+CL-01241,Chile,Manto del Indio,Mantos Del Indio,10059591,813,1,nombre no calza
+CL-01242,Chile,Sacramento,Cobriza,10059498,960,1,nombre no calza
+CL-01269,Chile,Azufrada,La Leona Y Azufrada,10059173,695,1,otro punto quedo mas cerca del mismo dep_id
+CL-01286,Chile,Sin Nombre,Teresa De Colmo Chica,10104827,277,1,nombre no calza
+CL-01287,Chile,Sin Nombre,Teresa De Colmo Chica,10104827,769,1,nombre no calza
+CL-01309,Chile,Jano,Puroque,10059235,629,1,nombre no calza
+CL-01310,Chile,Sin Nombre,Resguardo,10059105,540,3,nombre no calza
+CL-01311,Chile,Manto Monstruo,Manto Ruso,10059344,202,2,nombre no calza
+CL-01312,Chile,Resguardo,Santa Clara,10105966,649,3,nombre no calza
+CL-01313,Chile,Rebosadero,Santa Clara,10105966,260,1,nombre no calza
+CL-01314,Chile,Rebosadero Sur,Santa Clara,10105966,731,1,nombre no calza
+CL-01318,Chile,California,Manto Verde,10158563,175,3,nombre no calza
+CL-01323,Chile,Franco,Bellavista,10104746,244,3,nombre no calza
+CL-01336,Chile,Porvenir II,Rosario,10059270,704,1,nombre no calza
+CL-01343,Chile,Sin Nombre,Pirula,10078134,947,1,nombre no calza
+CL-01348,Chile,La Rebeca,Escapada,10104551,984,1,nombre no calza
+CL-01357,Chile,San Manuel Sur,San Manuel Ii,10059436,475,1,nombre no calza
+CL-01359,Chile,Granet,San Juan,10059759,768,2,nombre no calza
+CL-01364,Chile,Providencia,Candelaria,10104996,706,3,nombre no calza
+CL-01368,Chile,Santa Rosa,Marisol,10058815,532,2,nombre no calza
+CL-01369,Chile,Santa Isabel,Maria Olga,10059028,631,1,nombre no calza
+CL-01371,Chile,Rosa,Berta Ii,10058997,971,1,nombre no calza
+CL-01372,Chile,Tres Marías Norte,Berta I,10059144,426,1,nombre no calza
+CL-01383,Chile,Sin Nombre,La Borracha,10104747,986,2,nombre no calza
+CL-01388,Chile,Santa Laura,Transito,10059170,366,4,nombre no calza
+CL-01395,Chile,Sin Nombre,El Morado,10058082,895,1,nombre no calza
+CL-01398,Chile,Carmen,Maria Antonia,10058818,906,1,nombre no calza
+CL-01401,Chile,Sin Nombre,Remolinos,10058858,548,1,nombre no calza
+CL-01402,Chile,Remolino,Porvenir,10058146,668,2,nombre no calza
+CL-01414,Chile,Royal,Avenal Sur,10058848,457,1,nombre no calza
+CL-01418,Chile,Sin Nombre,Quebrada De Las Salinas,10110060,682,1,nombre no calza
+CL-01419,Chile,Quebrada Las Salinas,Quebrada De Las Salinas,10110060,794,1,nombre no calza
+CL-01420,Chile,Sin Nombre,Quebrada De Las Salinas,10110060,873,1,nombre no calza
+CL-01423,Chile,Quebrada M,El Salvador,10133731,898,1,nombre no calza
+CL-01424,Chile,Sin Nombre,San David,10058050,413,1,nombre no calza
+CL-01425,Chile,Sin Codicia,San David,10058595,556,1,nombre no calza
+CL-01426,Chile,San David,Arco Primero,10059104,792,2,nombre no calza
+CL-01427,Chile,Sin Nombre,La Capitana,10058941,383,2,nombre no calza
+CL-01430,Chile,La Negra,Caballo Muerto,10058851,552,2,nombre no calza
+CL-01431,Chile,Escorpión,Feliz Retiro,10059234,819,2,nombre no calza
+CL-01433,Chile,Sin Nombre,Feliz Retiro,10059234,503,2,nombre no calza
+CL-01434,Chile,Blanca,Feliz Retiro,10059234,408,1,nombre no calza
+CL-01435,Chile,Sin Nombre,Sofia,10104525,609,3,nombre no calza
+CL-01436,Chile,No Estoy Solo,Feliz Retiro,10059234,581,2,nombre no calza
+CL-01437,Chile,Santa Cecilia,Sofia,10104525,513,3,nombre no calza
+CL-01438,Chile,Sin Nombre,Sofia,10104525,500,3,nombre no calza
+CL-01439,Chile,Feliz Retiro 4,Arco Segundo,10104881,190,2,nombre no calza
+CL-01440,Chile,Sin Nombre,Sofia,10104525,161,2,nombre no calza
+CL-01441,Chile,Capitana,Sofia,10104525,677,2,nombre no calza
+CL-01442,Chile,Sin Nombre,Sofia,10104525,290,4,nombre no calza
+CL-01443,Chile,Sin Nombre,Arco Segundo,10104881,288,2,nombre no calza
+CL-01444,Chile,Sin Nombre,Sofia,10104525,387,4,nombre no calza
+CL-01445,Chile,Sofía 3,Defensa,10059695,550,4,nombre no calza
+CL-01446,Chile,Sofía 2,Defensa,10059695,469,4,nombre no calza
+CL-01447,Chile,Sofía 1,Defensa,10059695,496,4,nombre no calza
+CL-01448,Chile,Arco de Oro 1,Defensa,10059695,462,4,nombre no calza
+CL-01449,Chile,Arco de Oro 2,Defensa,10059695,467,4,nombre no calza
+CL-01451,Chile,Arco de Oro 3,Judith - Alaska,10059621,493,2,nombre no calza
+CL-01452,Chile,Sin Nombre,Judith - Alaska,10059621,672,2,nombre no calza
+CL-01454,Chile,Venecia,Judith - Alaska,10059621,734,2,nombre no calza
+CL-01455,Chile,Defensa 1,Judith - Alaska,10059621,816,1,nombre no calza
+CL-01456,Chile,Defensa 2,Judith - Alaska,10059621,774,2,nombre no calza
+CL-01457,Chile,Júpiter,Judith - Alaska,10059621,814,2,nombre no calza
+CL-01463,Chile,Kilometro 14 - 1,Area Kilometro 14,10058850,252,1,nombre no calza
+CL-01465,Chile,Kilometro 14 - 3,Area Kilometro 14,10058850,853,1,nombre no calza
+CL-01466,Chile,Kilometro 14 - 4,Area Kilometro 14,10058850,776,1,nombre no calza
+CL-01472,Chile,Porvenir 2,Porvenir,10058868,730,1,otro punto quedo mas cerca del mismo dep_id
+CL-01476,Chile,Sin Nombre,Lobas,10059179,717,1,nombre no calza
+CL-01478,Chile,Lobas 2,Lobas,10059179,663,1,otro punto quedo mas cerca del mismo dep_id
+CL-01488,Chile,Restauradora 2,Restauradora-San Francisco-Cruc,10058622,525,1,nombre no calza
+CL-01489,Chile,Restauradora 1,Restauradora-San Francisco-Cruc,10058622,886,1,nombre no calza
+CL-01494,Chile,El Chancho,Tres Palos,10059040,582,1,nombre no calza
+CL-01496,Chile,Fritis 1,Fritis Uno,10059178,993,1,nombre no calza
+CL-01498,Chile,Fritis 2,Ocho De Octubre,10104888,438,2,nombre no calza
+CL-01501,Chile,Ocho de Octubre,Vallejos,10059590,567,1,nombre no calza
+CL-01509,Chile,Tres Hermanos 1,Los 3 Hermanos,10058628,886,1,nombre no calza
+CL-01520,Chile,Cuestecilla 3,Cuestecillas,10060099,937,1,nombre no calza
+CL-01521,Chile,Cuestecilla 1,Cuestecillas,10060099,512,1,nombre no calza
+CL-01522,Chile,Cuestecilla 11,Cuestecillas,10060099,641,1,nombre no calza
+CL-01523,Chile,Los Rincones 8,Loreto,10104835,743,1,nombre no calza
+CL-01524,Chile,Los Rincones 4,Loreto,10104835,557,1,nombre no calza
+CL-01525,Chile,Los Rincones 3,Loreto,10104835,357,1,nombre no calza
+CL-01526,Chile,Los Rincones 2,Colon,10104865,287,2,nombre no calza
+CL-01527,Chile,Los Rincones 1,Colon,10104865,422,2,nombre no calza
+CL-01528,Chile,La Pidri,Pajonales,10058870,228,3,nombre no calza
+CL-01529,Chile,La Manto,Pajonales,10058870,686,3,nombre no calza
+CL-01530,Chile,Los Rincones 11,Loreto,10104835,926,1,nombre no calza
+CL-01531,Chile,Amalia,Pajonales,10058870,761,2,nombre no calza
+CL-01548,Chile,Estrella,Colorada,10059412,413,1,nombre no calza
+CL-01550,Chile,Chivato,San Juan,10059593,602,2,nombre no calza
+CL-01552,Chile,Se Me Olvidó,San Juan,10059593,595,2,nombre no calza
+CL-01553,Chile,Farellón,San Juan,10059593,802,1,nombre no calza
+CL-01555,Chile,La Huasquina,Nolasquito,10059662,768,2,nombre no calza
+CL-01557,Chile,San Juan de Dios,Reservada,10104979,732,2,nombre no calza
+CL-01558,Chile,Nolasquito,Reservada,10104979,966,2,nombre no calza
+CL-01567,Chile,Costa Rica 1,Faro,10059855,910,1,nombre no calza
+CL-01572,Chile,Viviana,Santa Rosa,10059993,526,2,nombre no calza
+CL-01573,Chile,Faro Sur,Santa Rosa,10059993,444,1,nombre no calza
+CL-01576,Chile,Santa Rosa,Santa Rosa,10059993,826,1,otro punto quedo mas cerca del mismo dep_id
+CL-01601,Chile,Valenciana 1,Valencia,10060039,787,1,otro punto quedo mas cerca del mismo dep_id
+CL-01604,Chile,Los Mantos,San Jeronimo,10104999,141,1,nombre no calza
+CL-01605,Chile,Mandujano,San Jeronimo,10104999,850,1,nombre no calza
+CL-01620,Chile,Condor 1,La Mirador,10059854,279,2,nombre no calza
+CL-01621,Chile,Condor 2,La Mirador,10059854,553,1,nombre no calza
+CL-01624,Chile,Condor 3,Mina 2,10105044,269,3,nombre no calza
+CL-01627,Chile,Cuestecilla 9,Cuestecillas,10060099,216,1,nombre no calza
+CL-01628,Chile,Cuestecilla 2,Cuestecillas,10060099,168,1,nombre no calza
+CL-01629,Chile,Esperanza,Cisterna Area,10104537,934,1,nombre no calza
+CL-01630,Chile,Cuestecilla 6,Cuestecillas,10060099,630,1,nombre no calza
+CL-01632,Chile,Castilla,Cisterna Area,10104537,791,1,nombre no calza
+CL-01633,Chile,Cuestecilla 7,Cuestecillas,10060099,904,1,nombre no calza
+CL-01638,Chile,Candelaria,Frente Popular,10058182,580,2,nombre no calza
+CL-01643,Chile,Frente Popular,Gira,10107018,795,1,nombre no calza
+CL-01663,Chile,Volcán Purisima,Volcan,10058638,794,1,otro punto quedo mas cerca del mismo dep_id
+CL-01664,Chile,Chillan Viejo,Viviana,10059054,414,2,nombre no calza
+CL-01668,Chile,La Culebra,La Culebra,10059600,794,1,otro punto quedo mas cerca del mismo dep_id
+CL-01672,Chile,La Mariposa,San Carlos  Algarrobito,10078138,461,2,nombre no calza
+CL-01673,Chile,Sin Nombre,San Carlos  Algarrobito,10078138,578,2,nombre no calza
+CL-01674,Chile,Lolita,Descarpada,10104970,609,2,nombre no calza
+CL-01678,Chile,Sin Nombre,Alemana Norte,10059860,550,2,nombre no calza
+CL-01680,Chile,Sin Nombre,Alemana,10105029,478,1,nombre no calza
+CL-01681,Chile,Sin Nombre,Alemana,10105029,639,1,nombre no calza
+CL-01682,Chile,Estrella,Alemana,10105029,658,1,nombre no calza
+CL-01686,Chile,Irene,Las Breas,10058640,725,1,nombre no calza
+CL-01691,Chile,Mina Norte,Mantos Del Sur,10059053,685,2,nombre no calza
+CL-01692,Chile,Mollaca,Mollaca,10104837,794,1,otro punto quedo mas cerca del mismo dep_id
+CL-01693,Chile,Mantos del Sur,Mantos Del Sur,10059053,793,1,otro punto quedo mas cerca del mismo dep_id
+CL-01694,Chile,Marquesa,Elena,10059419,540,2,nombre no calza
+CL-01698,Chile,Abundancia,San Antonio,10059667,254,2,nombre no calza
+CL-01699,Chile,San Antonio,San Antonio,10059667,896,1,otro punto quedo mas cerca del mismo dep_id
+CL-01703,Chile,Sin Nombre,Minillas,10059602,136,3,nombre no calza
+CL-01705,Chile,Minilla Vieja,Minillas,10059602,529,3,nombre no calza
+CL-01707,Chile,Minillas,Tres Amigos Este,10059750,714,2,nombre no calza
+CL-01709,Chile,Sin Nombre,Tres Amigos Este,10059750,395,2,nombre no calza
+CL-01716,Chile,Sin Nombre,Escondida,10105061,906,1,nombre no calza
+CL-01719,Chile,Sin Nombre,Rosita,10059998,902,1,nombre no calza
+CL-01720,Chile,Sin Nombre,Esperanza,10107025,811,1,nombre no calza
+CL-01722,Chile,Escondida,California,10110070,599,3,nombre no calza
+CL-01723,Chile,El Churque,Esperanza,10107025,833,1,nombre no calza
+CL-01725,Chile,California,Pingo,10058188,837,2,nombre no calza
+CL-01726,Chile,Pingo,Minillas Deposit,10182802,443,3,nombre no calza
+CL-01728,Chile,Argentina,Fresia,10060128,917,1,nombre no calza
+CL-01729,Chile,Sin Nombre,Santa Rosa,10104566,550,1,nombre no calza
+CL-01732,Chile,Sin Nombre,Angela O Santa Teresa,10059264,525,1,nombre no calza
+CL-01739,Chile,Manto Elvira,Mantos San Jose,10058803,135,2,nombre no calza
+CL-01740,Chile,Sin Nombre,Mantos San Jose,10058803,579,1,nombre no calza
+CL-01748,Chile,Borkoski,Caldera,10058882,599,2,nombre no calza
+CL-01750,Chile,Colorada,Arias,10059192,135,2,nombre no calza
+CL-01751,Chile,Arís,Arias,10059192,794,1,nombre no calza
+CL-01753,Chile,Cañas Norte,Fortuna,10059669,330,3,nombre no calza
+CL-01754,Chile,Las Cañas,Fortuna,10059669,425,2,nombre no calza
+CL-01757,Chile,Las Vizcachas,Ballena- San Ramon,10059749,794,1,nombre no calza
+CL-01761,Chile,Carmen,Carmen,10058106,793,1,otro punto quedo mas cerca del mismo dep_id
+CL-01771,Chile,Vizcachas,Coquimbana,10059045,650,4,nombre no calza
+CL-01772,Chile,Coquimbana,Sierra Alta,10059501,657,4,nombre no calza
+CL-01774,Chile,Farellones,El Rincon,10104890,383,4,nombre no calza
+CL-01775,Chile,Sierra Alta,El Rincon,10104890,383,4,nombre no calza
+CL-01776,Chile,El Rincon,Las Guias,10059594,389,2,nombre no calza
+CL-01778,Chile,Las Guias,Andacollo,10059663,364,2,nombre no calza
+CL-01780,Chile,Mirador 1,Mirador Uno,10059797,794,1,nombre no calza
+CL-01784,Chile,Santa Rosa,Santa Rosa,10059049,794,2,otro punto quedo mas cerca del mismo dep_id
+CL-01786,Chile,Despreciada,Homa,10059415,517,2,nombre no calza
+CL-01789,Chile,Santa Maria,Santa Ana,10107014,647,2,nombre no calza
+CL-01798,Chile,Punta del Cobre SA,Santos,10058096,973,1,nombre no calza
+CL-01806,Chile,Mosquito,Milonga,10106993,899,1,nombre no calza
+CL-01810,Chile,Los Gorilas,Paipote Concentrator,10207107,750,1,nombre no calza
+CL-01812,Chile,San Francisco,San Antonio,10059849,752,1,nombre no calza
+CL-01813,Chile,Sonia,San Antonio,10059849,697,1,nombre no calza
+CL-01820,Chile,Santa Elena,San Carlos,10104750,587,1,nombre no calza
+CL-01821,Chile,Atacameña,San Carlos,10104750,129,1,nombre no calza
+CL-01826,Chile,Fortuna,Rebeca Elisa,10059906,338,2,nombre no calza
+CL-01831,Chile,San Jorge,Juan Jose,10104832,792,1,nombre no calza
+CL-01833,Chile,Mantos Delicia,Mantos Esperanza,10058977,64,2,nombre no calza
+CL-01834,Chile,Elvira 2,Rebeca Elisa,10059906,455,2,nombre no calza
+CL-01835,Chile,Santa Rita,Al Fin Hallada,10058180,741,1,nombre no calza
+CL-01836,Chile,Las Dos Elbas,Fortuna,10059793,667,2,nombre no calza
+CL-01838,Chile,Rincon,San Antonio,10059849,556,1,nombre no calza
+CL-01839,Chile,Lorena,San Antonio,10059849,811,2,nombre no calza
+CL-01844,Chile,Guacolda 1/4,San Antonio,10059849,961,2,nombre no calza
+CL-01845,Chile,Sahara 1/50,San Jose Viejo,10058087,713,2,nombre no calza
+CL-01846,Chile,Manto Cobrizo,Mantos Cobrizos,10059683,945,1,nombre no calza
+CL-01849,Chile,La Condesa,San Antonio,10058819,967,1,nombre no calza
+CL-01852,Chile,Amanda,Rejas De Oro,10059850,975,1,nombre no calza
+CL-01855,Chile,Anoníma,Resguardo,10059105,478,3,nombre no calza
+CL-01867,Chile,Sin Nombre,Hildebrando,10058991,165,1,nombre no calza
+CL-01871,Chile,Berta,San Pedro,10058995,209,7,nombre no calza
+CL-01872,Chile,desempeño,Estaca,10058048,158,2,nombre no calza
+CL-01874,Chile,Juramento Norte,Limbo,10104518,921,1,nombre no calza
+CL-01875,Chile,Santo Domingo,San Pablo,10058838,217,6,nombre no calza
+CL-01876,Chile,Wilda Norte,Suerte,10104803,750,3,nombre no calza
+CL-01877,Chile,Elizabeth,Suerte,10104803,606,2,nombre no calza
+CL-01880,Chile,despreciada,Carrizalillo De Las Bombas Cu Mine,10068729,578,1,nombre no calza
+CL-01882,Chile,Yessi,Suerte,10059024,994,1,nombre no calza
+CL-01887,Chile,Los Nanos,Virginia,10058714,653,1,nombre no calza
+CL-01890,Chile,San Bartolo,Carmencita,10059290,444,1,nombre no calza
+CL-01902,Chile,Dominga,Violeta,10059167,105,2,nombre no calza
+CL-01903,Chile,Lacon,Reserva,10058067,295,3,nombre no calza
+CL-01904,Chile,Chinitas,Violeta,10059167,793,1,nombre no calza
+CL-01905,Chile,Claudia,San Elias,10059579,261,4,nombre no calza
+CL-01910,Chile,Montecinos,San Agustin,10059485,472,3,nombre no calza
+CL-01919,Chile,Sonia Segunda,San Antonio,10059849,147,1,nombre no calza
+CL-01922,Chile,Sin Nombre,Adelinda,10104728,693,1,nombre no calza
+CL-01926,Chile,Manto Verde,Bateas-Augustinas,10104533,323,2,nombre no calza
+CL-01928,Chile,Resguardo,Rebeca Elisa,10059906,704,1,nombre no calza
+CL-01930,Chile,Remolinos Nueva,Japonesa,10058097,202,5,nombre no calza
+CL-01932,Chile,Socavòn,Quebradita,10058103,57,3,nombre no calza
+CL-01933,Chile,Suerte,Esperanza,10059991,433,3,nombre no calza
+CL-01934,Chile,Agustinas,Bateas-Augustinas,10104533,495,2,nombre no calza
+CL-01935,Chile,Que Suerte,Via Norte,10104773,422,1,nombre no calza
+CL-01936,Chile,Las Tórtolas,Rivera,10104771,482,1,nombre no calza
+CL-01937,Chile,India,San Miguel,10059128,870,1,nombre no calza
+CL-01938,Chile,Rosario Norte,Recuerdo,10060125,285,5,nombre no calza
+CL-01941,Chile,Fortuna,Esmeralda Ii,10107009,190,2,nombre no calza
+CL-01944,Chile,Rajos de Oro,Rajito De Oro-Matilde,10059737,558,1,nombre no calza
+CL-01945,Chile,Alcaparrosa,Venus,10059147,336,1,nombre no calza
+CL-01948,Chile,Carola,Agustinas Cu Mine,10096168,363,6,nombre no calza
+CL-01949,Chile,San Eduardo,La Ajo,10058098,138,1,nombre no calza
+CL-01951,Chile,Descubridora,Carrizalillo De Las Bombas Cu Mine,10068729,168,1,nombre no calza
+CL-01954,Chile,Santo Domingo,La Estrellita,10060030,382,2,nombre no calza
+CL-01965,Chile,Primavera,El Morado,10058082,461,1,nombre no calza
+CL-01966,Chile,Chivato,Maria,10104861,338,1,nombre no calza
+CL-01968,Chile,La Fortuna,Leonesa,10058535,524,1,nombre no calza
+CL-01971,Chile,Genoveva,Jerusalen,10058068,162,4,nombre no calza
+CL-01972,Chile,Esperanza,Suerte,10104803,380,3,nombre no calza
+CL-02063,Chile,Mariposa,San Carlos  Algarrobito,10078138,486,1,nombre no calza
+CL-02064,Chile,La Bandera,San Carlos  Algarrobito,10078138,860,1,nombre no calza
+CL-02118,Chile,Jamiralla,Rosario,10057459,712,1,nombre no calza
+CL-02120,Chile,Dos Hermanos,Cerro Colorado Norte,10057466,982,1,nombre no calza
+CL-02142,Chile,Santa Rosa,Torpedo,10104579,479,1,nombre no calza
+CL-02144,Chile,Putagua,Patagua,10058246,585,1,nombre no calza
+CL-02155,Chile,Noruega,Dominga,10057552,991,1,nombre no calza
+CL-02156,Chile,Sin Nombre,Dominga,10057552,901,1,nombre no calza
+CL-02176,Chile,Chacota,El Salar,10104412,349,2,nombre no calza
+CL-02188,Chile,San Luis de Barranco,San Luis,10058258,893,1,otro punto quedo mas cerca del mismo dep_id
+CL-02211,Chile,Escondida,Carmen Ii,10057550,577,1,nombre no calza
+CL-02213,Chile,Corralito,Carmen Ii,10057550,715,1,nombre no calza
+CL-02218,Chile,Sin Nombre,Oportuna,10058292,546,1,nombre no calza
+CL-02219,Chile,Buitre,Oportuna,10058292,591,1,nombre no calza
+CL-02232,Chile,Aura,Abra,10058301,579,1,nombre no calza
+CL-02237,Chile,Las Chiles,Marcelina,10057553,226,3,nombre no calza
+CL-02238,Chile,Marcelina,Angel,10057575,321,4,nombre no calza
+CL-02239,Chile,Ángela,Pascuala,10057549,703,3,nombre no calza
+CL-02241,Chile,La Española,Al Fin Pillada,10104618,232,3,nombre no calza
+CL-02242,Chile,Prospecto Mocha,Al Fin Pillada,10104618,292,3,nombre no calza
+CL-02243,Chile,Recuerdo,San Enrique,10057554,329,3,nombre no calza
+CL-02244,Chile,Caupolicán,San Enrique,10057554,353,4,nombre no calza
+CL-02245,Chile,Sin Nombre,Mocha Cu Deposit,10068737,469,3,nombre no calza
+CL-02246,Chile,San Enrique,Mocha Cu Deposit,10068737,499,2,nombre no calza
+CL-02247,Chile,La Rinconada,San Juan,10057574,735,2,nombre no calza
+CL-02270,Chile,Stefa,Pajonales,10057534,975,1,nombre no calza
+CL-02271,Chile,Sin Nombre,Pajonales,10057534,943,2,nombre no calza
+CL-02274,Chile,Conde,Contacto,10058313,922,1,nombre no calza
+CL-02275,Chile,Pajonales,Contacto,10058313,848,1,nombre no calza
+CL-02277,Chile,José Ramón,Huantajaya,10057561,586,1,nombre no calza
+CL-02279,Chile,Slava,Flor Del Bosque,10057543,996,1,nombre no calza
+CL-02281,Chile,Culumba,San Oscar,10057542,512,3,nombre no calza
+CL-02282,Chile,Regina,San Oscar,10057542,629,2,nombre no calza
+CL-02283,Chile,Sin Nombre,San Oscar,10057542,794,1,nombre no calza
+CL-02305,Chile,Garibaldi,Jauja,10104408,826,1,nombre no calza
+CL-02306,Chile,Carolina,Pila,10057537,245,2,nombre no calza
+CL-02308,Chile,Zoila Rosa,Pila,10057537,616,1,nombre no calza
+CL-02315,Chile,Arauco,Hundida,10057535,426,1,nombre no calza
+CL-02322,Chile,Rosa Amelia,Rosamelia,10057531,600,1,nombre no calza
+CL-02326,Chile,Gran Veta,Morro,10058314,630,1,nombre no calza
+CL-02334,Chile,Sin Nombre,Las Verdes,10057485,959,1,nombre no calza
+CL-02338,Chile,La Tirana I,Manto Monstruo,10078145,713,1,nombre no calza
+CL-02339,Chile,Sin Nombre,Consuelo,10057483,839,1,nombre no calza
+CL-02347,Chile,Diamantina,Victoria,10057527,268,2,nombre no calza
+CL-02356,Chile,Rosario,Cerro Campana,10057500,351,2,nombre no calza
+CL-02358,Chile,Sin Nombre,Las Caturras,10104391,831,1,nombre no calza
+CL-02359,Chile,Los Pericos,Las Caturras,10104391,766,1,nombre no calza
+CL-02362,Chile,Sin Nombre,Caturra Sur,10058322,977,1,nombre no calza
+CL-02378,Chile,Palmira II,Palmira Tercera,10058273,442,1,nombre no calza
+CL-02392,Chile,Sin Nombre,Pasaca,10104587,420,1,nombre no calza
+CL-02394,Chile,Flor de Tarapacá Alta,Flor De Tarapaca Baja,10058325,553,2,nombre no calza
+CL-02396,Chile,Buena Fe,Copaquire Establecimientos,10057457,750,1,nombre no calza
+CL-02412,Chile,Collahuasi,Tarapaca,10058335,642,3,nombre no calza
+CL-02413,Chile,Eduardo,Delirio,10110056,62,6,nombre no calza
+CL-02414,Chile,Pergolesi,Delirio,10110056,304,6,nombre no calza
+CL-02415,Chile,Delirio,Japonesa,10058346,305,6,nombre no calza
+CL-02416,Chile,Las Caciques,Delirio,10110056,654,3,nombre no calza
+CL-02417,Chile,Anita,Delirio,10110056,623,3,nombre no calza
+CL-02446,Chile,Yareta,Chijila,10057510,998,1,nombre no calza
+CL-02452,Chile,Enriqueta,Lorena,10057504,621,3,nombre no calza
+CL-02453,Chile,Prospecto Olga,Enriqueta,10057503,320,2,nombre no calza
+CL-02464,Chile,Japonesa,Dinamita,10058347,443,6,nombre no calza
+CL-02466,Chile,Dulcinea,La Borracha,10058349,680,1,nombre no calza
+CL-02472,Chile,Las Tres Marías,Esperanza,10104595,696,1,nombre no calza
+CL-02473,Chile,La Peruana,Gales,10104596,100,3,nombre no calza
+CL-02474,Chile,Esperanza de Chunjullo Guaico,Gales,10104596,720,1,nombre no calza
+CL-02484,Chile,Capella,Collahuasi,10058331,822,2,nombre no calza
+CL-02485,Chile,Rosario,Venus,10104588,479,3,nombre no calza
+CL-02486,Chile,Venus,La Grande,10057456,18,3,nombre no calza
+CL-02488,Chile,San Carlos,Jilguero,10058340,652,2,nombre no calza
+CL-02491,Chile,Tarapacá,Esperanza,10057579,574,4,nombre no calza
+CL-02492,Chile,Esperanza,Anita,10104591,130,7,nombre no calza
+CL-02493,Chile,Forasteras,Pergolesi,10058345,196,8,nombre no calza
+CL-02495,Chile,Tiuque,Las Caciques,10104398,20,2,nombre no calza
+CL-02496,Chile,Sudamérica,Dinamita,10058347,256,6,nombre no calza
+CL-02497,Chile,Abundancia,Quebrada Blanca,10058348,440,1,nombre no calza
+CL-02498,Chile,Carmen,Quebrada Blanca,10058348,539,3,nombre no calza
+CL-02499,Chile,El Guanaco,Cachinal,10058488,406,1,nombre no calza
+CL-02500,Chile,San Lorenzo,Sto.Domingo-San Felipe-Marcelin-Maria Luisa-Casualidad,10104634,655,3,nombre no calza
+CL-02501,Chile,Defensa,Perseverancia-Sta Rosa-Elena,10058480,259,7,nombre no calza
+CL-02502,Chile,Santo Domingo,Cachinal,10058488,759,3,nombre no calza
+CL-02503,Chile,Estrella de Venus,Abundancia-La Chilena-Araucana,10104635,278,5,nombre no calza
+CL-02504,Chile,Perseverancia,Abundancia-La Chilena-Araucana,10104635,672,8,nombre no calza
+CL-02505,Chile,Hercules,Cachinal,10058488,398,2,nombre no calza
+CL-02506,Chile,Silesia,Cachinal,10058488,358,4,nombre no calza
+CL-02507,Chile,Abundancia,Silesia,10058482,580,4,nombre no calza
+CL-02508,Chile,Ema Luisa,Valeriana,10058484,528,5,nombre no calza
+CL-02509,Chile,Valeriana,Guanaco,10279810,295,3,nombre no calza
+CL-02511,Chile,Prospecto Inesperado,Inesperada,10058486,447,1,nombre no calza
+CL-02513,Chile,Sin nombre,Unidentified Mine,10058489,824,1,nombre no calza
+CL-02516,Chile,Muelle de Piedra,Sierra Esmeralda,10058497,531,2,nombre no calza
+CL-02517,Chile,Alianza,Amapola Dalia,10059281,48,2,nombre no calza
+CL-02519,Chile,Sin nombre,Lalo,10104916,232,2,nombre no calza
+CL-02528,Chile,Democracia I y II,Hortensia,10059013,829,2,nombre no calza
+CL-02530,Chile,Santa Rosa Primera y Segunda,Santa Rosa I & Ii,10104824,778,1,nombre no calza
+CL-02531,Chile,Sin nombre,Unidentified Mine,10104855,619,1,nombre no calza
+CL-02532,Chile,Rosario,Veta Gruesa,10059477,641,2,nombre no calza
+CL-02535,Chile,Santa Fe,Ema Luisa,10104516,191,2,nombre no calza
+CL-02540,Chile,Campollo,Los Marios,10078143,24,2,nombre no calza
+CL-02543,Chile,Lautaro,California,10059899,508,4,nombre no calza
+CL-02546,Chile,Sin nombre,Unidentified Mine,10104667,760,1,nombre no calza
+CL-02552,Chile,Pilar,Corpus Cristi,10058842,746,1,nombre no calza
+CL-02558,Chile,Llampera,San Luis,10104934,309,2,nombre no calza
+CL-02560,Chile,Quebrada del Manto,Montserrat,10104962,552,1,nombre no calza
+CL-02569,Chile,José Miguel Carrera,Islena,10058069,812,3,nombre no calza
+CL-02571,Chile,Isleña,California,10059899,605,6,nombre no calza
+CL-02572,Chile,Lechuza,Llampera,10060092,848,4,nombre no calza
+CL-02573,Chile,Calichera,Llampera,10060092,848,4,nombre no calza
+CL-02575,Chile,Humberto,Vallenarina,10060063,481,3,nombre no calza
+CL-02576,Chile,Vallenarina,Gloria,10104723,358,3,nombre no calza
+CL-02578,Chile,Ingrata,Llampera,10060092,187,2,nombre no calza
+CL-02579,Chile,Gloria,Avion I Sur,10058801,94,2,nombre no calza
+CL-02580,Chile,Avión Primera,Avion I Sur,10058801,766,1,nombre no calza
+CL-02581,Chile,Nueva Estrella,Pilar,10058582,664,2,nombre no calza
+CL-02582,Chile,Progreso,Dejacion,10058804,729,3,nombre no calza
+CL-02584,Chile,Dejacción,Purisima,10058770,251,4,nombre no calza
+CL-02587,Chile,Abundancia,Purisima,10058770,461,3,nombre no calza
+CL-02588,Chile,Pusima,Purisima,10058770,721,1,nombre no calza
+CL-02589,Chile,Candelaria 1ª,Renato,10104714,530,9,nombre no calza
+CL-02590,Chile,Ricardo,Renato,10104714,684,5,nombre no calza
+CL-02591,Chile,Chaguito,Unidentified Mine,10058813,89,8,nombre no calza
+CL-02593,Chile,Abundancia,Candelaria Ii-Oraf-Todos Los Santos,10059020,184,10,nombre no calza
+CL-02594,Chile,Resguardo,Candelaria Ii-Oraf-Todos Los Santos,10059020,57,8,nombre no calza
+CL-02595,Chile,Sin nombre,Sara,10058712,362,8,nombre no calza
+CL-02596,Chile,Sin nombre,Unidentified Mine,10058813,698,2,nombre no calza
+CL-02599,Chile,Sin Nombre,Gloria,10104858,506,3,nombre no calza
+CL-02602,Chile,Prospecto Arturo Prat,Arturo Pratt,10057586,777,1,nombre no calza
+CL-02603,Chile,Sin nombre,Azulillo,10104414,687,2,nombre no calza
+CL-02609,Chile,San JoSé del Pingo,Despreciada,10104741,575,2,nombre no calza
+CL-02611,Chile,Bandurrias,Atahualpa,10058839,662,2,nombre no calza
+CL-02614,Chile,Diana,Eva,10059018,611,2,nombre no calza
+CL-02615,Chile,Ismael,Diana,10104751,300,4,nombre no calza
+CL-02616,Chile,Montecristo,Eva,10059018,572,3,nombre no calza
+CL-02617,Chile,San JoSé,Eva,10059018,517,2,nombre no calza
+CL-02622,Chile,Maria Teresa,San Gregorio O San Jose,10104740,327,1,nombre no calza
+CL-02627,Chile,Veta Larga,Merceditas,10059479,878,2,nombre no calza
+CL-02636,Chile,Sin nombre,Unidentified Mine,10059015,551,1,nombre no calza
+CL-02640,Chile,Picacas,Pisacas 1-20,10059282,692,1,nombre no calza
+CL-02643,Chile,Gloria,Flor De Te,10059782,552,2,nombre no calza
+CL-02644,Chile,Casucha,Flor De Te,10059782,336,4,nombre no calza
+CL-02645,Chile,Lulita,Gloria,10106986,195,4,nombre no calza
+CL-02647,Chile,Cerro Huevo,Cerro Nuevo,10059833,797,2,nombre no calza
+CL-02657,Chile,Carola,Blanca Torres,10104522,325,2,nombre no calza
+CL-02658,Chile,Virginia,Paula,10059901,424,2,nombre no calza
+CL-02666,Chile,Reserva,Arbia,10059985,347,4,nombre no calza
+CL-02668,Chile,Paloma,Arbia,10059985,475,4,nombre no calza
+CL-02669,Chile,Don Damaso,Arbia,10059985,475,4,nombre no calza
+CL-02670,Chile,Flor,Republicana,10058827,109,3,nombre no calza
+CL-02671,Chile,Carlota Vieja,Paloma,10060029,284,5,nombre no calza
+CL-02672,Chile,Carlota,Republicana,10058827,171,3,nombre no calza
+CL-02675,Chile,Sin nombre,Unidentified Mine,10058820,637,1,nombre no calza
+CL-02677,Chile,Candelaria Segunda,Despreciada,10104791,172,4,nombre no calza
+CL-02678,Chile,Colorada Este y Oeste,Austriaca,10104715,405,4,nombre no calza
+CL-02691,Chile,San Juan,Sierra Overa,10059900,359,2,nombre no calza
+CL-02703,Chile,Agulucho,Aguilucho,10104678,772,1,nombre no calza
+CL-02704,Chile,Overa,Chago O Al Fin Hallada,10060064,178,9,nombre no calza
+CL-02705,Chile,San Miguel,Chaguito-Nalo-Dina,10058777,449,11,nombre no calza
+CL-02706,Chile,union,Chago O Al Fin Hallada,10060064,302,9,nombre no calza
+CL-02707,Chile,San juan,Chaguito-Nalo-Dina,10058777,472,11,nombre no calza
+CL-02708,Chile,Chago,Chaguito-Nalo-Dina,10058777,153,7,nombre no calza
+CL-02709,Chile,Santa Angela,San Juan,10060028,265,9,nombre no calza
+CL-02710,Chile,Despreciada,San Juan,10060028,341,12,nombre no calza
+CL-02711,Chile,Gastellu,Chago O Al Fin Hallada,10060064,491,11,nombre no calza
+CL-02713,Chile,Candelaria Tercera,Leonidas,10104727,719,3,nombre no calza
+CL-02714,Chile,Librada,Sara,10058712,337,7,nombre no calza
+CL-02716,Chile,Candelaria 2º,Sara,10058712,860,3,nombre no calza
+CL-02718,Chile,Sin nombre,Unidentified Mine,10058652,560,1,nombre no calza
+CL-02723,Chile,Huanillos,Huachan,10057616,647,1,nombre no calza
+CL-02724,Chile,Prospecto Morro Gutierrez,Morro Gutierrez-Quebrada Amarga,10057615,898,1,nombre no calza
+CL-02734,Chile,Vizcachilla,Viscachilla,10057608,428,1,nombre no calza
+CL-02740,Chile,Sin nombre,Unidentified Mine,10104432,374,1,nombre no calza
+CL-02748,Chile,Sulfito,Descubridora,10104419,555,2,nombre no calza
+CL-02760,Chile,Sin nombre,Unidentified Mine,10057589,821,1,nombre no calza
+CL-02762,Chile,General Baquedano,Huantajayita,10057587,589,2,nombre no calza
+CL-02763,Chile,San Manuel,Lagarto,10057584,305,2,nombre no calza
+CL-02765,Chile,San Antonio,Gentilar,10057943,588,4,nombre no calza
+CL-02766,Chile,Gentilar,Domeyko-Aurora-Caseron,10057946,416,2,nombre no calza
+CL-02769,Chile,Tomoyo,Rakelmar,10057814,646,2,nombre no calza
+CL-02770,Chile,San Pedro,Rakelmar,10057814,591,2,nombre no calza
+CL-02773,Chile,Buena Esperanza,Buena Vista,10057811,290,1,nombre no calza
+CL-02774,Chile,Enchufe,Alicia Victoria,10057971,465,3,nombre no calza
+CL-02775,Chile,Marina,Alicia Victoria,10057971,663,3,nombre no calza
+CL-02776,Chile,Sin nombre,Unidentified Mine,10057583,843,1,nombre no calza
+CL-02780,Chile,Colpa,Unidentified Mine,10057580,820,1,nombre no calza
+CL-02782,Chile,Sin nombre,Unidentified Mine,10057580,869,1,nombre no calza
+CL-02783,Chile,Indiana,Africana,10104488,523,2,nombre no calza
+CL-02786,Chile,Andrea Doria,Andre Doria,10057917,663,2,nombre no calza
+CL-02788,Chile,Minita,Deseada,10104491,361,6,nombre no calza
+CL-02789,Chile,Bandera,San Carlos-Pecance,10057920,593,7,nombre no calza
+CL-02790,Chile,Mariana,San Carlos-Pecance,10057920,264,8,nombre no calza
+CL-02791,Chile,Enriqueta,San Carlos-Pecance,10057920,273,10,nombre no calza
+CL-02792,Chile,San Carlos,San Jose-Teresa,10057923,373,13,nombre no calza
+CL-02793,Chile,Janequeo,Colorada Vieja,10057925,85,11,nombre no calza
+CL-02794,Chile,Isolina,Aldeana,10057928,273,13,nombre no calza
+CL-02795,Chile,San José,Santa Margarita,10057929,206,13,nombre no calza
+CL-02796,Chile,Deseadas,Santa Margarita,10057929,200,12,nombre no calza
+CL-02798,Chile,Colorada Vieja,San Pedro,10104493,446,8,nombre no calza
+CL-02799,Chile,Anita,San Pedro,10104493,315,10,nombre no calza
+CL-02800,Chile,Socorro,San Pedro,10104493,377,10,nombre no calza
+CL-02801,Chile,Argentina,Riqueza,10057932,452,7,nombre no calza
+CL-02802,Chile,San Pedro,Riqueza,10057932,399,9,nombre no calza
+CL-02803,Chile,Aldeana,Riqueza,10057932,276,7,nombre no calza
+CL-02804,Chile,Santa Margarita,Riqueza,10057932,371,7,nombre no calza
+CL-02805,Chile,Beneficiada,Mercedita,10057934,296,2,nombre no calza
+CL-02806,Chile,Santa Cruz,Fortuna,10057931,692,2,nombre no calza
+CL-02808,Chile,Colorada Nueva,Colorado Nueva,10104495,760,2,nombre no calza
+CL-02810,Chile,Dos de mayo,Colorado Nueva,10104495,537,3,nombre no calza
+CL-02811,Chile,Oropesa,Esperanza,10057935,535,2,nombre no calza
+CL-02812,Chile,Mercedita,Atlas,10057936,880,2,nombre no calza
+CL-02815,Chile,Atlas,San Manuel,10104498,295,1,nombre no calza
+CL-02820,Chile,Santa fe,Sante Fe,10104499,525,2,nombre no calza
+CL-02821,Chile,Chipriota,Chipriuta,10057940,708,1,nombre no calza
+CL-02825,Chile,Descubridora de Tres Puntas,Veleidosa,10104500,305,4,nombre no calza
+CL-02827,Chile,Grupo Weyler,Santa Angela,10057947,308,1,nombre no calza
+CL-02828,Chile,Malacoff,Dos Hermanos,10057945,609,2,nombre no calza
+CL-02833,Chile,Pobreza,Maria,10058031,786,2,nombre no calza
+CL-02846,Chile,Tres cerros,Calamena,10057842,309,2,nombre no calza
+CL-02849,Chile,Corina,Unidentified Mine,10057840,503,2,nombre no calza
+CL-02850,Chile,Sin nombre,Elisa  Reina De Calama,10057965,406,3,nombre no calza
+CL-02851,Chile,Mercurio,Santa Monica,10057833,401,2,nombre no calza
+CL-02857,Chile,Orita,Julia-Latorre-Blanche-Dominga-Guadalupe,10057829,220,3,nombre no calza
+CL-02858,Chile,San Ramón,Orita,10104458,962,1,nombre no calza
+CL-02860,Chile,Julia,Bandurrias,10079741,327,2,nombre no calza
+CL-02861,Chile,Encanto,Rica Aventura,10057822,162,2,nombre no calza
+CL-02862,Chile,Tomasa,Sofia,10057823,378,3,nombre no calza
+CL-02864,Chile,Crimea,Rincon,10057821,396,2,nombre no calza
+CL-02866,Chile,Velarde,Munier-Ausencia-Valdivia,10057807,530,5,nombre no calza
+CL-02868,Chile,Falstaff,Munier-Ausencia-Valdivia,10057807,563,5,nombre no calza
+CL-02869,Chile,Argentina,Santa Malvina,10057805,79,5,nombre no calza
+CL-02870,Chile,Munier,Velarde,10057804,668,5,nombre no calza
+CL-02871,Chile,Fresia,Velarde,10057804,563,4,nombre no calza
+CL-02878,Chile,Blanca,Irene,10104460,966,2,nombre no calza
+CL-02879,Chile,Dieciocho de Septiembre,Juana-Nueva Alemania-Olga-Esperanza,10057847,928,3,nombre no calza
+CL-02880,Chile,Nueva Alemania,Sam Marcos-San Julian,10057955,681,2,nombre no calza
+CL-02881,Chile,Maria Mercedes,Sam Marcos-San Julian,10057955,655,2,nombre no calza
+CL-02882,Chile,San Marcos,Sam Marcos-San Julian,10057955,629,2,nombre no calza
+CL-02888,Chile,Tulipan,La Fiesta,10057962,465,2,nombre no calza
+CL-02890,Chile,La Salvadora,San Manuel,10057964,526,2,nombre no calza
+CL-02892,Chile,Elisa,Carmen,10057966,542,3,nombre no calza
+CL-02894,Chile,Sin nombre,Unidentified Mine,10057967,690,1,nombre no calza
+CL-02895,Chile,San Antonio,Enchufe,10057970,266,5,nombre no calza
+CL-02896,Chile,San Pablo,Enchufe,10057970,186,5,nombre no calza
+CL-02899,Chile,Sin nombre,Cerro Piedra Grande,10057973,625,2,nombre no calza
+CL-02900,Chile,Cerro Piedra Grande,La Mercedes,10057974,249,2,nombre no calza
+CL-02901,Chile,Las Mercedes,Tres Amigos,10057975,554,2,nombre no calza
+CL-02902,Chile,California,Michilla,10068479,90,5,nombre no calza
+CL-02903,Chile,Mosca Groeve,Michilla,10068479,168,6,nombre no calza
+CL-02904,Chile,Mosquita,Michilla,10068479,386,5,nombre no calza
+CL-02905,Chile,Mosca,Michilla,10068479,323,4,nombre no calza
+CL-02906,Chile,San Bartolo,Palicaye,10058629,786,1,nombre no calza
+CL-02908,Chile,Tres amigos,Blanca Julia,10057976,487,2,nombre no calza
+CL-02912,Chile,Quetena,San Miguel,10057846,636,1,nombre no calza
+CL-02918,Chile,Quebrada Caspana,Cerro Verde,10104459,552,2,nombre no calza
+CL-02923,Chile,Rosario,Arenilla,10057774,518,2,nombre no calza
+CL-02925,Chile,Gilberta,Sonia North,10057801,355,4,nombre no calza
+CL-02926,Chile,Sonia,Tesoro,10057799,72,4,nombre no calza
+CL-02927,Chile,Tesoro,Buena Esperanza,10057797,303,2,nombre no calza
+CL-02931,Chile,Sin nombre,Unidentified Mine,10057783,676,1,nombre no calza
+CL-02939,Chile,Charnot,Puerto Arturo,10106982,670,1,nombre no calza
+CL-02940,Chile,Buena Vista,Polo Artico Y Polo Norte,10057766,871,2,nombre no calza
+CL-02941,Chile,Carolina,Florida,10057764,175,8,nombre no calza
+CL-02942,Chile,Puerto Arturo,Carolina,10057758,629,4,nombre no calza
+CL-02943,Chile,Florida,California,10057760,86,8,nombre no calza
+CL-02944,Chile,Eduardo,Mosca Groeve,10057763,186,8,nombre no calza
+CL-02946,Chile,Stanley,Mantos Contreras,10057754,598,2,nombre no calza
+CL-02947,Chile,Juarez,Mantos Contreras,10057754,735,1,nombre no calza
+CL-02950,Chile,Dieciocho de Septiembre,Ocre,10057798,624,1,nombre no calza
+CL-02953,Chile,Sin nombre,Cobre Santiago,10057786,578,2,nombre no calza
+CL-02955,Chile,Alejo,Cobre Santiago,10057786,673,2,nombre no calza
+CL-02956,Chile,La Teca nº 2,La Teca #2,10057785,915,1,nombre no calza
+CL-02957,Chile,La Teca nº 1,La Teca #1,10057780,795,1,nombre no calza
+CL-02960,Chile,Porvenir,Dinko I,10104455,441,4,nombre no calza
+CL-02962,Chile,Santa Lucia,Dinko Ii,10057792,738,2,nombre no calza
+CL-02963,Chile,Dinko II,Dinko Ii,10057792,710,2,otro punto quedo mas cerca del mismo dep_id
+CL-02965,Chile,Sin nombre,Unidentified Mine,10057859,45,6,nombre no calza
+CL-02966,Chile,Sin nombre,Unidentified Mine,10104464,403,10,nombre no calza
+CL-02967,Chile,Sin nombre,Unidentified Mine,10104464,227,10,nombre no calza
+CL-02968,Chile,Sin nombre,Unidentified Mine,10104465,342,9,nombre no calza
+CL-02969,Chile,Sin nombre,Unidentified Mine,10104465,257,7,nombre no calza
+CL-02970,Chile,Sin nombre,Tuina,10057787,611,4,nombre no calza
+CL-02971,Chile,Sin nombre,Unidentified Mine,10057858,102,5,nombre no calza
+CL-02972,Chile,Sin nombre,Unidentified Mine,10057858,591,3,nombre no calza
+CL-02973,Chile,Sin nombre,Unidentified Mine,10057858,715,4,nombre no calza
+CL-02974,Chile,Sin nombre,Unidentified Mine,10057858,572,3,nombre no calza
+CL-02975,Chile,Sin nombre,Unidentified Mine,10057860,716,3,nombre no calza
+CL-02978,Chile,Sin nombre,Unidentified Mine,10057862,462,2,nombre no calza
+CL-02979,Chile,Sin nombre,Unidentified Mine,10104466,503,2,nombre no calza
+CL-02981,Chile,Sin nombre,Unidentified Mine,10057863,846,1,nombre no calza
+CL-02989,Chile,Altar,Panizos Blancos,10057743,554,3,nombre no calza
+CL-02990,Chile,Panizos Blancos,Mercedes-Problema,10057740,966,1,nombre no calza
+CL-03000,Chile,Amigos,La Tola,10057745,456,1,nombre no calza
+CL-03001,Chile,Rosario,Faride,10057747,493,1,nombre no calza
+CL-03002,Chile,Sierra Gorda,Catalina -Santiaguina,10106980,256,1,nombre no calza
+CL-03004,Chile,Pobreza,Unidentified Mine,10057741,581,2,nombre no calza
+CL-03005,Chile,Sin nombre,Unidentified Mine,10057741,757,3,nombre no calza
+CL-03007,Chile,Carmen,Santa Catalina,10134315,455,5,nombre no calza
+CL-03008,Chile,San Armando,Catalina -Santiaguina,10106980,356,3,nombre no calza
+CL-03009,Chile,Angelita,Angelina,10057735,812,2,nombre no calza
+CL-03011,Chile,Santiaguina,Catalina -Santiaguina,10106980,899,1,otro punto quedo mas cerca del mismo dep_id
+CL-03012,Chile,La Vendida,San Francisco,10057843,808,2,nombre no calza
+CL-03013,Chile,Laurita,La Vendida,10104443,448,3,nombre no calza
+CL-03014,Chile,Unión minera,La Vendida,10104443,966,1,nombre no calza
+CL-03016,Chile,Copucha,Copuchita,10104440,442,3,nombre no calza
+CL-03018,Chile,Bello Cambio,La Compania,10057717,636,2,nombre no calza
+CL-03024,Chile,Sin nombre,Unidentified Mine,10057753,882,1,nombre no calza
+CL-03026,Chile,Sin nombre,Unidentified Mine,10057617,822,1,nombre no calza
+CL-03027,Chile,Sin nombre,Vieja,10104437,202,2,nombre no calza
+CL-03030,Chile,Cachetona,Salvadora,10057684,436,2,nombre no calza
+CL-03031,Chile,Salvadora Norte,Millonaria,10057866,823,2,nombre no calza
+CL-03032,Chile,Gran Corrida de Caracoles,Sudamerica,10057693,757,1,nombre no calza
+CL-03033,Chile,Marimaca,Valentina-Manuel-Nena,10057865,646,3,nombre no calza
+CL-03034,Chile,Valentina,Millonaria,10057866,246,2,nombre no calza
+CL-03036,Chile,Atahualpa,Ninfas Antiguas & Nuevas,10057874,214,7,nombre no calza
+CL-03037,Chile,Andacollo,Atomica,10104469,337,7,nombre no calza
+CL-03038,Chile,Inca,San Manuel Antiguo,10057869,284,8,nombre no calza
+CL-03039,Chile,Atomica,Ninfas Antiguas & Nuevas,10057874,833,2,nombre no calza
+CL-03040,Chile,San Manuel Antiguo,Deseadas,10057873,365,5,nombre no calza
+CL-03041,Chile,Mala Noche,Deseadas,10057873,365,5,nombre no calza
+CL-03042,Chile,Farellon,Deseadas,10057873,365,5,nombre no calza
+CL-03043,Chile,Claras 2,Santa Fe,10104471,194,3,nombre no calza
+CL-03044,Chile,Buenaventura,Santa Fe,10104471,508,3,nombre no calza
+CL-03045,Chile,Santa fe,Escondida-Porfinda,10057875,319,2,nombre no calza
+CL-03046,Chile,Deseadas,Escondida-Porfinda,10057875,404,2,nombre no calza
+CL-03047,Chile,Ninfas Antiguas,Deseadas,10057873,634,2,nombre no calza
+CL-03048,Chile,Grupo Delirio,Delirio 1  2  & 3,10104472,735,1,nombre no calza
+CL-03049,Chile,Escondida,Guacolde Norte & Sur,10104473,759,2,nombre no calza
+CL-03050,Chile,San Lorenzo,Cruz De Oro-Magdalena-Resguardo,10057877,211,2,nombre no calza
+CL-03051,Chile,Guacolda Norte,Guacolde Norte & Sur,10104473,847,1,nombre no calza
+CL-03054,Chile,Angel de la Guarda,Mina De Hierro,10057878,347,2,nombre no calza
+CL-03058,Chile,Sin nombre,Minas 1 & 2,10057879,941,1,nombre no calza
+CL-03062,Chile,Porvenir,Caturra,10057882,232,5,nombre no calza
+CL-03063,Chile,Caturra,San Francisco,10104476,140,4,nombre no calza
+CL-03065,Chile,San Francisco,San Miguel-Porvenir,10057683,713,3,nombre no calza
+CL-03066,Chile,Maria Victoria,San Miguel-Porvenir,10057683,520,3,nombre no calza
+CL-03079,Chile,Andacollo,Elba-Hortensia,10058019,746,4,nombre no calza
+CL-03080,Chile,Colosito,Elba-Hortensia,10058019,424,3,nombre no calza
+CL-03088,Chile,Grupo Descubridora,Descubridora Group,10057696,685,1,nombre no calza
+CL-03089,Chile,Cerro Pedregal,Cerro Pedegral,10104477,865,1,nombre no calza
+CL-03103,Chile,Elenita,Diva Iii,10104481,460,2,nombre no calza
+CL-03105,Chile,Elvirita,Ivan Project,10207252,915,2,nombre no calza
+CL-03107,Chile,Los Placeres,Todos Los Santos,10057661,798,1,nombre no calza
+CL-03108,Chile,Sin nombre,Unidentified Mine,10057901,799,1,nombre no calza
+CL-03112,Chile,Vieja Carmen,Carmen Vieja,10057642,873,1,nombre no calza
+CL-03113,Chile,Bella Esperanza,Carmen Vieja,10057642,772,1,nombre no calza
+CL-03114,Chile,Rita,Siete De Enero,10057896,704,3,nombre no calza
+CL-03115,Chile,Pampeña,Porvenir,10057667,467,3,nombre no calza
+CL-03116,Chile,Juana,Porvenir,10057667,80,3,nombre no calza
+CL-03117,Chile,Portezuelo,Porvenir,10057667,623,5,nombre no calza
+CL-03123,Chile,Lomas Bayas (Glencore),Lomitas,10104429,665,3,nombre no calza
+CL-03124,Chile,Lomitas,Lomas Bayas,10207294,766,3,nombre no calza
+CL-03127,Chile,Soledad,Flor Del Desierto,10057673,392,1,nombre no calza
+CL-03129,Chile,Chicago,Juan Y Adrian,10057893,911,1,nombre no calza
+CL-03137,Chile,Hacete Grande,Despreciada,10104486,270,2,nombre no calza
+CL-03139,Chile,Ema,Unidentified Mine,10057914,661,3,nombre no calza
+CL-03140,Chile,Sin nombre,Unidentified Mine,10057914,887,1,nombre no calza
+CL-03142,Chile,Santa Carmen,Sanat Carmen,10057981,695,1,nombre no calza
+CL-03145,Chile,Sin nombre,Unidentified Mine,10057984,596,1,nombre no calza
+CL-03147,Chile,Condor,Juanito,10057986,504,1,nombre no calza
+CL-03149,Chile,Coquimbo,Fortuna Mantos De Varas,10057637,244,2,nombre no calza
+CL-03151,Chile,José,Rata,10057990,961,1,nombre no calza
+CL-03152,Chile,Maria,Jesus,10057631,834,2,nombre no calza
+CL-03154,Chile,Rata,Santa Gema,10104426,776,1,nombre no calza
+CL-03155,Chile,Santa Gema,Ano Nuevo,10057993,527,1,nombre no calza
+CL-03156,Chile,Masabri,Surena,10057994,777,2,nombre no calza
+CL-03157,Chile,Selabri,Surena,10057994,476,1,nombre no calza
+CL-03164,Chile,Sin nombre,Unidentified Mine,10057997,715,1,nombre no calza
+CL-03165,Chile,Huascar,Culebra-Portezuelo,10104504,534,3,nombre no calza
+CL-03166,Chile,Esmeralda,Manuel Radriguez,10058000,221,5,nombre no calza
+CL-03167,Chile,Culebra,Cristo Rey,10058017,67,6,nombre no calza
+CL-03168,Chile,Manuel Rodriguez,Cristo Rey,10058017,301,5,nombre no calza
+CL-03169,Chile,Japonesita,Cristo Rey,10058017,389,4,nombre no calza
+CL-03171,Chile,Andacollo,Maravilla,10058005,544,3,nombre no calza
+CL-03172,Chile,Beatriz,Explotadora,10058008,657,2,nombre no calza
+CL-03173,Chile,Santiago,Beatriz-Deseada,10104505,188,4,nombre no calza
+CL-03174,Chile,Maravilla,Beatriz-Deseada,10104505,541,3,nombre no calza
+CL-03175,Chile,Prat,San Cristobal,10106985,649,7,nombre no calza
+CL-03176,Chile,Choca,San Cristobal,10106985,448,6,nombre no calza
+CL-03177,Chile,Pobre Diablo,San Cristobal,10106985,517,6,nombre no calza
+CL-03178,Chile,San Lorenzo,San Cristobal,10106985,718,6,nombre no calza
+CL-03179,Chile,TransiTo,San Cristobal,10106985,791,4,nombre no calza
+CL-03180,Chile,Explotadora,Guacolda,10058009,659,2,nombre no calza
+CL-03182,Chile,Sol,Montserrat,10104508,291,2,nombre no calza
+CL-03191,Chile,Chunar Norte,Chunar Sur,10058013,433,2,nombre no calza
+CL-03200,Chile,Sin nombre,Unidentified Mine,10058026,728,1,nombre no calza
+CL-03204,Chile,San Vicente Bajo,San Vincente Chico M. Del Laco Bajo?,10078131,534,2,nombre no calza
+CL-03207,Chile,Rodados Negros,Cristales Grandes,10058029,881,1,nombre no calza
+CL-03208,Chile,Laco Norte,Laquito,10058030,781,2,nombre no calza
+CL-03213,Chile,Grupo La Salada,Nueva Esperanza,10058364,558,1,nombre no calza
+CL-03215,Chile,Sin nombre,Unidentified Mine,10058365,387,1,nombre no calza
+CL-03216,Chile,Sin nombre,Unidentified Mine,10104599,715,1,nombre no calza
+CL-03217,Chile,Sin nombre,Unidentified Mine,10110057,938,1,nombre no calza
+CL-03220,Chile,San Miguel,Santa Fe,10058363,355,2,nombre no calza
+CL-03222,Chile,Marisol,Chimborazo,10057540,489,3,nombre no calza
+CL-03223,Chile,La Abandonada,Chimborazo,10057540,633,3,nombre no calza
+CL-03232,Chile,Indice Remiendos,Indicios De Remiendo,10058491,660,1,nombre no calza
+CL-03237,Chile,Sin nombre,Mala Suerte,10058383,195,2,nombre no calza
+CL-03239,Chile,Sin nombre,Unidentified Mine,10058384,676,1,nombre no calza
+CL-03241,Chile,Tres amigos,San Antonio,10058386,291,2,nombre no calza
+CL-03247,Chile,Sin nombre,Unidentified Mine,10104606,691,1,nombre no calza
+CL-03254,Chile,Sin nombre,Unidentified Mine,10058374,919,1,nombre no calza
+CL-03255,Chile,Mantos de la Luna,Lobo Muerto,10058375,388,2,nombre no calza
+CL-03256,Chile,Sin nombre,Unidentified Mine,10058376,922,1,nombre no calza
+CL-03257,Chile,Veta Gruesa,Corona,10058377,600,3,nombre no calza
+CL-03261,Chile,Porvenir nº 3,Porvenir #3,10058407,694,1,nombre no calza
+CL-03262,Chile,Porvenir nº 4,Sonia,10058409,709,1,nombre no calza
+CL-03264,Chile,Abundancia,Brilladora,10058449,588,3,nombre no calza
+CL-03279,Chile,Sin nombre,Unidentified Mine,10058412,633,1,nombre no calza
+CL-03282,Chile,Andacollo,Despreciada,10058414,641,2,nombre no calza
+CL-03289,Chile,Apodo Parañave,San Pedro,10058421,335,6,nombre no calza
+CL-03290,Chile,Sin nombre,Andacollo,10058423,441,5,nombre no calza
+CL-03291,Chile,Nueva San Pedro,Matilde - Niza,10058422,172,5,nombre no calza
+CL-03293,Chile,San Pedro,Matilde - Niza,10058422,488,7,nombre no calza
+CL-03294,Chile,Matilde,Miramar,10058425,446,2,nombre no calza
+CL-03295,Chile,Andacollo,Miramar,10058425,386,1,nombre no calza
+CL-03299,Chile,Reventón,Carcomida,10058431,176,6,nombre no calza
+CL-03300,Chile,Colorada Nueva,Reventon,10058426,93,5,nombre no calza
+CL-03301,Chile,Solitaria,Placeres,10058435,193,5,nombre no calza
+CL-03302,Chile,Portezuelo,Carcomida,10058431,316,6,nombre no calza
+CL-03303,Chile,Carcomida,El Gato,10058434,282,6,nombre no calza
+CL-03304,Chile,Colorada Vieja,Solitaria,10058428,354,7,nombre no calza
+CL-03305,Chile,Julia,Santa Ana,10058440,449,4,nombre no calza
+CL-03306,Chile,descubridora,Santa Ana,10058440,235,2,nombre no calza
+CL-03307,Chile,Placeres,Santa Ana,10058440,449,4,nombre no calza
+CL-03308,Chile,El Gato,Descubridora,10058433,163,6,nombre no calza
+CL-03309,Chile,Marta,Santa Ana,10058440,592,1,nombre no calza
+CL-03315,Chile,Picados de Guanaco,Picados Del Guanaco,10058444,650,1,nombre no calza
+CL-03317,Chile,Santa Rosa,Abundancia,10079706,691,3,nombre no calza
+CL-03318,Chile,Carmen,Toronto,10058451,617,4,nombre no calza
+CL-03320,Chile,Gentil,Liverpool,10058450,352,3,nombre no calza
+CL-03323,Chile,Sin nombre,Unidentified Mine,10058458,478,1,nombre no calza
+CL-03324,Chile,Sin nombre,Unidentified Mine,10058467,757,1,nombre no calza
+CL-03331,Chile,ToronTo,Bellavista,10104625,336,4,nombre no calza
+CL-03332,Chile,Mantos,Bellavista,10104625,708,2,nombre no calza
+CL-03333,Chile,Tona,Socavon,10058453,519,1,nombre no calza
+CL-03336,Chile,Sin nombre,Unidentified Mine,10104626,603,1,nombre no calza
+CL-03338,Chile,Sin nombre,Unidentified Mine,10058456,540,2,nombre no calza
+CL-03340,Chile,Sin nombre,Unidentified Mine,10058457,592,1,nombre no calza
+CL-03345,Chile,Sin nombre,El Soldado,10058056,362,2,nombre no calza
+CL-03347,Chile,Sin nombre,Unidentified Mine,10058459,603,2,nombre no calza
+CL-03348,Chile,Sin nombre,Unidentified Mine,10058459,325,3,nombre no calza
+CL-03349,Chile,Sin nombre,Unidentified Mine,10058459,730,2,nombre no calza
+CL-03351,Chile,Sin nombre,Unidentified Mine,10058463,474,3,nombre no calza
+CL-03352,Chile,Buena Esperanza,Unidentified Mine,10058463,248,2,nombre no calza
+CL-03353,Chile,Sin nombre,Unidentified Mine,10058463,834,1,nombre no calza
+CL-03355,Chile,Panchita,Panchita-Pamelita,10058064,924,1,otro punto quedo mas cerca del mismo dep_id
+CL-03358,Chile,San Juan,Santo Domingo,10058471,646,1,nombre no calza
+CL-03370,Chile,Sin nombre,Unidentified Mine,10058476,617,1,nombre no calza
+CL-03486,Chile,Salar de Ascotán,Salar Carcote,10023482,708,1,nombre no calza
+CL-03686,Chile,Sin Nombre,La Industrial,10100882,405,1,nombre no calza
+CL-03687,Chile,Palermo,Las Escobas,10065935,848,1,nombre no calza
+CL-03729,Chile,El Sauce,Veta Cuarenta,10065944,557,2,nombre no calza
+CL-03730,Chile,Sauce Poniente,El Sauce,10065946,741,1,nombre no calza
+CL-04205,Chile,Cont. San Juan,San Juan Alto,10059276,172,1,nombre no calza
+CL-04216,Chile,Sin Nombre,Fierrera Sur,10059717,440,3,nombre no calza
+CL-04218,Chile,San Cristóbal,Fierrera Sur,10059717,642,2,nombre no calza
+CL-04220,Chile,Sin Nombre,Las Cabras Y Dormida,10059893,848,1,nombre no calza
+CL-04221,Chile,San Carlos,Vacilia 1-39,10059343,903,1,nombre no calza
+CL-04223,Chile,María Violeta,Santa Isabel,10059356,456,2,nombre no calza
+CL-04224,Chile,San Antonio 4,Negra,10059350,814,1,nombre no calza
+CL-04225,Chile,Portezuelo Hondo,Providencia I Y Ii,10104884,727,4,nombre no calza
+CL-04226,Chile,Mercedes,Santa Isabel,10059356,245,2,nombre no calza
+CL-04227,Chile,San Felipe,Carmen,10104886,400,5,nombre no calza
+CL-04228,Chile,Farellón,Filomena,10059353,241,7,nombre no calza
+CL-04229,Chile,Laura,Filomena,10059353,329,7,nombre no calza
+CL-04230,Chile,El Carmen,Chivatito,10059364,210,3,nombre no calza
+CL-04231,Chile,La Olga,Arenilla Vein,10100868,672,2,nombre no calza
+CL-04232,Chile,Esperanza,Grupo Poderosa,10059376,624,4,nombre no calza
+CL-04233,Chile,Arenillas,Arenilla Vein,10100868,209,2,nombre no calza
+CL-04234,Chile,Victoria,Estocada,10059359,716,4,nombre no calza
+CL-04235,Chile,El Carmen,Chivatito,10059364,40,2,nombre no calza
+CL-04236,Chile,Yerbas Buenas,Arenilla Vein,10100868,761,1,nombre no calza
+CL-04237,Chile,La Rosario,Chivato,10059366,771,3,nombre no calza
+CL-04240,Chile,Venero 1,Santo Domingo,10059367,123,5,nombre no calza
+CL-04242,Chile,La Negra,Los Nipos,10059400,949,1,nombre no calza
+CL-04243,Chile,La Colorada,Grupo Poderosa,10059376,497,2,nombre no calza
+CL-04245,Chile,Altamira,Pachuca,10059399,303,3,nombre no calza
+CL-04247,Chile,Por Siaca,Pachuca,10059399,430,3,nombre no calza
+CL-04248,Chile,San Pedro,Pachuca,10059399,358,4,nombre no calza
+CL-04249,Chile,El Rulo,Buitre-Minillas,10058160,559,3,nombre no calza
+CL-04253,Chile,Las Marías,Bahamondes Vein,10100867,355,1,nombre no calza
+CL-04254,Chile,La Pájaro,Culebra,10059198,695,1,nombre no calza
+CL-04255,Chile,San Nicolás,Esperanza,10059455,347,6,nombre no calza
+CL-04257,Chile,Dayton,Huallina,10059451,296,6,nombre no calza
+CL-04259,Chile,Halley,Chisperos,10064990,350,5,nombre no calza
+CL-04260,Chile,San Nicolás,Churrumata,10104523,296,6,nombre no calza
+CL-04261,Chile,La Chiquilla,Churrumata,10104523,224,6,nombre no calza
+CL-04262,Chile,Tres Perlas,Peral Dos,10059460,452,8,nombre no calza
+CL-04263,Chile,Santa Rosa,Toro,10099509,346,4,nombre no calza
+CL-04264,Chile,Anserco,El Toro,10104759,388,6,nombre no calza
+CL-04267,Chile,La California,Floridor,10064989,141,3,nombre no calza
+CL-04278,Chile,Llanca,Yanca,10058697,749,1,nombre no calza
+CL-04279,Chile,Sin Nombre,San Bernardo,10059095,699,1,nombre no calza
+CL-04292,Chile,Sin Nombre,El Zapallo,10104903,500,3,nombre no calza
+CL-04293,Chile,Sin Nombre,El Zapallo,10104903,63,2,nombre no calza
+CL-04294,Chile,Sin Nombre,La Hermida,10059339,143,2,nombre no calza
+CL-04296,Chile,Flor del bosque,La Hermida,10059339,555,3,nombre no calza
+CL-04297,Chile,Sin Nombre,La Hermida,10059339,651,3,nombre no calza
+CL-04301,Chile,Sin Nombre,Las Lauchas,10059535,581,2,nombre no calza
+CL-04302,Chile,Sin Nombre,Las Lauchas,10059535,60,1,nombre no calza
+CL-04303,Chile,Sin Nombre,Las Lauchas,10059535,293,1,nombre no calza
+CL-04308,Chile,Sin Nombre,Codiciada,10105078,756,3,nombre no calza
+CL-04312,Chile,Gualtata,Unidentified Mine,10059554,541,1,nombre no calza
+CL-04313,Chile,Gualtata,Unidentified Mine,10059554,819,1,nombre no calza
+CL-04314,Chile,Troya,Los Panules,10059463,517,1,nombre no calza
+CL-04315,Chile,Libertad,Los Panules,10059463,564,1,nombre no calza
+CL-04325,Chile,Curiche,Alpina,10058555,553,3,nombre no calza
+CL-04326,Chile,Ñisñiles,Alpina,10058555,686,1,nombre no calza
+CL-04339,Chile,Locomotora,Profesora,10059439,718,1,nombre no calza
+CL-04340,Chile,Remolinos 1/5,Profesora,10059439,350,2,nombre no calza
+CL-04347,Chile,Libertad,Chimulca,10060009,553,4,nombre no calza
+CL-04348,Chile,Santa Inés,Condoriaco,10058175,712,2,nombre no calza
+CL-04349,Chile,Estrella,Condoriaco,10058175,930,1,nombre no calza
+CL-04351,Chile,Villarrica,Mercedes,10060136,989,1,nombre no calza
+CL-04352,Chile,Indígena,Mercedes,10060136,125,1,nombre no calza
+CL-04354,Chile,Santa Rosa,Mercedes,10060136,878,1,nombre no calza
+CL-04359,Chile,Sin Nombre,Sol,10058547,784,2,nombre no calza
+CL-04364,Chile,Mercedes Sur,Buen Viento,10105089,992,1,nombre no calza
+CL-04367,Chile,Violeta,Buen Viento,10105089,884,3,nombre no calza
+CL-04369,Chile,Esmeralda,Buen Viento,10105089,931,1,nombre no calza
+CL-04370,Chile,El Sol,Buen Viento,10105089,491,3,nombre no calza
+CL-04371,Chile,Fénix,Buen Viento,10105089,569,1,nombre no calza
+CL-04373,Chile,Marcelina,Buen Viento,10105089,565,1,nombre no calza
+CL-04374,Chile,Dos Hermanos,Buen Viento,10105089,763,1,nombre no calza
+CL-04376,Chile,Paulinas 1/5,Veterana,10059132,713,2,nombre no calza
+CL-04378,Chile,Ramona,Tesoro Escondido,10059247,564,1,nombre no calza
+CL-04380,Chile,Sin Nombre,Buen Viento,10105089,589,1,nombre no calza
+CL-04381,Chile,Sin Nombre,Buen Viento,10105089,775,1,nombre no calza
+CL-04395,Chile,Violeta,La Caldera,10058913,690,1,nombre no calza
+CL-04400,Chile,Santa Rosa de la Corina,Buena Esperanza,10059332,729,3,nombre no calza
+CL-04401,Chile,Buena Esperanza,Ema Luisa,10104814,755,3,nombre no calza
+CL-04426,Chile,Sin Nombre,Mercedes,10059149,573,1,nombre no calza
+CL-04428,Chile,Sin Nombre,Mercedes,10059149,784,1,nombre no calza
+CL-04429,Chile,Sin Nombre,Mercedes,10059149,726,1,nombre no calza
+CL-04430,Chile,Sin Nombre,Arqueros Cu Deposit,10068728,493,1,nombre no calza
+CL-04431,Chile,Sin Nombre,Arqueros Cu Deposit,10068728,549,1,nombre no calza
+CL-04432,Chile,Arqueros Sur,Arqueros Cu Deposit,10068728,825,1,nombre no calza
+CL-04433,Chile,Sin Nombre,Arqueros Cu Deposit,10068728,721,1,nombre no calza
+CL-04434,Chile,Sin Nombre,Arqueros Cu Deposit,10068728,939,1,nombre no calza
+CL-04444,Chile,Grande,Socorro I-Ii,10105020,399,1,nombre no calza
+CL-04447,Chile,2001,Vazquez,10059977,809,2,nombre no calza
+CL-04449,Chile,21 de Mayo,Dictadura,10104875,168,5,nombre no calza
+CL-04450,Chile,Sin Nombre,Andacollo,10058650,267,4,nombre no calza
+CL-04451,Chile,Veta Chilena,Andacollo,10058650,87,4,nombre no calza
+CL-04452,Chile,Vásquez,Dictadura,10104875,611,4,nombre no calza
+CL-04453,Chile,Teresa,Dictadura,10104875,637,5,nombre no calza
+CL-04454,Chile,Coca Cola,Poderosa Y Bienvenido,10058993,413,5,nombre no calza
+CL-04457,Chile,Maruchas,Manuel Arancibia,10059563,503,4,nombre no calza
+CL-04458,Chile,Las Placetas,Manuel Arancibia,10059563,938,1,nombre no calza
+CL-04459,Chile,Sin Nombre,Roxana,10059687,358,2,nombre no calza
+CL-04461,Chile,Tambor,Roxana,10059687,938,1,nombre no calza
+CL-04467,Chile,Mina Alta,Alto Del Romero Alfa,10059265,947,1,nombre no calza
+CL-04469,Chile,Bellavista,Dolores 1-10,10059273,661,1,nombre no calza
+CL-04473,Chile,Sin Nombre,San Carlos,10058689,649,1,nombre no calza
+CL-04474,Chile,Balmaceda,San Carlos,10058689,541,2,nombre no calza
+CL-04476,Chile,Algarrobilla Sur,San Carlos,10058689,890,1,nombre no calza
+CL-04479,Chile,Escondida,Santa Ines,10059295,388,1,nombre no calza
+CL-04489,Chile,Quebrada Las Trancas 1,Quebrada Las Tranias,10104863,632,1,nombre no calza
+CL-04490,Chile,Quebrada Las Trancas 2,Quebrada Las Tranias,10104863,682,1,nombre no calza
+CL-04508,Chile,El Dorado,El Sauce,10059088,412,2,nombre no calza
+CL-04516,Chile,Aguila,18 Mine,10059468,333,3,nombre no calza
+CL-04517,Chile,Victoria,San Vicente,10104949,240,1,nombre no calza
+CL-04519,Chile,Mina 18,18 Mine,10059468,868,1,nombre no calza
+CL-04520,Chile,Ciénagas,18 Mine,10059468,868,1,nombre no calza
+CL-04521,Chile,Ciénagas 1,Cienegas,10059762,876,1,nombre no calza
+CL-04522,Chile,Mina 23,Claritas 1 Al 6,10059686,643,2,nombre no calza
+CL-04523,Chile,Mina 21,Claritas 1 Al 6,10059686,847,2,nombre no calza
+CL-04525,Chile,Mina 17,Manuel Antonio Matta 17,10105006,949,1,nombre no calza
+CL-04529,Chile,San Antonio,Alto Del Porongo,10058823,289,3,nombre no calza
+CL-04530,Chile,Alto del Porongo,San Juan,10059272,589,2,nombre no calza
+CL-04531,Chile,Julieta,San Juan,10059272,654,2,nombre no calza
+CL-04532,Chile,Manto Bajo del Porongo,Manto Bajo Del Orongo,10059877,788,2,nombre no calza
+CL-04533,Chile,Las Gladys,Manto Bajo Del Orongo,10059877,717,1,nombre no calza
+CL-04554,Chile,Veta Blanca,La Higuera,10058109,202,1,nombre no calza
+CL-04555,Chile,Vetas Florida 3,La Higuera,10058109,148,1,nombre no calza
+CL-04556,Chile,Vetas Archipiélago 2,La Higuera,10058109,683,2,nombre no calza
+CL-04557,Chile,Vetas Estrella 2,La Higuera,10058109,296,1,nombre no calza
+CL-04558,Chile,Veta Llanquita,La Higuera,10058109,445,1,nombre no calza
+CL-04559,Chile,Sin Nombre,La Higuera,10058109,885,2,nombre no calza
+CL-04560,Chile,Veta Llanca,La Higuera,10058109,699,1,nombre no calza
+CL-04561,Chile,Veta San Juan,La Higuera,10058109,215,1,nombre no calza
+CL-04562,Chile,Veta Esmeralda,La Higuera,10058109,341,1,nombre no calza
+CL-04563,Chile,Vetas Durazno,La Higuera,10058109,682,1,nombre no calza
+CL-04564,Chile,Veta Caprichosa,La Higuera,10058109,451,1,nombre no calza
+CL-04565,Chile,Veta Diucas,La Higuera,10058109,515,1,nombre no calza
+CL-04566,Chile,Veta Hortaliza,La Higuera,10058109,635,1,nombre no calza
+CL-04567,Chile,Veta Cocinera,La Higuera,10058109,516,1,nombre no calza
+CL-04568,Chile,Veta Valenciana,La Higuera,10058109,850,1,nombre no calza
+CL-04569,Chile,Veta Amalia,La Higuera,10058109,680,1,nombre no calza
+CL-04572,Chile,Veta Sacramento,La Higuera,10058109,794,1,nombre no calza
+CL-04573,Chile,Sin Nombre,Santa Rosa,10058686,994,1,nombre no calza
+CL-04574,Chile,Veta Casas,La Higuera,10058109,921,1,nombre no calza
+CL-04575,Chile,Veta Ají,Santa Rosa,10058686,937,1,nombre no calza
+CL-04577,Chile,Rajos Norte,Santa Rosa,10058686,734,1,nombre no calza
+CL-04578,Chile,Veta Tránsito,Santa Rosa,10058686,558,1,nombre no calza
+CL-04580,Chile,Veta Almagres Norte,El Barco,10059086,628,2,nombre no calza
+CL-04581,Chile,Sin Nombre,Santa Rosa,10058686,668,1,nombre no calza
+CL-04582,Chile,Veta Federico,Santa Rosa,10058686,177,1,nombre no calza
+CL-04583,Chile,Desconocida,Sacramento,10058915,847,1,nombre no calza
+CL-04584,Chile,Tucúcara,Santa Rosa,10058686,411,1,nombre no calza
+CL-04585,Chile,La Chilenita,Gloria,10059334,596,2,nombre no calza
+CL-04593,Chile,Karina,La Chilenita,10059216,882,1,nombre no calza
+CL-04601,Chile,Violeta 1/7,Catalina 1-298,10059427,139,1,nombre no calza
+CL-04606,Chile,Fortuna,Cupido,10059606,951,1,nombre no calza
+CL-04607,Chile,Flor de María,Flor Maria,10059514,199,1,nombre no calza
+CL-04608,Chile,Macarena,Cupido,10059606,760,1,nombre no calza
+CL-04610,Chile,Violeta,Cupido,10059606,556,1,nombre no calza
+CL-04612,Chile,Sin Nombre,Daisy 1-100,10104972,502,1,nombre no calza
+CL-04619,Chile,Calandriaco,San Antonio,10059918,77,3,nombre no calza
+CL-04624,Chile,Santa Laura,San Lorenzo,10060104,494,2,nombre no calza
+CL-04625,Chile,Olivillo,La Gitanilla,10059230,910,1,nombre no calza
+CL-04637,Chile,Los Monitos,Violeta,10059335,603,2,nombre no calza
+CL-04643,Chile,Sin Nombre,Argentina,10059253,190,3,nombre no calza
+CL-04644,Chile,Las Tolitas,Union Y Manto Siete,10105101,394,5,nombre no calza
+CL-04645,Chile,Sin Nombre,Fortuna,10105065,88,3,nombre no calza
+CL-04647,Chile,Princesa,Florida,10060111,641,5,nombre no calza
+CL-04648,Chile,Los Tres Amigos,Florida,10060111,769,5,nombre no calza
+CL-04649,Chile,Poderosa,Florida,10060111,760,2,nombre no calza
+CL-04651,Chile,Pamela,Penazcosa,10058647,932,1,nombre no calza
+CL-04652,Chile,Manto grueso,Penazcosa,10058647,957,1,nombre no calza
+CL-04660,Chile,Vinchuca,Japonesa,10059258,765,3,nombre no calza
+CL-04662,Chile,Japonesa,Nuevo Brillador,10104848,600,3,nombre no calza
+CL-04664,Chile,Viñedo 4 1/18,Nuevo Brillador,10104848,911,1,nombre no calza
+CL-04665,Chile,Santa Rosita,Brillador Cu Mine,10096165,343,2,nombre no calza
+CL-04666,Chile,26 de Agosto,Brillador Cu Mine,10096165,680,2,nombre no calza
+CL-04667,Chile,Santa Lucía,Placeres,10104756,197,5,nombre no calza
+CL-04671,Chile,Campanillas,Cubana,10059561,241,4,nombre no calza
+CL-04677,Chile,La Sol,Corazon De Maria,10104675,530,1,nombre no calza
+CL-04680,Chile,Placeres,Cubana,10059561,563,3,nombre no calza
+CL-04685,Chile,Mariposa,La Escondida,10104658,887,1,nombre no calza
+CL-04688,Chile,Escondida,San Luis,10058642,454,5,nombre no calza
+CL-04692,Chile,Alto Aquí,San Ramon,10104821,272,3,nombre no calza
+CL-04693,Chile,San Luis,San Ramon,10104821,690,7,nombre no calza
+CL-04694,Chile,San Félix,Alto Aqui,10059373,321,4,nombre no calza
+CL-04695,Chile,Jamelas,Santa Filomena,10059802,587,4,nombre no calza
+CL-04696,Chile,Sin Nombre,Santa Filomena,10059802,438,4,nombre no calza
+CL-04697,Chile,Sin Nombre,Santa Filomena,10059802,336,4,nombre no calza
+CL-04698,Chile,Sin Nombre,Alto Aqui,10059373,362,4,nombre no calza
+CL-04699,Chile,Sin Nombre,Santa Filomena,10059802,227,3,nombre no calza
+CL-04700,Chile,La Verde,Santa Filomena,10059802,189,3,nombre no calza
+CL-04702,Chile,Bismark,Santa Filomena,10059802,336,3,nombre no calza
+CL-04703,Chile,Santa Rosa,Santa Filomena,10059802,371,2,nombre no calza
+CL-04704,Chile,San Ramón,Santa Filomena,10059802,510,3,nombre no calza
+CL-04706,Chile,Sin Nombre,Santa Filomena,10059802,748,2,nombre no calza
+CL-04707,Chile,Juanita,Santa Filomena,10059802,884,1,nombre no calza
+CL-04709,Chile,La Verde,Santa Filomena,10059802,962,1,nombre no calza
+CL-04724,Chile,Descubridora,Varilla,10058159,667,1,nombre no calza
+CL-04731,Chile,María Verónica 1/16,San Judas,10058959,633,1,nombre no calza
+CL-04735,Chile,La Industrial,Huachalalume,10059331,960,1,nombre no calza
+CL-04738,Chile,Sin Nombre,Rosario,10058923,612,1,nombre no calza
+CL-04741,Chile,San Judas,Rosario,10058923,124,1,nombre no calza
+CL-04759,Chile,Sin Nombre,Rincon De La Ortiga,10059889,828,1,nombre no calza
+CL-04787,Chile,Mina del Agua,Variola,10059898,983,1,nombre no calza
+CL-04790,Chile,Sin Nombre,Abundancia  Chile,10079705,303,1,nombre no calza
+CL-04791,Chile,Sin Nombre,Abundancia  Chile,10079705,487,1,nombre no calza
+CL-04802,Chile,Mantos Grandes,Manto Grande,10058828,933,1,nombre no calza
+CL-04805,Chile,Sin Nombre,Manto Del Agua,10059005,224,1,nombre no calza
+CL-04809,Chile,Sin Nombre,Manto Gray,10059969,349,1,nombre no calza
+CL-04812,Chile,Yume Vieja,Socavon Quebrada,10104902,887,1,nombre no calza
+CL-04816,Chile,Las Breas,Unidentified Mine,10059820,617,1,nombre no calza
+CL-04832,Chile,Sin Nombre,Unidentified Mine,10059560,367,1,nombre no calza
+CL-04841,Chile,Almendra,Diablo,10059093,601,2,nombre no calza
+CL-04846,Chile,Farellón,Florida,10059338,649,1,nombre no calza
+CL-04867,Chile,Sin Nombre,Sacate El Poncho,10104946,974,1,nombre no calza
+CL-04869,Chile,Sin Nombre,Sacate El Poncho,10104946,385,1,nombre no calza
+CL-04986,Chile,Petorca,Andina,10255176,745,3,nombre no calza
+CL-04987,Chile,San Agustín,Andina,10255176,608,2,nombre no calza
+CL-05062,Chile,Carretón,Lo Aguirre,10279661,695,1,nombre no calza
+CL-05273,Chile,El Grueso,Alcaparra,10104823,608,1,nombre no calza
+CL-05274,Chile,Verdejo,La Gallega,10105011,525,1,nombre no calza
+CL-05275,Chile,Nieve,San Jose,10059824,90,3,nombre no calza
+CL-05276,Chile,Esperanza 1-10,Porvenir,10058659,181,2,nombre no calza
+CL-05278,Chile,Sin Nombre,Fortunato,10104682,424,2,nombre no calza
+CL-05283,Chile,Llahuin,Los Brujos,10105048,753,2,nombre no calza
+CL-05285,Chile,India,Pejerrey,10058195,954,1,nombre no calza
+CL-05289,Chile,La Nena,Farelloncito,10059676,657,1,nombre no calza
+CL-05290,Chile,Dos Amigos,Inocente,10058698,660,1,nombre no calza
+CL-05296,Chile,Rapa Nui,Colo-Colo,10058927,755,2,nombre no calza
+CL-05297,Chile,Marquesa,La Justicia,10058750,814,3,nombre no calza
+CL-05300,Chile,La Mostaza,Las Granallas,10058892,859,1,nombre no calza
+CL-05306,Chile,Dos Amigos,Polvareda,10060019,156,2,nombre no calza
+CL-05310,Chile,Don Telmo,Marquesa,10059536,979,2,nombre no calza
+CL-05320,Chile,Los Sapos,La Violeta,10060061,530,2,nombre no calza
+CL-05334,Chile,Buena Esperanza,Tongo,10104984,393,6,nombre no calza
+CL-05335,Chile,Barrancon,Barracon,10059921,833,2,nombre no calza
+CL-05336,Chile,La Gloria,Nido De Condores,10105097,808,1,nombre no calza
+CL-05337,Chile,Cortavia,Romero,10059125,483,5,nombre no calza
+CL-05341,Chile,La Verde,Sara,10058677,191,2,nombre no calza
+CL-05344,Chile,Farellón Sánchez,Flamenca,10059081,203,3,nombre no calza
+CL-05346,Chile,Flamenca Grande,Favorecedora,10058719,596,2,nombre no calza
+CL-05374,Chile,Emanuel,Emmanuel,10059756,717,1,nombre no calza
+CL-05376,Chile,San Luis,Mina 9,10059117,936,1,nombre no calza
+CL-05381,Chile,Fortuna,Mina 6,10059705,752,1,nombre no calza
+CL-05382,Chile,Sin Nombre,Clementina,10060048,562,1,nombre no calza
+CL-05387,Chile,Sin Nombre,Transito-Magdalena,10110063,156,3,nombre no calza
+CL-05388,Chile,Tránsito - Magdalena,Carmelo,10059280,256,5,nombre no calza
+CL-05394,Chile,Cruz del Sur,Transito-Magdalena,10110063,697,4,nombre no calza
+CL-05395,Chile,Los Dos Grandes,Santa Ines,10058835,731,2,nombre no calza
+CL-05396,Chile,Carmelo,Yahito,10059476,414,3,nombre no calza
+CL-05397,Chile,La Segura,Calchona,10059642,94,2,nombre no calza
+CL-05401,Chile,Los Condores,Goldberg,10104932,658,6,nombre no calza
+CL-05412,Chile,Carbonera,La Mar,10059521,372,1,nombre no calza
+CL-05417,Chile,Alianza,Esperanza De Himpo,10060079,615,1,nombre no calza
+CL-05474,Chile,El Pedernal,Los Maquis,10058125,636,1,nombre no calza
+CL-05475,Chile,Damian,Escondida,10059107,539,2,nombre no calza
+CL-05480,Chile,El Bronce,El Carmen,10058200,203,2,nombre no calza
+CL-05487,Chile,Escondida,Rodrigo,10059237,637,2,nombre no calza
+CL-05489,Chile,California,Alaska,10059542,645,2,nombre no calza
+CL-05521,Chile,Carmen,Rafaela,10058735,748,1,nombre no calza
+CL-05523,Chile,Sin Nombre,Los Cristales-Los Castillos,10104712,921,1,nombre no calza
+CL-05524,Chile,Siete Machos,Santa Elena Y Machos,10060015,943,1,nombre no calza
+CL-05525,Chile,Jardin,Santa Elena Y Machos,10060015,575,1,nombre no calza
+CL-05528,Chile,Coligue,Morado,10059971,286,2,nombre no calza
+CL-05529,Chile,Retamilla,Retamilia,10059453,828,3,nombre no calza
+CL-05530,Chile,Los Quilos,Montoya,10104543,810,1,nombre no calza
+CL-05536,Chile,Sin Nombre,Los Burros,10058519,897,1,nombre no calza
+CL-05544,Chile,Jardin,Santa Elena Y Machos,10060015,799,3,nombre no calza
+CL-05545,Chile,Torno,Santa Elena Y Machos,10060015,432,1,nombre no calza
+CL-05548,Chile,Retamilla,Magdalena,10059698,446,2,nombre no calza
+CL-05549,Chile,Sin Nombre,Salinas,10059623,238,1,nombre no calza
+CL-05550,Chile,Retamilla,Magdalena,10059698,813,2,nombre no calza
+CL-05553,Chile,Sin Nombre,Retamilia,10059453,779,1,nombre no calza
+CL-05557,Chile,Sin Nombre,Retamilia,10059453,870,1,nombre no calza
+CL-05560,Chile,Sin Nombre,El Salto,10060139,636,1,nombre no calza
+CL-05620,Chile,Veta del Agua,Veta Agua,10058138,403,1,nombre no calza
+CL-05624,Chile,Margarita,Peumo-Rusa,10058133,401,4,nombre no calza
+CL-05626,Chile,San Antonio,Las Viscachas,10058522,689,1,nombre no calza
+CL-05627,Chile,Molle,Centinela,10106141,408,2,nombre no calza
+CL-05629,Chile,San Pedro,Suerte,10104647,624,1,nombre no calza
+CL-05632,Chile,Peumo,Guayacan,10058134,468,3,nombre no calza
+CL-05634,Chile,Chancleta,Peumo-Rusa,10058133,501,5,nombre no calza
+CL-05635,Chile,Mina Rusa,Guayacan,10058134,726,1,nombre no calza
+CL-05637,Chile,Farellon Delirio,Herminia,10058949,459,2,nombre no calza
+CL-05642,Chile,Centinela,Blanca,10060017,628,2,nombre no calza
+CL-05644,Chile,Union Restauradora,Serena,10058529,379,2,nombre no calza
+CL-05650,Chile,Rosario,Ladera,10104806,266,2,nombre no calza
+CL-05653,Chile,El Manzano,Florida Y Molino,10058533,579,1,nombre no calza
+CL-05659,Chile,Grupo Bonita,Veta Del Agua,10059624,504,1,nombre no calza
+CL-05673,Chile,Mantos de Catemu,Los Mantos,10068734,831,1,nombre no calza
+CL-05675,Chile,Farellones,Veta Del Agua-Katanga,10058952,773,1,nombre no calza
+CL-05686,Chile,Mina de Hierro,El Guanaco,10058956,930,1,nombre no calza
+CL-05687,Chile,Guanaco,Pronosticada,10104807,589,2,nombre no calza
+CL-05689,Chile,Balmaceda,Veta Grande,10058736,868,2,nombre no calza
+CL-05711,Chile,El Guindo,El Sauce,10058140,367,2,nombre no calza
+CL-05717,Chile,Montecristo,El Sauce,10058140,793,2,nombre no calza
+CL-05741,Chile,Los Bronces,Rio Blanco Cu Mine,10068481,652,1,nombre no calza
+CL-05744,Chile,El Teniente,Alcaparra,10104823,883,1,nombre no calza
+CL-05745,Chile,Quebrada Corgonia,San Jose,10059824,700,2,nombre no calza
+CL-05766,Chile,Quebrada Fundición Sector 2,Saturno Y Marte,10059975,985,1,nombre no calza
+CL-05786,Chile,Quebrada San Antonio,Constancia,10104706,326,2,nombre no calza
+CL-05788,Chile,Quebrada Alcaparrosa,Flamenca,10059081,589,3,nombre no calza
+CL-05790,Chile,Quebrada del Espino,Los Mantos,10058701,843,1,nombre no calza
+CL-05807,Chile,Tunga Norte,Clorinda,10059229,495,1,nombre no calza
+CL-05821,Chile,Quebrada La Aguada,Bonita,10060133,841,1,nombre no calza
+CL-05824,Chile,Río Illapel,Lavaderos,10058566,710,1,nombre no calza
+CL-05828,Chile,Quebrada Las Canas,Mina 46,10104955,227,2,nombre no calza
+CL-05834,Chile,Canelillo,La Segura,10059382,251,3,nombre no calza
+CL-05835,Chile,Canelillo Arriba,Transito-Magdalena,10110063,332,3,nombre no calza
+CL-05867,Chile,Los Castillos,Los Cristales-Los Castillos,10104712,537,1,otro punto quedo mas cerca del mismo dep_id
+CL-05914,Chile,La Africana,Dos Amigos,10059201,241,3,nombre no calza
+CL-05916,Chile,Rosicler,Dos Amigos,10059201,712,2,nombre no calza
+CL-05917,Chile,Yahito,La Segura,10059382,335,2,nombre no calza
+CL-05923,Chile,San Conrado III,Guitarra,10059896,451,4,nombre no calza
+CL-05925,Chile,Santa Ema,Goldberg,10104932,403,4,nombre no calza
+CL-05926,Chile,MINAS 44-45-66-67,Minas 43-68-69,10058755,820,1,nombre no calza
+CL-05929,Chile,Goldberg,Carmelo,10059280,451,4,nombre no calza
+CL-05941,Chile,Felicidad 2,Felicidad,10059243,685,3,otro punto quedo mas cerca del mismo dep_id
+CL-05958,Chile,Guayacán,La Leona,10065692,713,1,nombre no calza
+CL-05961,Chile,Abogado,La Leona,10065692,118,1,nombre no calza
+CL-05962,Chile,Los Quilos,La Leona,10065692,337,1,nombre no calza
+CL-05963,Chile,Andina,La Leona,10065692,666,2,nombre no calza
+CL-05965,Chile,Altamira,El Panal,10065689,425,1,nombre no calza
+CL-05966,Chile,Clavel y Rosa,Anita,10093313,478,1,nombre no calza
+CL-05967,Chile,Arizona,Anita,10093313,950,1,nombre no calza
+CL-05969,Chile,San José,La Leona,10065692,740,1,nombre no calza
+CL-05972,Chile,Nueva Fortuna,Anita,10093313,850,1,nombre no calza
+CL-05974,Chile,Arboleda,La Leona,10065692,981,1,nombre no calza
+CL-05981,Chile,Codiciada 1,La Leona,10065692,804,1,nombre no calza
+CL-05982,Chile,Porvenir,Piroska,10093312,860,1,nombre no calza
+CL-05983,Chile,Chula,Anita,10093313,494,1,nombre no calza
+CL-05988,Chile,Sarita,El Panal,10065689,554,1,nombre no calza
+CL-05989,Chile,El Canelo,El Panal,10065689,503,1,nombre no calza
+CL-05991,Chile,El Durazno,El Panal,10065689,733,1,nombre no calza
+CL-05998,Chile,Placilla,El Panal,10065689,927,1,nombre no calza
+CL-06000,Chile,Encanto,Piroska,10093312,827,1,nombre no calza
+CL-06022,Chile,San Pedro,Socavon Pichidegua,10065698,877,2,nombre no calza
+CL-06026,Chile,Dos Amigos,El Guindo,10065699,303,1,nombre no calza
+CL-06028,Chile,Por si acaso,Providencia,10093318,758,1,nombre no calza
+CL-06048,Chile,Mineral Almahue Viejo,Loma Chica,10065702,755,1,nombre no calza
+CL-06080,Chile,Las Cocinillas,El Marai,10065706,994,1,nombre no calza
+CL-06110,Chile,San Pedro de Catillo,San Pedro  Catillo,10078132,137,1,nombre no calza
+CL-06495,Chile,Lastarria,Lastarria,10065630,468,1,otro punto quedo mas cerca del mismo dep_id
+CL-06610,Chile,Río Baker,Occurrence,10093306,296,1,nombre no calza
+CL-06615,Chile,Escondida y Veta Negra,Escondida and Veta Negra,10065687,300,1,nombre no calza
+CL-06617,Chile,Arroyo Pedregoso,Arroyo Pedregoso,10065686,303,1,otro punto quedo mas cerca del mismo dep_id
+CL-06622,Chile,Las Piritas,El Toro,10065682,302,2,nombre no calza
+CL-07031,Chile,LINCE,Susana,10058034,314,1,nombre no calza
+CL-07046,Chile,TELEGRAFO 2300MASL,Codiciada,10057714,888,1,nombre no calza
+CL-07047,Chile,DON LUIS (ANDINA),Rio Blanco Cu Mine,10068481,699,1,nombre no calza
+CL-07060,Chile,ESCONDIDO,Pinky,10105026,467,1,nombre no calza
+CL-07062,Chile,IVAN ZAR,Ivan Mine,10057668,100,1,nombre no calza
+CL-07074,Chile,CACHIYUYO DE ORO,Carmen,10058178,632,1,nombre no calza
+CL-07083,Chile,AURORA DE LOLENCO,Florida Y Molino,10058533,757,1,nombre no calza
+CL-07101,Chile,EL BOLDO,Socavon Pichidegua,10065698,727,2,nombre no calza
+CL-07110,Chile,EL NEGRO,Parralina,10059958,784,2,nombre no calza
+CL-07115,Chile,EMILIA,Socavon Pichidegua,10065698,412,1,nombre no calza
+CL-07117,Chile,ESPERANZA,Mercedita,10105004,664,1,nombre no calza
+CL-07127,Chile,HUALLONGO,Parralina,10059958,784,2,nombre no calza
+CL-07137,Chile,LA VERDE,Santa Ines,10058930,328,1,nombre no calza
+CL-07151,Chile,LUISA,Rosario De Rengo,10065704,449,1,nombre no calza
+CL-07157,Chile,MINA 49,Mina 48,10105037,721,1,nombre no calza
+CL-07171,Chile,QUEBRADA PEREDONES,Paredones,10065694,587,1,nombre no calza
+CL-07179,Chile,SAN MANUEL,Dura Primera,10059895,835,1,nombre no calza
+CL-07184,Chile,SANTA ROSA,Loma Chica,10065702,277,1,nombre no calza
+CL-07198,Chile,BUENAVENTURA,Minas 1-2-3-4,10059352,80,1,nombre no calza
+CL-07203,Chile,EL ESPINO,Huayonguito,10104642,402,1,nombre no calza
+CL-07205,Chile,EL QUELON,Las Nipas,10058509,425,1,nombre no calza
+CL-07243,Chile,CALETA,Porfiada,10058289,890,1,nombre no calza
+CL-07247,Chile,CERRO TRAPECIO,Santa Fe,10058363,475,1,nombre no calza
+CL-07259,Chile,ESTACION LACALLE,Sonia,10058409,399,1,nombre no calza
+CL-07262,Chile,JUANITA  ARDENA,Andina,10058033,408,1,nombre no calza
+CL-07282,Chile,PIQUE LA EXPLORADORA,Pique De La Exploradora,10058711,643,1,nombre no calza
+CL-07287,Chile,PROGRESO,Elena,10059787,316,2,nombre no calza
+CL-07295,Chile,SALVADORA,Pique De La Exploradora,10058711,643,1,nombre no calza
+CL-07299,Chile,SAN PEDRO DE CACHIYUYO,Delirio,10059841,840,3,nombre no calza
+CL-07301,Chile,SIERRA ARGOMEDA,Escondida,10104521,841,1,nombre no calza
+CL-07316,Chile,SOCAVON,Confusion,10105083,814,2,nombre no calza
+PE-00046,Peru,Hilorico,Milo Mine,10068914,727,1,nombre no calza
+PE-00050,Peru,Virgen Del Carmen,Zarumilla 2  Mina,10026633,633,1,nombre no calza
+PE-00377,Peru,Paucarmarca-Veta Milka 1,Esperanza De Huasahuasi 1969 Y 1970  Prospecto,10025027,717,1,nombre no calza
+PE-00436,Peru,San Francisco,Pataz Gold 54,10068888,855,1,nombre no calza
+PE-00721,Peru,Consuelo - La Poderosa,Consuelo  Prospecto,10088575,543,1,nombre no calza
+PE-00755,Peru,Corvinón,Cerro Pelado Prospecto,10089012,267,2,nombre no calza
+PE-00827,Peru,El Pauco,Zarumilla 2  Mina,10026633,714,1,nombre no calza
+PE-00900,Peru,San Caetano,Katia  Denuncio,10026664,941,1,nombre no calza
+PE-01086,Peru,San Juan de Chorunga,Nueva Mercedes  Mina,10005725,674,2,nombre no calza
+PE-01223,Peru,Antakori,Los Tres Amigos,10096839,820,1,nombre no calza
+PE-01284,Peru,Loma De Pencas,Atahualpa  Mina,10088561,336,2,nombre no calza
+PE-01423,Peru,Huarasaca,Divino Luren No. 3 Mina,10086900,858,1,nombre no calza
+PE-01485,Peru,San Luis Gold,Campanario  Denuncio Por Relaves,10005686,728,1,nombre no calza
+PE-01552,Peru,Santa Filomena,Campanario  Denuncio Por Relaves,10005686,230,1,nombre no calza
+PE-01638,Peru,HUANCAPETI,Santa Elenita  Mina,10100579,916,2,nombre no calza
+PE-01639,Peru,HUANZALA,San Jose De Huan.,10304249,929,1,nombre no calza
+PE-01640,Peru,CONTONGA,La Inmaculada  Mina,10086782,592,1,nombre no calza
+PE-01658,Peru,SAN CRISTOBAL / CARAHUACRA,San Cristobal Mine - 5,10068783,588,1,nombre no calza
+PE-01666,Peru,AMERICANA,Eusta  Mina,10026596,751,2,nombre no calza
+PE-01667,Peru,CONDESTABLE,Raul Mine,10080329,878,1,nombre no calza
+PE-01694,Peru,TOROMOCHO,Anticona Y Condenado,10304099,295,1,nombre no calza
+PE-01699,Peru,CUAJONE,Cuajone Mine,10079723,982,2,otro punto quedo mas cerca del mismo dep_id
+PE-01701,Peru,TAJO NORTE,Colquijirca  Mina,10054888,665,1,nombre no calza
+PE-01770,Peru,PARAGSHA,Matagente,10133220,970,1,nombre no calza
+SGB-11619,Brasil,Morro Feio,Morro Feio-Hidrolandia,10279692,835,1,otro punto quedo mas cerca del mismo dep_id
+SGB-12263,Brasil,Fazenda Capanema,Ouro Fino,10158066,858,1,nombre no calza
+SGB-12327,Brasil,Congo Velho,Gong Soco,10304034,345,1,nombre no calza
+SGB-12328,Brasil,Águas Claras  Fazenda Morro Velho,Aquas Claras,10158260,870,2,nombre no calza
+SGB-12330,Brasil,Morro Velho - Mina Grande,Brazil Operations,10255394,131,1,nombre no calza
+SGB-13090,Brasil,Serras da Mutuca E José Vieira,Barreiro,10081068,768,1,nombre no calza
+SGB-13092,Brasil,Mutuca 2,Mutuca Ii,10078078,586,1,nombre no calza
+SGB-13096,Brasil,Fazenda Gorduras - Mutuca,Vargem Dos Oculos,10182790,512,1,nombre no calza
+SGB-13097,Brasil,Zoroastro,Vargem Dos Oculos,10182790,351,1,nombre no calza
+SGB-13104,Brasil,FazendaS do Engenho  Zoroastro Passos,Zoroastro Pasos,10255256,487,2,nombre no calza
+SGB-13112,Brasil,Fazenda do Galego,Santo Antonio,10255310,764,1,nombre no calza
+SGB-13139,Brasil,Saraiva,Inhotim,10206689,278,4,nombre no calza
+SGB-13140,Brasil,Esperança,Inhotim,10206689,358,4,nombre no calza
+SGB-13150,Brasil,Campos da Mangaba,Samambaia,10065468,892,1,nombre no calza
+SGB-13153,Brasil,Córrego do Feijão,Serradao,10182235,387,2,nombre no calza
+SGB-13157,Brasil,Fazenda Três Irmãos,Serradao,10182235,968,1,nombre no calza
+SGB-13161,Brasil,Serra do Tamanduá,Tamandua,10065469,968,1,otro punto quedo mas cerca del mismo dep_id
+SGB-13170,Brasil,Morro da Gama,Capitao Do Mato,10065474,333,1,nombre no calza
+SGB-13171,Brasil,Morro do Chapéu,Capitao Do Mato,10065474,787,1,nombre no calza
+SGB-13198,Brasil,Mina do Pico,Pico Do Itabirito,10182573,406,1,nombre no calza
+SGB-13199,Brasil,Sapecado,Mina Do Pico,10078077,333,1,nombre no calza
+SGB-13209,Brasil,Morro Grande,Ouro Fino,10158066,960,1,nombre no calza
+SGB-13212,Brasil,Serra Ouro Fino,Capanema,10084862,770,1,nombre no calza
+SGB-13222,Brasil,Aredes E Fazenda Água Quente,Varzea Do Lopes,10118086,536,1,nombre no calza
+SGB-13223,Brasil,Várzea dos Lopes,Varzea Do Lopes,10118086,836,1,nombre no calza
+SGB-13225,Brasil,Várzea do Lopes,Varzea Do Lopes,10118086,710,1,otro punto quedo mas cerca del mismo dep_id
+SGB-13244,Brasil,Vigia,Fabrica,10078067,595,1,nombre no calza
+SGB-13250,Brasil,Lagoa Casa Velha  Itacolomi,Casa De Pedra,10078079,225,1,nombre no calza
+SGB-13277,Brasil,Cumbé,Dom Bosco Map - Unnamed,10157867,877,1,nombre no calza
+SGB-13278,Brasil,Serra do Delgado,Dom Bosco Map - Unnamed,10207076,931,1,nombre no calza
+SGB-13279,Brasil,Córrego Papa-Cobra,Dom Bosco Map - Unnamed,10157867,878,1,nombre no calza
+SGB-13453,Brasil,Mina de Gabirobas,Faria,10064764,196,2,nombre no calza
+SGB-13454,Brasil,Mina da Gaia,Faria,10064764,841,2,nombre no calza
+SGB-13455,Brasil,Faria Ou Mina do Faria,Gaia,10105322,609,2,nombre no calza
+SGB-13459,Brasil,Morro da Glória,Faria,10064764,549,2,nombre no calza
+SGB-13462,Brasil,Mina do Urubu,Urubu,10064788,556,1,otro punto quedo mas cerca del mismo dep_id
+SGB-13486,Brasil,Serra da Cata Branca,Cata Branca,10105315,896,1,otro punto quedo mas cerca del mismo dep_id
+SGB-13578,Brasil,Fazenda Capanema  Campo do Rocha,East of Campo Do Rocha,10064769,828,1,nombre no calza
+SGB-13956,Brasil,Quebra Ossos - Serra do Caraça  Serra da Boa Vista,Picarrao Mine,10158363,751,1,nombre no calza
+SGB-13957,Brasil,Boa Vista III,Picarrao Mine,10158363,537,1,nombre no calza
+SGB-13958,Brasil,Machados - Catas Altas,Pitangui,10064759,508,2,nombre no calza
+SGB-13959,Brasil,Mina Tamanduá,Pitangui,10158337,841,2,nombre no calza
+SGB-14008,Brasil,Cubas,Sao Jorge,10064765,324,1,nombre no calza
+SGB-14036,Brasil,Cata Preta,Cata Preta,10105321,890,1,otro punto quedo mas cerca del mismo dep_id
+SGB-14074,Brasil,Ribeirão do Carmo,Maquine,10109580,622,1,nombre no calza
+SGB-14080,Brasil,Córrego Seco,Morro Redondo,10064779,187,2,nombre no calza
+SGB-14081,Brasil,Ribeirão do Carmo - Mata Cavalo,Mata Cavalos,10064793,723,1,nombre no calza
+SGB-14082,Brasil,Mata Cavalo (Mina da Passagem),Mata Cavalos,10064793,768,1,nombre no calza
+SGB-14085,Brasil,Mina do Taquaral,Bom Jesus Das Flores,10105234,447,2,nombre no calza
+SGB-14087,Brasil,Morro de Santo Antônio,Passagem De Mariana,10038286,123,2,nombre no calza
+SGB-14305,Brasil,Gongo Soco,Gongo Socco Mine,10103650,463,1,nombre no calza
+SGB-14355,Brasil,Serra dos Lourenços,Corrego Feijao-Cafe,10066461,360,1,nombre no calza
+SGB-14905,Brasil,Fazenda Gongo Soco,Gongo Soco Gold Mine,10064758,637,1,nombre no calza
+SGB-14907,Brasil,Serra Geral,Gong Soco,10304034,332,1,nombre no calza
+SGB-14917,Brasil,Córrego da Serra (Mangabeiras),Mina De Aguas Claras,10078081,328,2,nombre no calza
+SGB-14927,Brasil,Fazenda do Arraial Velho de Santo Antônio,Nova Lima Map - Unnamed,10207269,115,1,nombre no calza
+SGB-14942,Brasil,Camará 1,Camara Mine,10064767,694,1,nombre no calza
+SGB-14951,Brasil,Roça Grande 2,Luis Soares Mine,10064768,952,1,nombre no calza
+SGB-14956,Brasil,Fazenda Geriza - Morro da Mina,Ojeriza,10064791,876,1,nombre no calza
+SGB-14959,Brasil,Fazenda Geriza - Vai-Vém,Ojeriza,10064791,150,1,nombre no calza
+SGB-14969,Brasil,Furnas do Cutão - Fernandes,Fernandes,10062057,667,1,otro punto quedo mas cerca del mismo dep_id
+SGB-14993,Brasil,Catita (Lau  Dreno  Meio  Marimbondo  Bezerro E Fc,Juca Vieira,10064792,504,1,nombre no calza
+SGB-15011,Brasil,José Fernandes,Adao,10064789,622,1,nombre no calza
+SGB-15015,Brasil,Ouro Fino de Baixo (Fazenda Chico Rosa),Adao,10064789,495,1,nombre no calza
+SGB-15016,Brasil,Córrego do Teixeira,Adao,10064789,343,1,nombre no calza
+SGB-15105,Brasil,Espírito Santo,Espirito Santo,10064785,695,1,otro punto quedo mas cerca del mismo dep_id
+SGB-15106,Brasil,Corpo E/W,Espirito Santo,10064785,705,1,nombre no calza
+SGB-15107,Brasil,Sumidouro,Espirito Santo,10064785,642,1,nombre no calza
+SGB-15108,Brasil,Santa Cruz,Espirito Santo,10064785,670,3,nombre no calza
+SGB-15109,Brasil,Santa Catarina,Espirito Santo,10064785,887,1,nombre no calza
+SGB-16415,Brasil,Periquito,Piriquito,10255597,975,1,nombre no calza
+SGB-16416,Brasil,Esmeril,Piriquito,10255597,118,2,nombre no calza
+SGB-16417,Brasil,Onça,Periquito,10081069,305,5,nombre no calza
+SGB-16421,Brasil,Camarinha Ou Barro Branco,Chacrinha,10230927,298,3,nombre no calza
+SGB-16431,Brasil,Fazenda Morro Agudo,Pe De Serra,10288163,697,1,nombre no calza
+SGB-16439,Brasil,Cururu,Morro Da Agua Limpa,10303803,826,1,nombre no calza
+SGB-16451,Brasil,Paredão,Periquito,10081069,930,1,nombre no calza
+SGB-16464,Brasil,Goiabeiras Ou Capitão Taylor,Sao Bento,10107187,789,1,nombre no calza
+SGB-16469,Brasil,Mina de Pedra,Santa Quitera,10064776,748,1,nombre no calza
+SGB-16470,Brasil,Santa Quitéria (Anomalias I E II),Santa Quitera,10064776,402,1,nombre no calza
+SGB-16471,Brasil,Jambeiro,Santa Quitera,10064776,596,1,nombre no calza
+SGB-16472,Brasil,João Peba,Santa Quitera,10064776,231,1,nombre no calza
+SGB-16473,Brasil,Chaminé,Santa Quitera,10064776,522,1,nombre no calza
+SGB-16486,Brasil,Paratudo E Muro,Morro Dona Ana Mine,10303840,636,1,nombre no calza
+SGB-16487,Brasil,Boquinha,Morro Dona Ana Mine,10303840,456,1,nombre no calza
+SGB-16497,Brasil,Morro da Mina - Patrimônio Ou Florália,Pary,10105233,785,1,nombre no calza
+SGB-16509,Brasil,Brucutu (Serra do Tamanduá),Brucutu,10105319,574,1,otro punto quedo mas cerca del mismo dep_id
+SGB-16514,Brasil,Santana,Itabira Do Matto Dentro,10106873,406,1,nombre no calza
+SGB-17052,Brasil,Fazenda Pombos/ São José da Vila Nova,Fazenda Pombos De Anage Emerald,10069085,429,1,nombre no calza
+SGB-18273,Brasil,Fazenda Passagem,Boa Vista,10066972,333,1,nombre no calza
+SGB-18296,Brasil,Fazenda Monte Alegre,Minas De Monte Alegre  Lajedo,10061763,564,1,nombre no calza
+SGB-19120,Brasil,Fazenda. Bomba / Serra das Éguas,Cabeceiras,10065520,973,1,nombre no calza
+SGB-19129,Brasil,Fazenda Salgado,Cabeceiras,10065520,942,1,nombre no calza
+SGB-19130,Brasil,Cabeceiras/Serra das Éguas,Coite,10065522,965,2,nombre no calza
+SGB-19243,Brasil,Cedro de Santa Ifigenia,Pedra Preta Manganese,10069081,910,1,nombre no calza
+SGB-19254,Brasil,Covao,Licinio De Almeida Region,60001617,150,1,nombre no calza
+SGB-19293,Brasil,Fazenda Olho D\u0027Agua,Fazenda Olhos D'Agua,10066888,992,1,nombre no calza
+SGB-19300,Brasil,Estrada Carnaíba de Baixo,Candelaria,10066875,566,1,nombre no calza
+SGB-19343,Brasil,Gangolim (Morro Vermelho),Bananeira,10100907,633,1,nombre no calza
+SGB-19749,Brasil,Água Doce Norte,Alvo Antas Iii,10065494,684,3,nombre no calza
+SGB-19751,Brasil,Antas II,Alvo Antas Iii,10065494,593,3,otro punto quedo mas cerca del mismo dep_id
+SGB-20930,Brasil,Morro Testa Branca,Campe Alegre De Lourdes,60001508,544,1,nombre no calza
+SGB-20992,Brasil,Fazenda Pau Ferro/Barreiro,Minas De Pau Ferro,10061767,373,1,nombre no calza
+SGB-21021,Brasil,Brejo Grande da Martinha/ Galena,Brejinho,10066960,462,1,nombre no calza
+SGB-21414,Brasil,Fazenda Várzea - Brejo Seco,Sao Joao Do Piaui,10079625,400,1,nombre no calza
+SGB-23181,Brasil,Mina Diniz,Diniz  Sabuji  Retiro,10111501,878,1,nombre no calza
+SGB-24980,Brasil,Maratauna  Macacos,Martauna  Macacos,10060809,789,1,nombre no calza
+SGB-25042,Brasil,Rio Gurgueia,Rio Gargueia,10107062,826,1,nombre no calza
+SGB-25268,Brasil,Maratauna  Macacos,Martauna  Macacos,10060809,269,1,nombre no calza
+SGB-26211,Brasil,Serra Sul - 1,Carajas Serra Sul,10060906,809,1,nombre no calza
+SGB-27239,Brasil,R. Branco (Serra de Caracarai),Rio Branco,10060629,239,1,nombre no calza
+SGB-27244,Brasil,Garimpo Mocidade (Serra do Ajarani),Garimpo Mocidade  Serra Do Ajarni,10060628,237,1,nombre no calza
+SGB-27372,Brasil,Rio Paru,Rio Para,10060623,251,1,nombre no calza
+SGB-33655,Brasil,Fazenda Bela Vista,Abrigo,10060830,303,1,nombre no calza
+SGB-33684,Brasil,Morro de Peba,Pindoba  Mazagao,10107059,303,1,nombre no calza
+SGB-3796,Brasil,Segundo Linha Torrens,Nossa Senhora Do Carmo,10107226,728,1,nombre no calza
+SGB-39964,Brasil,Cerro do Martins,Minas Luis - Uruguai and Cemiterio,10061808,370,1,nombre no calza
+SGB-40320,Brasil,Jenipapo (Rio Piauí)/Cubango,Itinga,10023251,354,1,nombre no calza
+SGB-40895,Brasil,Mina de Morro Agudo,Paracatuzn,10263886,575,1,nombre no calza
+SGB-4182,Brasil,Cerro da Arvore,Mina Serro D Arvore,10304387,731,1,nombre no calza
+SGB-49893,Brasil,Mina do Recoa,Alto Piria  Rio Gurupi,10060810,953,1,nombre no calza
+SGB-53712,Brasil,Lavra do João Rodrigues (Sant,Itinga,10023251,481,1,nombre no calza
+SGB-53716,Brasil,Lavra do Jorge II (Jenipapo),Itinga,10023251,857,1,nombre no calza
+SGB-53717,Brasil,Lavra do Orozinho (Jenipapo),Itinga,10023251,987,1,nombre no calza
+SGB-57896,Brasil,Rio Sereno,Rio Manuel Alves,10061751,968,1,nombre no calza
+SGB-57931,Brasil,Rio Manoel Alves,Rio Manuel Alves,10061751,244,1,nombre no calza
+SGB-5839,Brasil,Corrego de Ouro,Sanchez,10066326,443,1,nombre no calza
+SGB-60302,Brasil,Catirino II,Mina Bodo,10182552,469,1,nombre no calza
+SGB-60328,Brasil,Malhada Vermelha II,Queimada  Riachao,10111500,796,1,nombre no calza
+SGB-60345,Brasil,Izidoro III,Queimada  Riachao,10111500,800,1,nombre no calza
+SGB-60492,Brasil,Barriguda,Boqueirao,10061728,653,1,nombre no calza
+SGB-60516,Brasil,Chupador V,Chupador  Trapia  Cacador,10061732,144,1,nombre no calza
+SGB-60517,Brasil,Chupador IV,Chupador  Trapia  Cacador,10061732,586,1,nombre no calza
+SGB-6060,Brasil,Macuco,Santa Fe,10066330,876,1,nombre no calza
+SGB-64936,Brasil,700m a NE de Quinturaré,Dinheiro,10105238,862,1,nombre no calza
+SGB-64937,Brasil,400m a norte de Quinturaré,Dinheiro,10105238,960,1,nombre no calza
+SGB-64970,Brasil,Quinturaré,Dinheiro,10105238,255,1,nombre no calza
+SGB-65056,Brasil,10 7 km a N de Frei Martinho,Malhada Limpa Tungsten,10069056,972,1,nombre no calza
+SGB-65182,Brasil,Serrinha,Malacacheta,10062091,909,1,nombre no calza
+SGB-65188,Brasil,Várzea da Cruz,Ajo Patrimonio,10061741,839,1,nombre no calza
+SGB-65189,Brasil,1km a NE de Pocinho,Ajo Patrimonio,10061741,550,1,nombre no calza
+SGB-65190,Brasil,500m a W de Cachoeirinha,Ajo Patrimonio,10061741,742,1,nombre no calza
+SGB-65191,Brasil,500m a NW de Cachoeirinha,Ajo Patrimonio,10061741,834,1,nombre no calza
+SGB-65192,Brasil,1 7km a NW de Cachoeirinha,Ajo Patrimonio,10061741,781,1,nombre no calza
+SGB-65203,Brasil,Pocinho,Ajo Patrimonio,10061741,994,1,nombre no calza
+SGB-65482,Brasil,PEDRA COMPRIDA,Campe Alegre De Lourdes,60001508,503,1,nombre no calza
+SGB-67496,Brasil,Plato do N3.,Carajas Serra Norte,10060907,664,1,nombre no calza
+SGB-67671,Brasil,Garimpo Natal/ Rio Jamanxin,Rio Jamanxim,10107043,227,1,nombre no calza
+SGB-67740,Brasil,Cava do Chicão,Garimpo Sao Domingos,10060718,502,1,nombre no calza
+SGB-67751,Brasil,Cava na frente da serra do liso.,Garimpo Sao Domingos,10060718,844,1,nombre no calza
+SGB-67773,Brasil,Água Branca  frente do Cesar,Garimpo Sao Domingos,10060718,771,1,nombre no calza
+SGB-67774,Brasil,Água Branca  frente do João Boroca,Garimpo Sao Domingos,10060718,934,1,nombre no calza
+SGB-67783,Brasil,Cabeceiras do Rio Tocantins,Cabaceiras Do Tocantins,10060717,228,1,nombre no calza
+SGB-67839,Brasil,Igarapé São João,Cabaceiras Do Tocantins,10060717,947,1,nombre no calza
+SGB-67878,Brasil,Água branca  frente serra do liso,Garimpo Sao Domingos,10060718,847,1,nombre no calza
+SGB-67884,Brasil,Água branca  frente do Kléber,Garimpo Sao Domingos,10060718,802,1,nombre no calza
+SGB-67885,Brasil,Água branca  frente do chicão,Garimpo Sao Domingos,10060718,513,1,nombre no calza
+SGB-67899,Brasil,Cava do servico do Kleber  próximo da localidade Água Branca,Garimpo Sao Domingos,10060718,725,1,nombre no calza
+SGB-67900,Brasil,Alvo de sondagem no Depósito Água Branca (Alvo Serra da Abelha)  a sul da localidade homônima,Garimpo Sao Domingos,10060718,741,1,nombre no calza
+SGB-68073,Brasil,Mina de Morro Agudo Entrada da mina subterrânea.,Paracatuzn,10263886,620,1,nombre no calza
+SGB-68853,Brasil,Alto do Teles\\Barra do Flecha,Maracuja,10065420,931,1,nombre no calza
+SGB-68854,Brasil,Serra Branca,Maracuja,10065420,534,1,nombre no calza
+SGB-68856,Brasil,Alto Cafubá,Maracuja,10065420,710,1,nombre no calza
+SGB-68920,Brasil,Mina do Diniz / Sít. Diniz,Diniz  Sabuji  Retiro,10111501,812,1,nombre no calza
+SGB-68939,Brasil,PB-325. Timbaúba,Timbauba  Alto Alegre,10061742,902,1,nombre no calza
+SGB-69023,Brasil,Sítio Carnaúba,Acauan,10110204,911,1,nombre no calza
+SGB-69024,Brasil,Sítio Carnaúba,Acauan,10110204,905,1,nombre no calza
+SGB-69095,Brasil,Entrada de um túnel usado pelos garimpeiros para extração de scheelita.,Abrigo,10060830,457,1,nombre no calza
+SGB-69096,Brasil,Entrada de um túnel usado pelos garimpeiros para extração de scheelita,Abrigo,10060830,457,1,nombre no calza
+SGB-70542,Brasil,Fazenda Pomba  Serra das Éguas,Cabeceiras,10065520,263,1,nombre no calza
+SGB-70543,Brasil,Jatobá  Serra das Eguas,Cabeceiras,10065520,317,1,nombre no calza
+SGB-70563,Brasil,Serra das Eguas  IBAR,Cordeiro,10065521,484,1,nombre no calza
+SGB-70643,Brasil,Ponto a 1.260 km SE  da Fazenda Brumado.,Varzea Comprida,10066882,265,1,nombre no calza
+SGB-70644,Brasil,Ponto a 1.8 km a SE da Fazenda Brumado.,Varzea Comprida,10066882,720,1,nombre no calza
+SGB-70648,Brasil,Lagartixa.,Canavieiras Mine,10065234,745,1,nombre no calza
+SGB-70775,Brasil,próximo ao morro da Glória  uma lavra abandonada,Faria,10064764,779,2,nombre no calza
+SGB-70794,Brasil,MICON,Picarrao Mine,10158363,918,1,nombre no calza
+SGB-70796,Brasil,Mina dos Machados,Pitangui,10064759,528,2,nombre no calza
+SGB-70798,Brasil,Mina do Jambeiro,Santa Quitera,10064776,541,1,nombre no calza
+SGB-70826,Brasil,Mina inativa Camará,Camara Mine,10064767,689,1,nombre no calza
+SGB-70828,Brasil,Cava Serra Paraíso,Cutao,10064766,744,1,nombre no calza
+SGB-70830,Brasil,Fazenda Geriza  entrada da escavação Geriza,Ojeriza,10064791,162,1,nombre no calza
+SGB-70834,Brasil,Estrada de ferro desativada próximo ao bairro Pompéu,Cuiba,10064757,856,1,nombre no calza
+SGB-70836,Brasil,Mina Ouro Fino  na Fazenda Ouro Fino,Adao,10064789,397,1,nombre no calza
+SGB-70953,Brasil,Brejo Grande da Martinha / Morro da Galena,Brejinho,10066960,693,1,nombre no calza
+SGB-71284,Brasil,3 Km em linha reta do ponto JK-308,Serra De Buritirama,10060664,520,1,nombre no calza
+SGB-71322,Brasil,Galeria Mina do Lajeado. Direção da galeria: N230,Lageado Lead-Zinc Deposit,10069023,969,1,nombre no calza
+SGB-71643,Brasil,Açude Segredo,Fazenda Pombos De Anage Emerald,10069085,746,1,nombre no calza
+SGB-71644,Brasil,Fazenda Pombos/São José da Vila Nova,Fazenda Pombos De Anage Emerald,10069085,395,1,nombre no calza
+SGB-73773,Brasil,Garimpo da Bicota,Unknown,10038274,691,1,nombre no calza
+SGB-73948,Brasil,Setor S1S2 - Praça,Fazenda Praca,10066919,948,1,nombre no calza
+SGB-74956,Brasil,Mina Timbopeba,Miguel Congo,10065467,743,1,nombre no calza
+SGB-75422,Brasil,Velha Canadá,Garimpo Canada,10107230,402,1,nombre no calza
+SGB-7755,Brasil,Jacaraípe (Capuba),Jacareipe,10061778,369,1,nombre no calza
+SGB-7848,Brasil,Campo do Agostinho,Pocos De Caldas,60001615,435,1,nombre no calza
+SGC-1573,Colombia,Prospecto La Vega,La Vega Prospect,10066013,0,1,nombre no calza
+SGC-1654,Colombia,No Indicado_15_0007,Moniquira,10158350,0,1,nombre no calza
+SGC-3171,Colombia,No Indicado_15_0142,Tunja,10206597,0,1,nombre no calza
+SGC-3376,Colombia,La Armenia,La Armenio Prospect,10065412,939,1,nombre no calza
+SGC-3379,Colombia,La Palma_2,La Palma Mine,10065413,0,2,nombre no calza
+SGC-3393,Colombia,Mina Chorroseco,Chorroseco Mine,10064725,0,1,nombre no calza
+SGC-3418,Colombia,Mina La Cascada,Cascade Prospect,10065409,722,1,nombre no calza
+SGC-3419,Colombia,Mina La Coqueta,Cascade Prospect,10065409,874,1,nombre no calza
+SGC-3430,Colombia,Mina El Porce,El Salto Occurrence,10065389,740,2,nombre no calza
+SGC-3432,Colombia,Mina San Antonio,San Antonio Mine,10099540,0,1,nombre no calza
+SGC-3433,Colombia,Mina Santafé_tunel1,Santa Fe Mine,10065390,225,1,nombre no calza
+SGC-3437,Colombia,MinaLa Pedrera,La Pedrera Mine,10065391,0,1,nombre no calza
+SGC-3441,Colombia,Mina La Maruja,Marmato Mines,60001267,667,1,nombre no calza
+SGC-3446,Colombia,La Venturosa,El Vergel Prospect,10065360,789,1,nombre no calza
+SGC-3481,Colombia,Mina San Francisco,San Francisco Mine,10065380,684,1,nombre no calza
+SGC-3501,Colombia,El Corozo 1,El Corozo Occurrence,10065415,0,1,nombre no calza
+SGC-3509,Colombia,La Pola,La Gallera Mine,10065377,970,2,nombre no calza
+SGC-3512,Colombia,Mina La Selva,La Gironda Prospect,10065378,730,1,nombre no calza
+SGC-3529,Colombia,El Retiro,California Mine,10065401,493,1,nombre no calza
+SGC-3532,Colombia,Finca La Selva,La Selva Farm,10066103,0,1,nombre no calza
+SGC-3563,Colombia,Toldafría,California Mine,10065401,759,1,nombre no calza
+SGC-3965,Colombia,Minas de zinc El Rincón,Quebrada Negra and Rio Rucia,10099595,229,2,nombre no calza
+SGC-422,Colombia,Santa Teresa,Santa Rita Mines,60001371,340,1,nombre no calza
+SGC-4292,Colombia,Cocunche_Nimaima,Cocunche Prospect,10065993,0,2,nombre no calza
+SGC-4295,Colombia,San Miguel_Pacho,Near Yayata Bridge,10066028,0,1,nombre no calza
+SGC-4847,Colombia,Bocas Río Tutunendo,San Juan and Atrato Rivers District,60000640,571,2,nombre no calza
+SGC-5233,Colombia,Minas de sal de Upín,Cumural Y Upin,10066093,656,1,nombre no calza
+SGC-5312,Colombia,Comunidad Minera Aurora,Payan Mining District,60001480,184,1,nombre no calza
+SGC-5480,Colombia,Q. El Tuto,Canada El Tuto,10133646,761,1,nombre no calza
+SGC-5595,Colombia,Umpala,El Mirto,10133065,839,1,nombre no calza
+SGC-5601,Colombia,Móngora,California-Vetas Gold District,60001586,388,11,nombre no calza
+SGC-5616,Colombia,Mina La Sonora,Santa Clara,10099640,181,4,nombre no calza
+SGC-5619,Colombia,El Cinabrio,Quindio,10105365,861,1,nombre no calza
+SGC-5620,Colombia,La Colosa,San Antonio,10066734,431,1,nombre no calza
+SGC-5630,Colombia,Proyecto Santa Ana,La Manta,10099613,244,3,nombre no calza
+SGC-5639,Colombia,Mina La Siberia,El Rubi,10066725,855,1,nombre no calza
+SGC-5644,Colombia,Mina El Gran Porvenir,El Toro,10066588,742,3,nombre no calza
+SGC-5672,Colombia,Mina Las Animas,El Pensil,10066693,279,7,nombre no calza
+SGC-5675,Colombia,Mina El Sapo,Venecia,10066004,394,4,nombre no calza
+SGC-5876,Colombia,Esmeralda_1,Rio Asnazu,10066683,265,1,nombre no calza
+SGC-6005,Colombia,Minidragos_Qda. Nicua,Santa Cruz,10066557,905,1,nombre no calza
+SGC-6018,Colombia,Mina De Hierro,Alegrias,10066647,717,1,nombre no calza
+SGC-6043,Colombia,San Luis,Las Penitas,10066638,709,1,nombre no calza
+SGC-6044,Colombia,Plata Vieja,Montecristo,10066133,400,2,nombre no calza
+SGC-6050,Colombia,La Cabrera,Colombia,10066626,299,1,nombre no calza
+SGC-6061,Colombia,El Concho,Las Juanitas,10066569,142,1,nombre no calza
+SGC-6067,Colombia,El Carmen,Santa Helena,10066575,371,1,nombre no calza
+SGC-6075,Colombia,Santa Cruz,El Cirpe,10066585,574,3,nombre no calza
+SGC-6077,Colombia,Charco Azul,Charzo Azul,10066591,564,1,nombre no calza
+SGC-6078,Colombia,Purnio,La Minera,10066623,317,2,nombre no calza
+SGC-6293,Colombia,Mina La Golondrina,Marmato Mines,60001267,890,1,nombre no calza
+SGC-6400,Colombia,No Indicado_73_0017,Venecia Prospect,10066063,887,1,nombre no calza
+SGC-6427,Colombia,Mina Beto,Morro Gacho Mines,10064636,920,1,nombre no calza
+SGC-6470,Colombia,Montecristo,La Cocina,10066729,257,4,nombre no calza
+SGC-6475,Colombia,La Morena,El Eden Mine,10065348,824,1,nombre no calza
+SGC-6513,Colombia,Yarumalito,Valparaiso-Caramanta Mines,60001367,612,1,nombre no calza
+SGC-655,Colombia,Cañaveral_1,North Angostura Mines,60001399,649,1,nombre no calza
+SGC-716,Colombia,Santa Gertudis,La Trinidad Mines,10064589,340,1,nombre no calza
+SGC-749,Colombia,San Joaquín1,San Joaquin Mines,60001402,0,1,nombre no calza
+SGC-77,Colombia,La Esmeralda,La Fortuna Mines,60001444,703,1,nombre no calza
+SGC-772,Colombia,Mina Orofino,Palmira Mine,10065414,626,1,nombre no calza
+SGC-773,Colombia,Río Nechí (Zaragoza-Nechí),Cuturu Property,10066110,407,1,nombre no calza
+SGC-816,Colombia,La Petronila_Guadalupe,San Juan Nepomuceno Mines,10062466,795,1,nombre no calza
+SGC-828,Colombia,Monserrate,Quebrada Arriba Mines,60001447,858,1,nombre no calza
+SGC-886,Colombia,No Indicado_05_0036,Santa-Elena-Las Palmas Area,10065966,837,1,nombre no calza
+SGC-895,Colombia,San Miguel 1,South San Carlos Mines,60001449,585,1,nombre no calza
+SGC-9,Colombia,Finca El Aguacate,Purima Mines,60001453,388,1,nombre no calza
+SGC-941,Colombia,San Andrés 2,Argelia Mines,60001459,909,1,nombre no calza
+SGC-984,Colombia,Mina El Limón,La Salada   El Silencio,10206241,426,1,nombre no calza

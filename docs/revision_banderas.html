@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Revision de banderas - Visor de Yacimientos</title>
+<style>
+  :root { --fondo:#fcfcfb; --texto:#23221f; --borde:#dcdbd4; --panel:#fff; }
+  body.oscuro { --fondo:#1b1a18; --texto:#eceae4; --borde:#3a3835; --panel:#232220; }
+  body { margin:0; padding:20px 24px 60px; background:var(--fondo); color:var(--texto);
+         font:14px/1.45 system-ui, "Segoe UI", sans-serif; }
+  h1 { font-size:19px; margin:0 0 4px; }
+  p.sub { margin:0 0 6px; color:#8a877e; font-size:13px; }
+  .aviso { max-width:780px; margin:12px 0 18px; padding:10px 13px; border:1px solid var(--borde);
+           border-radius:7px; background:var(--panel); font-size:13px; }
+  .barra { margin:0 0 18px; }
+  button { font:inherit; font-size:13px; padding:6px 13px; border:1px solid var(--borde);
+           border-radius:6px; background:var(--panel); color:var(--texto); cursor:pointer; }
+  #hoja { display:grid; gap:12px;
+          grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); }
+  .celda { margin:0; padding:9px; border:1px solid var(--borde); border-radius:7px;
+           background:var(--panel); text-align:center; }
+  .celda.huerfana { border-color:#d08b1f; }
+  .tiras { display:flex; align-items:center; justify-content:center; gap:10px; min-height:44px; }
+  /* el tamano chico es EL DEL VISOR: 16x11. Si una bandera solo se entiende en
+     el grande, a ese tamano no sirve y hay que simplificarla mas */
+  .chico svg { width:16px; height:11px; }
+  .grande svg { width:48px; height:32px; }
+  svg.bandera { border-radius:1.5px; box-shadow:0 0 0 .5px rgba(125,125,125,.65); }
+  figcaption { margin-top:7px; font-size:12px; line-height:1.3; }
+  figcaption b { font-size:13px; }
+</style>
+</head>
+<body>
+<h1>Revision de banderas</h1>
+<p class="sub" id="cuenta"></p>
+<div class="aviso">
+  <strong>Son simplificadas a proposito.</strong> En el visor se ven a 16x11 px
+  (el tamano de la izquierda en cada celda), donde los escudos, las caras de los
+  soles y los textos no se distinguen. El de la derecha esta a 48x32 solo para
+  poder revisarlas; <strong>si una bandera solo se entiende en el grande, a ese
+  tamano no sirve</strong>. En las pestanas del visor la bandera va siempre al
+  lado del nombre del pais, nunca sola.
+  <br><br>
+  Generado el 26-10-2026 11:45 desde <code>visor\js\app.js</code>.
+  Para actualizarla: <code>scripts\revisar_banderas.ps1</code>.
+</div>
+<div class="barra"><button type="button" id="btnTema">Cambiar a fondo oscuro</button></div>
+<div id="hoja"></div>
+<script>
+const PAIS_LABEL = {
+  Peru: 'Perú', Mexico: 'México', Canada: 'Canadá', Japon: 'Japón',
+  Iran: 'Irán', Panama: 'Panamá', Sudafrica: 'Sudáfrica', Turquia: 'Turquía',
+  Espana: 'España', Kazajistan: 'Kazajistán', Haiti: 'Haití', Tunez: 'Túnez',
+  Uzbekistan: 'Uzbekistán', Pakistan: 'Pakistán', Rumania: 'Rumanía',
+  Kirguistan: 'Kirguistán', Hungria: 'Hungría', Etiopia: 'Etiopía',
+  Taiwan: 'Taiwán', Tayikistan: 'Tayikistán', Afganistan: 'Afganistán',
+  Mali: 'Malí', Belgica: 'Bélgica', Niger: 'Níger', Gabon: 'Gabón',
+  Sudan: 'Sudán', Azerbaiyan: 'Azerbaiyán', Camerun: 'Camerún',
+  Turkmenistan: 'Turkmenistán', Libano: 'Líbano', Barein: 'Baréin',
+  Oman: 'Omán', Banglades: 'Bangladés', Butan: 'Bután', Antartida: 'Antártida',
+  'Paises Bajos': 'Países Bajos', 'Republica Checa': 'República Checa',
+  'Republica Dominicana': 'República Dominicana',
+  'Republica Centroafricana': 'República Centroafricana',
+  'Republica Democratica del Congo': 'República Democrática del Congo',
+  'Republica del Congo': 'República del Congo',
+  'Emiratos Arabes Unidos': 'Emiratos Árabes Unidos',
+  'Islas Salomon': 'Islas Salomón', 'Santa Lucia': 'Santa Lucía',
+  'San Cristobal y Nieves': 'San Cristóbal y Nieves',
+  'Guinea-Bisau': 'Guinea-Bisáu'
+};
+const paisLabel = p => PAIS_LABEL[p] || p;
+const PAIS_ISO = {
+  // América del Sur
+  Argentina: 'AR', Bolivia: 'BO', Brasil: 'BR', Chile: 'CL', Colombia: 'CO',
+  Ecuador: 'EC', Guyana: 'GY', 'Guayana Francesa': 'GF', Paraguay: 'PY',
+  Peru: 'PE', Surinam: 'SR', Uruguay: 'UY', Venezuela: 'VE',
+  // América del Norte y Central
+  Belice: 'BZ', Canada: 'CA', 'Costa Rica': 'CR', 'El Salvador': 'SV',
+  Groenlandia: 'GL', Guatemala: 'GT', Honduras: 'HN', Mexico: 'MX',
+  Nicaragua: 'NI', Panama: 'PA',
+  // Caribe
+  'Antigua y Barbuda': 'AG', 'Antillas Francesas': 'GF', Bahamas: 'BS',
+  Barbados: 'BB', Cuba: 'CU', Dominica: 'DM', Haiti: 'HT', Jamaica: 'JM',
+  'Paises Bajos': 'NL', 'Republica Dominicana': 'DO',
+  'San Cristobal y Nieves': 'KN', 'San Vicente y las Granadinas': 'VC',
+  'Santa Lucia': 'LC', 'Trinidad y Tobago': 'TT',
+  // Europa
+  Albania: 'AL', Alemania: 'DE', Austria: 'AT', Belgica: 'BE',
+  Bielorrusia: 'BY', 'Bosnia y Herzegovina': 'BA', Bulgaria: 'BG',
+  Croacia: 'HR', Dinamarca: 'DK', Eslovaquia: 'SK', Eslovenia: 'SI',
+  Espana: 'ES', Estonia: 'EE', Finlandia: 'FI', Francia: 'FR', Georgia: 'GE',
+  Grecia: 'GR', Hungria: 'HU', Irlanda: 'IE', Islandia: 'IS', Italia: 'IT',
+  Lituania: 'LT', Luxemburgo: 'LU', 'Macedonia del Norte': 'MK',
+  Montenegro: 'ME', Noruega: 'NO', Polonia: 'PL', Portugal: 'PT',
+  'Reino Unido': 'GB', 'Republica Checa': 'CZ', Rumania: 'RO', Rusia: 'RU',
+  Serbia: 'RS', Suecia: 'SE', Suiza: 'CH', Ucrania: 'UA',
+  // Asia
+  Afganistan: 'AF', 'Arabia Saudita': 'SA', Armenia: 'AM', Azerbaiyan: 'AZ',
+  Banglades: 'BD', Barein: 'BH', Camboya: 'KH', Catar: 'QA', China: 'CN',
+  Chipre: 'CY', 'Corea del Norte': 'KP', 'Corea del Sur': 'KR',
+  'Emiratos Arabes Unidos': 'AE', Filipinas: 'PH', India: 'IN',
+  Indonesia: 'ID', Irak: 'IQ', Iran: 'IR', Israel: 'IL', Japon: 'JP',
+  Jordania: 'JO', Kazajistan: 'KZ', Kirguistan: 'KG', Laos: 'LA',
+  Libano: 'LB', Malasia: 'MY', Mongolia: 'MN', Myanmar: 'MM', Nepal: 'NP',
+  Oman: 'OM', Pakistan: 'PK', Singapur: 'SG', Siria: 'SY', 'Sri Lanka': 'LK',
+  Tailandia: 'TH', Taiwan: 'TW', Tayikistan: 'TJ', Turkmenistan: 'TM',
+  Turquia: 'TR', Uzbekistan: 'UZ', Vietnam: 'VN',
+  // África
+  Angola: 'AO', Argelia: 'DZ', Benin: 'BJ', Botsuana: 'BW',
+  'Burkina Faso': 'BF', Burundi: 'BI', Camerun: 'CM', 'Costa de Marfil': 'CI',
+  Egipto: 'EG', Esuatini: 'SZ', Etiopia: 'ET', Gabon: 'GA', Gambia: 'GM',
+  Ghana: 'GH', Guinea: 'GN', Kenia: 'KE', Lesoto: 'LS', Liberia: 'LR',
+  Libia: 'LY', Madagascar: 'MG', Malaui: 'MW', Mali: 'ML', Marruecos: 'MA',
+  Mauritania: 'MR', Mozambique: 'MZ', Namibia: 'NA', Niger: 'NE',
+  Nigeria: 'NG', 'Republica del Congo': 'CG',
+  'Republica Democratica del Congo': 'CD', Ruanda: 'RW',
+  'Sahara Occidental': 'EH', Senegal: 'SN', 'Sierra Leona': 'SL',
+  Somalia: 'SO', Sudafrica: 'ZA', Sudan: 'SD', Tanzania: 'TZ', Togo: 'TG',
+  Tunez: 'TN', Uganda: 'UG', Zambia: 'ZM', Zimbabue: 'ZW',
+  // Oceanía y Antártida
+  Antartida: 'AQ', Australia: 'AU', Fiyi: 'FJ', 'Islas Salomon': 'SB',
+  Nauru: 'NR', 'Nueva Caledonia': 'NC', 'Nueva Zelanda': 'NZ', Palaos: 'PW',
+  'Papua Nueva Guinea': 'PG', Vanuatu: 'VU'
+};
+const BANDERA = (() => {
+  const fon = c => `<rect width="30" height="20" fill="${c}"/>`;
+  // franjas horizontales y verticales de igual ancho. El 0.06 de más es para
+  // que no quede una línea del fondo entre franja y franja al redondear.
+  const bH = (...c) => { const h = 20 / c.length;
+    return c.map((x, i) => `<rect y="${+(h * i).toFixed(3)}" width="30" height="${+(h + 0.06).toFixed(3)}" fill="${x}"/>`).join(''); };
+  const bV = (...c) => { const w = 30 / c.length;
+    return c.map((x, i) => `<rect x="${+(w * i).toFixed(3)}" width="${+(w + 0.06).toFixed(3)}" height="20" fill="${x}"/>`).join(''); };
+  const disco = (c, cx = 15, cy = 10, r = 4) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}"/>`;
+  const estrella = (c, cx = 15, cy = 10, r = 4) => {
+    const p = [];
+    for (let i = 0; i < 10; i++) {
+      const rr = i % 2 ? r * 0.4 : r, a = (-90 + i * 36) * Math.PI / 180;
+      p.push(+(cx + rr * Math.cos(a)).toFixed(2) + ',' + +(cy + rr * Math.sin(a)).toFixed(2));
+    }
+    return `<polygon fill="${c}" points="${p.join(' ')}"/>`;
+  };
+  // La media luna se hace con dos discos: el de encima va del color del fondo
+  // y recorta al de abajo. Es exacto y evita una máscara SVG por bandera, pero
+  // OBLIGA a pasarle el color de fondo correcto; sobre una franja, el de esa
+  // franja, no el de la bandera.
+  const luna = (c, bg, cx = 15, cy = 10, r = 4) =>
+    disco(c, cx, cy, r) + disco(bg, +(cx + r * 0.33).toFixed(2), cy, +(r * 0.82).toFixed(2));
+  const triIzq = (c, w = 12) => `<polygon points="0,0 ${w},10 0,20" fill="${c}"/>`;
+  const cruzN = (bg, c, borde) => fon(bg) +
+    (borde ? `<rect x="7.4" width="7.2" height="20" fill="${borde}"/><rect y="6.4" width="30" height="7.2" fill="${borde}"/>` : '') +
+    `<rect x="9" width="4" height="20" fill="${c}"/><rect y="8" width="30" height="4" fill="${c}"/>`;
+  // Union Jack. Se usa entera (Reino Unido) o como cantón (Nueva Zelanda, Fiyi).
+  const uJack = (w, h, id) =>
+    `<defs><clipPath id="${id}"><rect width="${w}" height="${h}"/></clipPath></defs>` +
+    `<rect width="${w}" height="${h}" fill="#00247d"/>` +
+    `<g clip-path="url(#${id})" fill="none">` +
+    `<path d="M0 0 L${w} ${h} M${w} 0 L0 ${h}" stroke="#fff" stroke-width="${+(h * .22).toFixed(2)}"/>` +
+    `<path d="M0 0 L${w} ${h} M${w} 0 L0 ${h}" stroke="#cf142b" stroke-width="${+(h * .1).toFixed(2)}"/>` +
+    `<path d="M${w / 2} 0 V${h} M0 ${h / 2} H${w}" stroke="#fff" stroke-width="${+(h * .34).toFixed(2)}"/>` +
+    `<path d="M${w / 2} 0 V${h} M0 ${h / 2} H${w}" stroke="#cf142b" stroke-width="${+(h * .2).toFixed(2)}"/></g>`;
+
+  return {
+  CL: '<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#d52b1e"/>' +
+      '<rect width="10" height="10" fill="#0039a6"/>' +
+      '<polygon fill="#fff" points="5,2.4 5.85,4.84 8.42,4.89 6.37,6.44 7.12,8.91 5,7.44 2.88,8.91 3.63,6.44 1.58,4.89 4.15,4.84"/>',
+
+  AR: '<rect width="30" height="20" fill="#74acdf"/><rect y="6.67" width="30" height="6.66" fill="#fff"/>' +
+      '<circle cx="15" cy="10" r="2.1" fill="#f6b40e"/>',
+
+  PE: '<rect width="30" height="20" fill="#d91023"/><rect x="10" width="10" height="20" fill="#fff"/>',
+
+  CO: '<rect width="30" height="10" fill="#fcd116"/><rect y="10" width="30" height="5" fill="#003893"/>' +
+      '<rect y="15" width="30" height="5" fill="#ce1126"/>',
+
+  EC: '<rect width="30" height="10" fill="#ffdd00"/><rect y="10" width="30" height="5" fill="#034ea2"/>' +
+      '<rect y="15" width="30" height="5" fill="#ed1c24"/>' +
+      '<ellipse cx="15" cy="10" rx="2.1" ry="2.8" fill="#9fd3f0" stroke="#7a5c2e" stroke-width="0.5"/>' +
+      '<circle cx="15" cy="9.2" r="0.8" fill="#7a5c2e"/>',
+
+  BO: '<rect width="30" height="6.67" fill="#d52b1e"/><rect y="6.67" width="30" height="6.66" fill="#f9e300"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#007934"/>',
+
+  VE: '<rect width="30" height="6.67" fill="#ffcc00"/><rect y="6.67" width="30" height="6.66" fill="#00247d"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#cf142b"/><g fill="#fff">' +
+      '<circle cx="19.71" cy="7.7" r="0.55"/><circle cx="18.77" cy="9.09" r="0.55"/>' +
+      '<circle cx="17.43" cy="10.1" r="0.55"/><circle cx="15.84" cy="10.63" r="0.55"/>' +
+      '<circle cx="14.16" cy="10.63" r="0.55"/><circle cx="12.57" cy="10.1" r="0.55"/>' +
+      '<circle cx="11.23" cy="9.09" r="0.55"/><circle cx="10.29" cy="7.7" r="0.55"/></g>',
+
+  UY: '<rect width="30" height="20" fill="#fff"/><g fill="#0038a8">' +
+      '<rect x="10" y="2.22" width="20" height="2.22"/><rect x="10" y="6.67" width="20" height="2.22"/>' +
+      '<rect y="11.11" width="30" height="2.22"/><rect y="15.56" width="30" height="2.22"/></g>' +
+      '<circle cx="5" cy="4.44" r="1.9" fill="#fcd116"/>',
+
+  PY: '<rect width="30" height="6.67" fill="#d52b1e"/><rect y="6.67" width="30" height="6.66" fill="#fff"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#0038a8"/>' +
+      '<circle cx="15" cy="10" r="2" fill="#fff" stroke="#009b3a" stroke-width="0.6"/>' +
+      '<circle cx="15" cy="10" r="0.8" fill="#f9e300"/>',
+
+  BR: '<defs><clipPath id="@UID@"><circle cx="15" cy="10" r="4.2"/></clipPath></defs>' +
+      '<rect width="30" height="20" fill="#009b3a"/>' +
+      '<polygon points="15,2.5 27,10 15,17.5 3,10" fill="#fedf00"/>' +
+      '<circle cx="15" cy="10" r="4.2" fill="#002776"/>' +
+      // la banda va cóncava hacia arriba: baja en el medio y sube en las puntas,
+      // como en la bandera real. Los extremos caen justo sobre el borde del
+      // disco y el clip se come lo que sobresale
+      '<path d="M 10.86 10.73 Q 15 14.87 19.14 10.73" stroke="#fff" stroke-width="1.3" fill="none" clip-path="url(#@UID@)"/>',
+
+  AU: '<defs><clipPath id="@UID@"><rect width="15" height="10"/></clipPath></defs>' +
+      '<rect width="30" height="20" fill="#00247d"/>' +
+      '<g clip-path="url(#@UID@)" fill="none">' +
+      '<path d="M0 0 L15 10 M15 0 L0 10" stroke="#fff" stroke-width="2.2"/>' +
+      '<path d="M0 0 L15 10 M15 0 L0 10" stroke="#cf142b" stroke-width="1"/>' +
+      '<path d="M7.5 0 V10 M0 5 H15" stroke="#fff" stroke-width="3.4"/>' +
+      '<path d="M7.5 0 V10 M0 5 H15" stroke="#cf142b" stroke-width="2"/></g>' +
+      '<g fill="#fff"><circle cx="7.5" cy="15" r="1.7"/><circle cx="22" cy="5" r="0.95"/>' +
+      '<circle cx="25.6" cy="9.2" r="0.95"/><circle cx="22" cy="14.6" r="0.95"/>' +
+      '<circle cx="18.7" cy="9.6" r="0.8"/><circle cx="23.2" cy="7.2" r="0.5"/></g>',
+
+  /* ------------------------------------------------ resto de América del Sur */
+  GY: fon('#009e49') + '<polygon points="0,0 26,10 0,20" fill="#fff"/>' +
+      '<polygon points="0,1.6 23.5,10 0,18.4" fill="#fcd116"/>' +
+      '<polygon points="0,0 13,10 0,20" fill="#000"/>' +
+      '<polygon points="0,2.2 10.4,10 0,17.8" fill="#ce1126"/>',
+  // Guayana Francesa y las Antillas Francesas izan la bandera de Francia
+  GF: bV('#002395', '#fff', '#ed2939'),
+  SR: fon('#377e3f') + '<rect y="4" width="30" height="12" fill="#fff"/>' +
+      '<rect y="6" width="30" height="8" fill="#b40a2d"/>' + estrella('#ecc81d', 15, 10, 3),
+
+  /* --------------------------------------------- América del Norte y Central */
+  MX: bV('#006847', '#fff', '#ce1126') +
+      '<circle cx="15" cy="10" r="2.3" fill="none" stroke="#8c6239" stroke-width="0.7"/>' +
+      disco('#6b4423', 15, 10, 1.1),
+  CA: fon('#fff') + '<rect width="7.5" height="20" fill="#d52b1e"/>' +
+      '<rect x="22.5" width="7.5" height="20" fill="#d52b1e"/>' +
+      '<path fill="#d52b1e" d="M15 4.2l1.1 2.4 2.1-.5-.7 2.3 2.4.3-1.6 1.6 2.9 2-3.5.6.3 1.3-2.9-.5.3 2.5h-.8l.3-2.5-2.9.5.3-1.3-3.5-.6 2.9-2-1.6-1.6 2.4-.3-.7-2.3 2.1.5z"/>',
+  CR: fon('#002b7f') + '<rect y="3.33" width="30" height="13.34" fill="#fff"/>' +
+      '<rect y="6.67" width="30" height="6.66" fill="#ce1126"/>',
+  PA: fon('#fff') + '<rect x="15" width="15" height="10" fill="#da121a"/>' +
+      '<rect y="10" width="15" height="10" fill="#072357"/>' +
+      estrella('#072357', 7.5, 5, 2.6) + estrella('#da121a', 22.5, 15, 2.6),
+  HN: fon('#fff') + '<rect width="30" height="6.67" fill="#0073cf"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#0073cf"/>' +
+      estrella('#0073cf', 15, 10, 1.2) + estrella('#0073cf', 11.2, 8, 1.2) +
+      estrella('#0073cf', 18.8, 8, 1.2) + estrella('#0073cf', 11.2, 12, 1.2) +
+      estrella('#0073cf', 18.8, 12, 1.2),
+  GT: bV('#4997d0', '#fff', '#4997d0') +
+      '<path d="M12.6 8.4l2.4-1.4 2.4 1.4" stroke="#4e8b3c" stroke-width="0.8" fill="none"/>' +
+      '<rect x="11.6" y="9.6" width="6.8" height="0.9" fill="#8c6239"/>',
+  NI: fon('#fff') + '<rect width="30" height="6.67" fill="#0067c6"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#0067c6"/>' +
+      '<polygon points="15,7.4 18.4,12.6 11.6,12.6" fill="#9ecbe8" stroke="#0067c6" stroke-width="0.4"/>',
+  SV: fon('#fff') + '<rect width="30" height="6.67" fill="#0f47af"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#0f47af"/>' +
+      '<polygon points="15,7.6 18.2,12.4 11.8,12.4" fill="none" stroke="#0f47af" stroke-width="0.7"/>',
+  BZ: fon('#003f87') + '<rect width="30" height="2.6" fill="#ce1126"/>' +
+      '<rect y="17.4" width="30" height="2.6" fill="#ce1126"/>' +
+      disco('#fff', 15, 10, 5.2) + disco('#2e8b57', 15, 10, 1.7),
+  GL: fon('#fff') + '<rect y="10" width="30" height="10" fill="#d00c33"/>' +
+      '<defs><clipPath id="@UID@g"><circle cx="11" cy="10" r="5"/></clipPath></defs>' +
+      '<g clip-path="url(#@UID@g)"><rect x="6" y="5" width="10" height="5" fill="#d00c33"/>' +
+      '<rect x="6" y="10" width="10" height="5" fill="#fff"/></g>',
+
+  /* ------------------------------------------------------------------ Caribe */
+  CU: bH('#002a8f', '#fff', '#002a8f', '#fff', '#002a8f') + triIzq('#cb1515', 12) +
+      estrella('#fff', 4.2, 10, 2.6),
+  JM: fon('#000') + '<polygon points="0,0 15,10 30,0" fill="#009b3a"/>' +
+      '<polygon points="0,20 15,10 30,20" fill="#009b3a"/>' +
+      '<path d="M0 0 L30 20 M30 0 L0 20" stroke="#fed100" stroke-width="3" fill="none"/>',
+  DO: fon('#002d62') + '<rect x="15" width="15" height="10" fill="#ce1126"/>' +
+      '<rect y="10" width="15" height="10" fill="#ce1126"/>' +
+      '<rect x="12.6" width="4.8" height="20" fill="#fff"/>' +
+      '<rect y="7.6" width="30" height="4.8" fill="#fff"/>' + disco('#5c8a3c', 15, 10, 1.9),
+  HT: bH('#00209f', '#d21034') + '<rect x="11" y="6.4" width="8" height="7.2" fill="#fff"/>' +
+      disco('#d21034', 15, 10, 1.3),
+  LC: fon('#66ccff') + '<polygon points="15,3.6 21.5,16.4 8.5,16.4" fill="#fff"/>' +
+      '<polygon points="15,5.4 20,16.4 10,16.4" fill="#000"/>' +
+      '<polygon points="15,10.4 20.6,16.8 9.4,16.8" fill="#ffce00"/>',
+  KN: fon('#009e49') + '<polygon points="30,0 30,20 0,20" fill="#ce1126"/>' +
+      '<path d="M0 20 L30 0" stroke="#ffcd00" stroke-width="7.5" fill="none"/>' +
+      '<path d="M0 20 L30 0" stroke="#000" stroke-width="5" fill="none"/>' +
+      estrella('#fff', 9.5, 13.5, 1.8) + estrella('#fff', 20.5, 6.5, 1.8),
+  BS: bH('#00abc9', '#ffc72c', '#00abc9') + triIzq('#000', 11),
+  AG: fon('#ce1126') + '<polygon points="3.5,0 26.5,0 15,20" fill="#fff"/>' +
+      '<polygon points="5.4,0 24.6,0 15,16.8" fill="#0072c6"/>' +
+      '<polygon points="7.2,0 22.8,0 15,13.6" fill="#000"/>' +
+      '<path d="M9 0a6 6 0 0 0 12 0z" fill="#fcd116"/>',
+  DM: fon('#006b3f') +
+      '<g fill="none"><path d="M15 0V20M0 10H30" stroke="#fcd116" stroke-width="5"/>' +
+      '<path d="M15 0V20M0 10H30" stroke="#000" stroke-width="3.3"/>' +
+      '<path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="1.6"/></g>' +
+      disco('#d41c30', 15, 10, 4),
+  BB: bV('#00267f', '#ffc726', '#00267f') +
+      '<g fill="#000"><rect x="14.3" y="6.6" width="1.4" height="7.4"/>' +
+      '<rect x="11.6" y="5.2" width="1.2" height="3.2"/><rect x="17.2" y="5.2" width="1.2" height="3.2"/>' +
+      '<rect x="11.6" y="7.6" width="6.8" height="1.1"/></g>',
+  TT: fon('#ce1126') + '<path d="M0 0 L30 20" stroke="#fff" stroke-width="8.5" fill="none"/>' +
+      '<path d="M0 0 L30 20" stroke="#000" stroke-width="5.5" fill="none"/>',
+  VC: fon('#0058a8') + '<rect x="8" width="14" height="20" fill="#fcd116"/>' +
+      '<rect x="22" width="8" height="20" fill="#009e60"/>' +
+      '<g fill="#009e60"><polygon points="12,6.6 13.4,9.4 12,12.2 10.6,9.4"/>' +
+      '<polygon points="18,6.6 19.4,9.4 18,12.2 16.6,9.4"/>' +
+      '<polygon points="15,10.8 16.4,13.6 15,16.4 13.6,13.6"/></g>',
+  NL: bH('#ae1c28', '#fff', '#21468b'),
+
+  /* ------------------------------------------------------------------ Europa */
+  RU: bH('#fff', '#0039a6', '#d52b1e'),
+  FR: bV('#002395', '#fff', '#ed2939'),
+  DE: bH('#000', '#dd0000', '#ffce00'),
+  ES: fon('#aa151b') + '<rect y="5" width="30" height="10" fill="#f1bf00"/>' +
+      '<rect x="8.2" y="7.2" width="4.6" height="5.6" rx="0.7" fill="#ad1519" stroke="#8a6d3b" stroke-width="0.4"/>',
+  IT: bV('#009246', '#fff', '#ce2b37'),
+  UA: bH('#005bbb', '#ffd500'),
+  SE: cruzN('#006aa7', '#fecc00'),
+  GB: uJack(30, 20, '@UID@'),
+  FI: cruzN('#fff', '#003580'),
+  NO: cruzN('#ba0c2f', '#00205b', '#fff'),
+  GR: bH('#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf', '#fff', '#0d5eaf') +
+      '<rect width="11.2" height="11.2" fill="#0d5eaf"/>' +
+      '<rect x="4.45" width="2.3" height="11.2" fill="#fff"/>' +
+      '<rect y="4.45" width="11.2" height="2.3" fill="#fff"/>',
+  PL: bH('#fff', '#dc143c'),
+  AL: fon('#e41e20') +
+      '<path fill="#000" d="M15 5.4l-2.8-1.4 1 2.5-3.3.5 2.4 1.7-1.7 1.4 2.6.6-.8 1.6 2.4-.3-.5 1.7 1.7-1 1.7 1-.5-1.7 2.4.3-.8-1.6 2.6-.6-1.7-1.4 2.4-1.7-3.3-.5 1-2.5z"/>',
+  RO: bV('#002b7f', '#fcd116', '#ce1126'),
+  RS: bH('#c6363c', '#0c4076', '#fff') +
+      '<rect x="8.6" y="6.6" width="4.4" height="5.4" rx="0.6" fill="#c6363c" stroke="#edb92e" stroke-width="0.5"/>',
+  HU: bH('#ce2939', '#fff', '#477050'),
+  AT: bH('#ed2939', '#fff', '#ed2939'),
+  CZ: bH('#fff', '#d7141a') + triIzq('#11457e', 14),
+  PT: fon('#da291c') + '<rect width="12" height="20" fill="#046a38"/>' +
+      disco('#ffe900', 12, 10, 3.3) + disco('#da291c', 12, 10, 2) + disco('#fff', 12, 10, 1),
+  BG: bH('#fff', '#00966e', '#d62612'),
+  BA: fon('#002395') + '<polygon points="7,0 23,0 23,20" fill="#fecb00"/>' +
+      estrella('#fff', 9, 3, 1.3) + estrella('#fff', 13, 7, 1.3) +
+      estrella('#fff', 17, 11, 1.3) + estrella('#fff', 21, 15, 1.3),
+  IE: bV('#169b62', '#fff', '#ff883e'),
+  BE: bV('#000', '#fae042', '#ed2939'),
+  GE: fon('#fff') + '<rect x="12.6" width="4.8" height="20" fill="#ff0000"/>' +
+      '<rect y="7.6" width="30" height="4.8" fill="#ff0000"/>' +
+      '<g fill="#ff0000"><rect x="4.6" y="4.1" width="2.8" height="0.9"/><rect x="5.55" y="3.15" width="0.9" height="2.8"/>' +
+      '<rect x="22.6" y="4.1" width="2.8" height="0.9"/><rect x="23.55" y="3.15" width="0.9" height="2.8"/>' +
+      '<rect x="4.6" y="15" width="2.8" height="0.9"/><rect x="5.55" y="14.05" width="0.9" height="2.8"/>' +
+      '<rect x="22.6" y="15" width="2.8" height="0.9"/><rect x="23.55" y="14.05" width="0.9" height="2.8"/></g>',
+  SK: bH('#fff', '#0b4ea2', '#ee1c25') +
+      '<rect x="8.4" y="6.6" width="4.6" height="5.6" rx="0.6" fill="#ee1c25" stroke="#fff" stroke-width="0.5"/>',
+  MK: fon('#d20000') +
+      '<g stroke="#ffe600" stroke-width="2.2"><path d="M15 10L0 0M15 10L30 0M15 10L0 20M15 10L30 20' +
+      'M15 10L15 0M15 10L15 20M15 10L0 10M15 10L30 10"/></g>' + disco('#ffe600', 15, 10, 3.4),
+  SI: bH('#fff', '#0000a0', '#de0000') +
+      '<polygon points="9,6.4 12.4,6.4 10.7,11.4" fill="#fff" stroke="#0000a0" stroke-width="0.5"/>',
+  HR: bH('#ff0000', '#fff', '#171796') +
+      '<g><rect x="11.8" y="7" width="6.4" height="6" fill="#fff" stroke="#171796" stroke-width="0.4"/>' +
+      '<g fill="#ff0000"><rect x="11.8" y="7" width="1.6" height="1.5"/><rect x="15" y="7" width="1.6" height="1.5"/>' +
+      '<rect x="13.4" y="8.5" width="1.6" height="1.5"/><rect x="16.6" y="8.5" width="1.6" height="1.5"/>' +
+      '<rect x="11.8" y="10" width="1.6" height="1.5"/><rect x="15" y="10" width="1.6" height="1.5"/>' +
+      '<rect x="13.4" y="11.5" width="1.6" height="1.5"/><rect x="16.6" y="11.5" width="1.6" height="1.5"/></g></g>',
+  ME: fon('#c40308') + '<rect x="1" y="1" width="28" height="18" fill="none" stroke="#d4af37" stroke-width="1.7"/>' +
+      disco('#d4af37', 15, 10, 2.6),
+  BY: fon('#c8313e') + '<rect y="13.33" width="30" height="6.67" fill="#007c30"/>' +
+      '<rect width="4.2" height="20" fill="#fff"/>' +
+      '<g fill="#c8313e"><rect x="1.1" y="1" width="2" height="2"/><rect x="1.1" y="5" width="2" height="2"/>' +
+      '<rect x="1.1" y="9" width="2" height="2"/><rect x="1.1" y="13" width="2" height="2"/>' +
+      '<rect x="1.1" y="17" width="2" height="2"/></g>',
+  EE: bH('#0072ce', '#000', '#fff'),
+  CH: fon('#da291c') + '<rect x="12.8" y="5" width="4.4" height="10" fill="#fff"/>' +
+      '<rect x="10" y="7.8" width="10" height="4.4" fill="#fff"/>',
+  LU: bH('#ed2939', '#fff', '#00a1de'),
+  DK: cruzN('#c8102e', '#fff'),
+  LT: bH('#fdb913', '#006a44', '#c1272d'),
+  IS: cruzN('#02529c', '#dc1e35', '#fff'),
+
+  /* -------------------------------------------------------------------- Asia */
+  CN: fon('#de2910') + estrella('#ffde00', 6, 5.4, 3.1) + estrella('#ffde00', 11.6, 2.3, 1.1) +
+      estrella('#ffde00', 13.6, 4.7, 1.1) + estrella('#ffde00', 13.6, 7.7, 1.1) +
+      estrella('#ffde00', 11.6, 10, 1.1),
+  IN: bH('#ff9933', '#fff', '#138808') +
+      '<circle cx="15" cy="10" r="2.7" fill="none" stroke="#000080" stroke-width="0.6"/>' +
+      disco('#000080', 15, 10, 0.7),
+  JP: fon('#fff') + disco('#bc002d', 15, 10, 5),
+  IR: bH('#239f40', '#fff', '#da0000') + disco('#da0000', 15, 10, 1.9),
+  PH: bH('#0038a8', '#ce1126') + triIzq('#fff', 13) + disco('#fcd116', 4.4, 10, 1.7) +
+      estrella('#fcd116', 1.8, 4, 1) + estrella('#fcd116', 1.8, 16, 1) + estrella('#fcd116', 11.2, 10, 1),
+  KZ: fon('#00afca') + '<g stroke="#fec50c" stroke-width="1.6"><path d="M15 9L4 4M15 9L26 4M15 9L6 14M15 9L24 14M15 9L15 2"/></g>' +
+      disco('#fec50c', 15, 9, 3.2) +
+      '<path d="M9 15q6 3 12 0" stroke="#fec50c" stroke-width="1.1" fill="none"/>',
+  TR: fon('#e30a17') + luna('#fff', '#e30a17', 12.8, 10, 3.8) + estrella('#fff', 19.4, 10, 1.9),
+  TH: fon('#a51931') + '<rect y="3.33" width="30" height="13.34" fill="#f4f5f8"/>' +
+      '<rect y="6.67" width="30" height="6.66" fill="#2d2a4a"/>',
+  LA: fon('#ce1126') + '<rect y="5" width="30" height="10" fill="#002868"/>' + disco('#fff', 15, 10, 3.4),
+  KR: fon('#fff') +
+      '<defs><clipPath id="@UID@k"><circle cx="15" cy="10" r="4"/></clipPath></defs>' +
+      '<g clip-path="url(#@UID@k)"><rect x="11" y="6" width="8" height="4" fill="#cd2e3a"/>' +
+      '<rect x="11" y="10" width="8" height="4" fill="#0047a0"/></g>' +
+      '<g fill="#000"><rect x="4" y="3.4" width="4" height="0.7"/><rect x="4" y="4.7" width="4" height="0.7"/>' +
+      '<rect x="22" y="3.4" width="4" height="0.7"/><rect x="22" y="4.7" width="4" height="0.7"/>' +
+      '<rect x="4" y="15.3" width="4" height="0.7"/><rect x="4" y="16.6" width="4" height="0.7"/>' +
+      '<rect x="22" y="15.3" width="4" height="0.7"/><rect x="22" y="16.6" width="4" height="0.7"/></g>',
+  MY: bH('#cc0001', '#fff', '#cc0001', '#fff', '#cc0001', '#fff', '#cc0001') +
+      '<rect width="15" height="11.43" fill="#010066"/>' +
+      luna('#ffcc00', '#010066', 6.4, 5.6, 2.7) + estrella('#ffcc00', 10.9, 5.6, 1.6),
+  ID: bH('#ce1126', '#fff'),
+  MM: bH('#fecb00', '#34b233', '#ea2839') + estrella('#fff', 15, 10, 4.2),
+  UZ: bH('#0099b5', '#fff', '#1eb53a') +
+      '<rect y="6.3" width="30" height="0.8" fill="#ce1126"/>' +
+      '<rect y="12.9" width="30" height="0.8" fill="#ce1126"/>' +
+      luna('#fff', '#0099b5', 5.4, 3.3, 2.1) + estrella('#fff', 10, 2.2, 0.9) +
+      estrella('#fff', 10, 5, 0.9) + estrella('#fff', 13, 3.6, 0.9),
+  KH: fon('#032ea1') + '<rect y="5" width="30" height="10" fill="#e00025"/>' +
+      '<g fill="#fff"><rect x="10.8" y="12.1" width="8.4" height="1.2"/>' +
+      '<polygon points="15,5.8 16.7,11.9 13.3,11.9"/><polygon points="11.6,7.6 12.9,11.9 10.3,11.9"/>' +
+      '<polygon points="18.4,7.6 19.7,11.9 17.1,11.9"/></g>',
+  IQ: bH('#ce1126', '#fff', '#000') + '<rect x="10.6" y="9" width="8.8" height="2" fill="#007a3d"/>',
+  PK: fon('#01411c') + '<rect width="7.5" height="20" fill="#fff"/>' +
+      luna('#fff', '#01411c', 17.6, 10.6, 4) + estrella('#fff', 22.6, 7.2, 1.8),
+  KG: fon('#e8112d') + '<g stroke="#ffef00" stroke-width="1.5"><path d="M15 10L3 3M15 10L27 3M15 10L3 17M15 10L27 17M15 10L15 1M15 10L15 19M15 10L1 10M15 10L29 10"/></g>' +
+      disco('#ffef00', 15, 10, 3.5) + '<circle cx="15" cy="10" r="2.2" fill="none" stroke="#e8112d" stroke-width="0.5"/>',
+  SA: fon('#006c35') + '<rect x="6.5" y="6.6" width="17" height="1.7" fill="#fff"/>' +
+      '<rect x="6.5" y="9.4" width="17" height="1.2" fill="#fff"/>' +
+      '<rect x="6.5" y="12.6" width="17" height="1.1" fill="#fff"/>',
+  TW: fon('#fe0000') + '<rect width="15" height="10" fill="#000095"/>' +
+      '<g stroke="#fff" stroke-width="1.1"><path d="M7.5 5L7.5 1M7.5 5L7.5 9M7.5 5L4 5M7.5 5L11 5M7.5 5L5 2.5M7.5 5L10 7.5M7.5 5L10 2.5M7.5 5L5 7.5"/></g>' +
+      disco('#fff', 7.5, 5, 2.3),
+  TJ: fon('#cc0000') + '<rect y="5.7" width="30" height="8.6" fill="#fff"/>' +
+      '<rect y="14.3" width="30" height="5.7" fill="#006600"/>' +
+      '<path d="M11.5 11.4h7v-0.9l-1.2-1.8-2.3 1.4-2.3-1.4-1.2 1.8z" fill="#f8c300"/>',
+  VN: fon('#da251d') + estrella('#ffff00', 15, 10, 5.2),
+  AF: bV('#000', '#d32011', '#007a36') + disco('#fff', 15, 10, 2.5),
+  IL: fon('#fff') + '<rect y="3" width="30" height="2.3" fill="#0038b8"/>' +
+      '<rect y="14.7" width="30" height="2.3" fill="#0038b8"/>' +
+      '<g fill="none" stroke="#0038b8" stroke-width="0.8">' +
+      '<polygon points="15,6.4 18.4,12.3 11.6,12.3"/><polygon points="15,13.6 11.6,7.7 18.4,7.7"/></g>',
+  AM: bH('#d90012', '#0033a0', '#f2a800'),
+  JO: bH('#000', '#fff', '#007a3d') + triIzq('#ce1126', 12) + estrella('#fff', 4.4, 10, 1.5),
+  LK: fon('#ffbe29') + '<rect x="1.2" y="1.2" width="27.6" height="17.6" fill="#8d153a"/>' +
+      '<rect x="2.4" y="2.4" width="4.6" height="15.2" fill="#00534e"/>' +
+      '<rect x="7.4" y="2.4" width="4.6" height="15.2" fill="#eb7400"/>' +
+      '<rect x="14.2" y="5" width="1.6" height="10" fill="#ffbe29"/>' + disco('#ffbe29', 19.6, 10, 2.4),
+  KP: fon('#ed1c27') + '<rect width="30" height="4" fill="#024fa2"/>' +
+      '<rect y="16" width="30" height="4" fill="#024fa2"/>' +
+      '<rect y="4" width="30" height="1.2" fill="#fff"/>' +
+      '<rect y="14.8" width="30" height="1.2" fill="#fff"/>' +
+      disco('#fff', 10.5, 10, 3.5) + estrella('#ed1c27', 10.5, 10, 2.5),
+  MN: bV('#c4272f', '#015197', '#c4272f') +
+      '<g fill="#f9cf02"><circle cx="5" cy="5.2" r="1.1"/><polygon points="5,7.2 6.3,9.8 3.7,9.8"/>' +
+      '<rect x="3.7" y="10.8" width="2.6" height="1"/><rect x="3.7" y="12.8" width="2.6" height="1"/>' +
+      '<rect x="3.7" y="14.8" width="2.6" height="1"/></g>',
+  CY: fon('#fff') +
+      '<path fill="#d57800" d="M10.6 7.6l3.4-1.2 4.4 1.3 3.2 1.9-1.6 2.1-3.4 1-3.8-1.3-2.8-1.4z"/>' +
+      '<path d="M12.6 13.6q2.4 2.2 4.8 0" stroke="#4e5b31" stroke-width="0.8" fill="none"/>',
+  AZ: bH('#00b5e2', '#ef3340', '#509e2f') + luna('#fff', '#ef3340', 13.6, 10, 2.3) +
+      estrella('#fff', 17.4, 10, 1.3),
+  SY: bH('#ce1126', '#fff', '#000') + estrella('#007a3d', 11, 10, 1.9) + estrella('#007a3d', 19, 10, 1.9),
+  TM: fon('#28ae66') + '<rect x="3.4" width="4.2" height="20" fill="#c1272d"/>' +
+      luna('#fff', '#28ae66', 13.4, 6.6, 2.5) + estrella('#fff', 17.4, 4.6, 0.9) +
+      estrella('#fff', 18.6, 7, 0.9) + estrella('#fff', 17.4, 9.4, 0.9),
+  OM: fon('#fff') + '<rect y="6.67" width="30" height="6.66" fill="#db161b"/>' +
+      '<rect y="13.33" width="30" height="6.67" fill="#008000"/>' +
+      '<rect width="8" height="20" fill="#db161b"/>' + disco('#fff', 4, 4, 1.5),
+  NP: fon('#fff') +
+      '<polygon points="3,1.4 3,18.6 17.4,18.6 7.6,10.6 19.4,10.6 3,1.4" fill="#dc143c" stroke="#003893" stroke-width="1.3" stroke-linejoin="round"/>' +
+      disco('#fff', 7, 14.8, 1.3) + disco('#fff', 7.8, 5.6, 1.2),
+  BD: fon('#006a4e') + disco('#f42a41', 13.4, 10, 4.7),
+  BH: fon('#fff') +
+      '<polygon points="9,0 12,2 9,4 12,6 9,8 12,10 9,12 12,14 9,16 12,18 9,20 30,20 30,0" fill="#ce1126"/>',
+  QA: fon('#fff') +
+      '<polygon points="9,0 12,2 9,4 12,6 9,8 12,10 9,12 12,14 9,16 12,18 9,20 30,20 30,0" fill="#8d1b3d"/>',
+  LB: fon('#fff') + '<rect width="30" height="5" fill="#ed1c24"/>' +
+      '<rect y="15" width="30" height="5" fill="#ed1c24"/>' +
+      '<polygon points="15,5.8 18.6,13.2 11.4,13.2" fill="#00a850"/>' +
+      '<rect x="14.4" y="12.8" width="1.2" height="1.8" fill="#00a850"/>',
+  SG: bH('#ef3340', '#fff') + luna('#fff', '#ef3340', 6.6, 5, 2.7) +
+      estrella('#fff', 11.4, 3.4, 0.9) + estrella('#fff', 13, 5.6, 0.9) + estrella('#fff', 11.4, 7.6, 0.9),
+  AE: '<rect width="7.5" height="20" fill="#ce1126"/>' +
+      '<rect x="7.5" width="22.5" height="6.67" fill="#00732f"/>' +
+      '<rect x="7.5" y="6.67" width="22.5" height="6.66" fill="#fff"/>' +
+      '<rect x="7.5" y="13.33" width="22.5" height="6.67" fill="#000"/>',
+
+  /* ------------------------------------------------------------------ África */
+  ZA: '<rect width="30" height="10" fill="#de3831"/><rect y="10" width="30" height="10" fill="#002395"/>' +
+      '<path d="M-1 0.8 L13 10 L-1 19.2 M13 10 H30" fill="none" stroke="#fff" stroke-width="7.2"/>' +
+      '<path d="M-1 2.6 L11.4 10 L-1 17.4 M11.4 10 H30" fill="none" stroke="#007a4d" stroke-width="4"/>' +
+      '<polygon points="0,0.6 9.4,10 0,19.4" fill="#000"/>' +
+      '<polygon points="0,3.2 6,10 0,16.8" fill="#ffb612"/>',
+  ZW: bH('#319208', '#ffd200', '#de2010', '#000', '#de2010', '#ffd200', '#319208') +
+      '<polygon points="0,0 11,10 0,20" fill="#fff"/>' + estrella('#de2010', 4, 10, 2.7),
+  DZ: bV('#006233', '#fff') + luna('#d21034', '#fff', 15.4, 10, 3.5) + estrella('#d21034', 18.8, 10, 1.7),
+  EG: bH('#ce1126', '#fff', '#000') +
+      '<path fill="#c09300" d="M15 7.4l2.6 1.3-1.1 2.4h-3l-1.1-2.4z"/>',
+  SO: fon('#4189dd') + estrella('#fff', 15, 10, 5.6),
+  MA: fon('#c1272d') + estrella('#006233', 15, 10, 4.6),
+  ZM: fon('#198a00') + '<rect x="19" y="10" width="3.3" height="10" fill="#de2010"/>' +
+      '<rect x="22.3" y="10" width="3.3" height="10" fill="#000"/>' +
+      '<rect x="25.6" y="10" width="3.4" height="10" fill="#ef7d00"/>' +
+      '<path fill="#ef7d00" d="M21.6 3.2l2.6 2 2.6-2-1.5 4.4h-2.2z"/>',
+  CD: fon('#007fff') + '<path d="M-2 18 L32 2" stroke="#f7d618" stroke-width="6" fill="none"/>' +
+      '<path d="M-2 18 L32 2" stroke="#ce1021" stroke-width="3.6" fill="none"/>' +
+      estrella('#f7d618', 4.6, 4.4, 2.5),
+  NA: fon('#003580') + '<polygon points="30,0 30,20 0,20" fill="#009543"/>' +
+      '<path d="M0 20 L30 0" stroke="#fff" stroke-width="8.5" fill="none"/>' +
+      '<path d="M0 20 L30 0" stroke="#d21034" stroke-width="5" fill="none"/>' +
+      disco('#ffce00', 6.6, 5, 2.2),
+  GH: bH('#ce1126', '#fcd116', '#006b3f') + estrella('#000', 15, 10, 2.7),
+  TN: fon('#e70013') + disco('#fff', 15, 10, 5) + luna('#e70013', '#fff', 14.4, 10, 3) +
+      estrella('#e70013', 16.4, 10, 1.5),
+  TZ: fon('#1eb53a') + '<polygon points="30,0 30,20 0,20" fill="#00a3dd"/>' +
+      '<path d="M0 20 L30 0" stroke="#fcd116" stroke-width="8.5" fill="none"/>' +
+      '<path d="M0 20 L30 0" stroke="#000" stroke-width="5" fill="none"/>',
+  MG: '<rect width="10" height="20" fill="#fff"/>' +
+      '<rect x="10" width="20" height="10" fill="#fc3d32"/>' +
+      '<rect x="10" y="10" width="20" height="10" fill="#007e3a"/>',
+  LY: fon('#000') + '<rect width="30" height="5" fill="#e70013"/>' +
+      '<rect y="15" width="30" height="5" fill="#239e46"/>' +
+      luna('#fff', '#000', 13.8, 10, 2.7) + estrella('#fff', 17.4, 10, 1.4),
+  ET: bH('#078930', '#fcdd09', '#da121a') + disco('#0f47af', 15, 10, 4.2) + estrella('#fcdd09', 15, 10, 2.7),
+  BW: fon('#75aadb') + '<rect y="7.2" width="30" height="5.6" fill="#fff"/>' +
+      '<rect y="8.4" width="30" height="3.2" fill="#000"/>',
+  MZ: bH('#007168', '#000', '#fcd116') +
+      '<rect y="6.1" width="30" height="0.8" fill="#fff"/>' +
+      '<rect y="13.1" width="30" height="0.8" fill="#fff"/>' +
+      triIzq('#d21034', 11) + estrella('#fff', 4, 10, 2.3),
+  GN: bV('#ce1126', '#fcd116', '#009460'),
+  UG: bH('#000', '#fcdc04', '#d90000', '#000', '#fcdc04', '#d90000') +
+      disco('#fff', 15, 10, 4.2) + disco('#d90000', 15, 10, 1.5),
+  SL: bH('#1eb53a', '#fff', '#0072c6'),
+  CI: bV('#f77f00', '#fff', '#009e60'),
+  KE: fon('#fff') + '<rect width="30" height="6" fill="#000"/>' +
+      '<rect y="7" width="30" height="6" fill="#bb0000"/>' +
+      '<rect y="14" width="30" height="6" fill="#006600"/>' +
+      '<ellipse cx="15" cy="10" rx="2.1" ry="4.2" fill="#fff" stroke="#bb0000" stroke-width="0.6"/>',
+  ML: bV('#14b53a', '#fcd116', '#ce1126'),
+  LR: bH('#bf0a30', '#fff', '#bf0a30', '#fff', '#bf0a30', '#fff', '#bf0a30') +
+      '<rect width="11.5" height="11.43" fill="#002868"/>' + estrella('#fff', 5.75, 5.7, 3.1),
+  GA: bH('#009e60', '#fcd116', '#3a75c4'),
+  BF: bH('#ef2b2d', '#009e49') + estrella('#fcd116', 15, 10, 3.1),
+  NE: bH('#e05206', '#fff', '#0db02b') + disco('#e05206', 15, 10, 2.7),
+  SD: bH('#d21034', '#fff', '#000') + triIzq('#007229', 11),
+  NG: bV('#008751', '#fff', '#008751'),
+  SN: bV('#00853f', '#fdef42', '#e31b23') + estrella('#00853f', 15, 10, 2.7),
+  AO: bH('#ce1126', '#000') +
+      '<circle cx="15" cy="10" r="2.7" fill="none" stroke="#f9d616" stroke-width="0.8"/>' +
+      '<rect x="10.8" y="9.4" width="8.4" height="1.2" fill="#f9d616"/>',
+  MW: bH('#000', '#ce1126', '#339e35') + '<path fill="#ce1126" d="M10.8 6.2a4.2 4.2 0 0 1 8.4 0z"/>',
+  MR: fon('#006233') + '<rect width="30" height="2.4" fill="#cd2a3e"/>' +
+      '<rect y="17.6" width="30" height="2.4" fill="#cd2a3e"/>' +
+      '<path d="M9.6 8.4a5.4 5.4 0 0 0 10.8 0" fill="none" stroke="#ffc400" stroke-width="1.7"/>' +
+      estrella('#ffc400', 15, 7.2, 1.7),
+  CG: fon('#009543') + '<polygon points="18,0 30,0 12,20 0,20" fill="#fbde4a"/>' +
+      '<polygon points="30,0 30,20 12,20" fill="#dc241f"/>',
+  SZ: fon('#3e5eb9') + '<rect y="3.6" width="30" height="12.8" fill="#ffd900"/>' +
+      '<rect y="5.2" width="30" height="9.6" fill="#b10c0c"/>' +
+      '<rect x="7" y="9.2" width="16" height="1.7" fill="#fff" stroke="#000" stroke-width="0.4"/>',
+  CM: bV('#007a5e', '#ce1126', '#fcd116') + estrella('#fcd116', 15, 10, 2.7),
+  BI: fon('#1eb53a') + '<polygon points="0,0 30,0 15,10" fill="#ce1126"/>' +
+      '<polygon points="0,20 30,20 15,10" fill="#ce1126"/>' +
+      '<path d="M0 0 L30 20 M30 0 L0 20" stroke="#fff" stroke-width="3.6" fill="none"/>' +
+      disco('#fff', 15, 10, 4.3) + estrella('#ce1126', 15, 7.6, 1.3) +
+      estrella('#ce1126', 12.9, 11.4, 1.3) + estrella('#ce1126', 17.1, 11.4, 1.3),
+  TG: bH('#006a4e', '#ffce00', '#006a4e', '#ffce00', '#006a4e') +
+      '<rect width="12" height="12" fill="#d21034"/>' + estrella('#fff', 6, 6, 3.1),
+  RW: fon('#00a1de') + '<rect y="11" width="30" height="4.5" fill="#fad201"/>' +
+      '<rect y="15.5" width="30" height="4.5" fill="#20603d"/>' + disco('#e5be01', 24, 5.4, 2.3),
+  EH: bH('#000', '#fff', '#007a3d') + triIzq('#c4111b', 11) +
+      luna('#c4111b', '#fff', 18.6, 10, 2.5) + estrella('#c4111b', 22, 10, 1.4),
+  LS: fon('#fff') + '<rect width="30" height="5" fill="#00209f"/>' +
+      '<rect y="15" width="30" height="5" fill="#009543"/>' +
+      '<path fill="#000" d="M12.3 12.6h5.4L15 7.2z"/>',
+  BJ: '<rect width="10" height="20" fill="#008751"/>' +
+      '<rect x="10" width="20" height="10" fill="#fcd116"/>' +
+      '<rect x="10" y="10" width="20" height="10" fill="#e8112d"/>',
+  GM: fon('#fff') + '<rect width="30" height="6" fill="#ce1126"/>' +
+      '<rect y="7" width="30" height="6" fill="#0c1c8c"/>' +
+      '<rect y="14" width="30" height="6" fill="#3a7728"/>',
+
+  /* ------------------------------------------------------ Oceanía y Antártida */
+  NZ: fon('#00247d') + uJack(15, 10, '@UID@nz') +
+      estrella('#cc142b', 22, 5, 1.4) + estrella('#cc142b', 25.6, 9.4, 1.4) +
+      estrella('#cc142b', 22, 14.6, 1.4) + estrella('#cc142b', 18.8, 9.8, 1.2),
+  PG: fon('#ce1126') + '<polygon points="0,0 0,20 30,20" fill="#000"/>' +
+      '<path fill="#fcd116" d="M19 4.6l5.6 1 3.4-1.8-1.6 3.6 2.4 1-4.4 1-1.8 2.6-1-2.6-3.4-1z"/>' +
+      '<g fill="#fff"><circle cx="7" cy="6" r="1.1"/><circle cx="4" cy="11" r="1.1"/>' +
+      '<circle cx="10" cy="12.4" r="1.1"/><circle cx="7" cy="17" r="1.1"/>' +
+      '<circle cx="5.4" cy="13.8" r="0.7"/></g>',
+  NC: bH('#002b7f', '#ed1c24', '#009543') + disco('#fbde4a', 15, 10, 4.2) +
+      '<path d="M15 5.8v8.4M10.8 10h8.4" stroke="#000" stroke-width="0.8" fill="none"/>',
+  FJ: fon('#68bfe5') + uJack(15, 10, '@UID@fj') +
+      '<rect x="19" y="4.8" width="7.4" height="9.4" rx="1" fill="#fff" stroke="#ce1126" stroke-width="0.5"/>' +
+      '<rect x="19" y="4.8" width="7.4" height="2.2" fill="#ce1126"/>' +
+      '<rect x="22.3" y="7" width="0.8" height="7.2" fill="#ce1126"/>',
+  NR: fon('#002b7f') + '<rect y="9.2" width="30" height="1.6" fill="#ffc726"/>' +
+      estrella('#fff', 8, 14.6, 2.5),
+  SB: fon('#0051ba') + '<polygon points="0,20 30,20 30,0" fill="#215b33"/>' +
+      '<path d="M0 20 L30 0" stroke="#fcd116" stroke-width="2.3" fill="none"/>' +
+      '<g fill="#fff"><circle cx="4.4" cy="3" r="1"/><circle cx="10.4" cy="3" r="1"/>' +
+      '<circle cx="4.4" cy="8" r="1"/><circle cx="10.4" cy="8" r="1"/><circle cx="7.4" cy="5.5" r="1"/></g>',
+  PW: fon('#4aadd6') + disco('#ffde00', 12.4, 10, 5),
+  VU: fon('#d21034') + '<rect y="10" width="30" height="10" fill="#009543"/>' +
+      '<path d="M0 10 H30" stroke="#000" stroke-width="3" fill="none"/>' +
+      '<path d="M0 10 H30" stroke="#fdce12" stroke-width="1.4" fill="none"/>' +
+      '<polygon points="0,0 13,10 0,20" fill="#000"/>' +
+      '<path d="M4.6 8.4q2.4 1.6 0 3.2" stroke="#fdce12" stroke-width="0.9" fill="none"/>',
+  AQ: fon('#3a7ca8') +
+      '<path fill="#fff" d="M15 4.4c4.2 0 7.2 2.3 7.2 5.6s-3 5.6-7.2 5.6-7.2-2.3-7.2-5.6 3-5.6 7.2-5.6z"/>'
+  };
+})();
+let _n = 0;
+function banderaSvg(iso, titulo) {
+  const d = BANDERA[iso];
+  if (!d) return '';
+  const uid = 'bnd' + (++_n);
+  return '<svg class="bandera" viewBox="0 0 30 20" role="img" aria-label="Bandera de ' +
+         (titulo || iso) + '">' + d.replace(/@UID@/g, uid) + '</svg>';
+}
+
+// un pais por bandera; si dos paises comparten dibujo (Guayana Francesa y las
+// Antillas Francesas usan la de Francia) se listan los dos, para que se vea
+const porIso = {};
+Object.keys(PAIS_ISO).forEach(p => {
+  const i = PAIS_ISO[p];
+  (porIso[i] = porIso[i] || []).push(paisLabel(p));
+});
+
+const cont = document.getElementById('hoja');
+Object.keys(BANDERA).sort().forEach(iso => {
+  const nombres = porIso[iso] || ['(ningun pais usa este codigo)'];
+  const d = document.createElement('figure');
+  d.className = 'celda' + (porIso[iso] ? '' : ' huerfana');
+  d.innerHTML = '<div class="tiras">' +
+      '<span class="chico">' + banderaSvg(iso, iso) + '</span>' +
+      '<span class="grande">' + banderaSvg(iso, iso) + '</span></div>' +
+      '<figcaption><b>' + iso + '</b><br>' + nombres.join('<br>') + '</figcaption>';
+  cont.appendChild(d);
+});
+document.getElementById('cuenta').textContent =
+  Object.keys(BANDERA).length + ' dibujos para ' + Object.keys(PAIS_ISO).length + ' paises';
+document.getElementById('btnTema').onclick = function () {
+  document.body.classList.toggle('oscuro');
+  this.textContent = document.body.classList.contains('oscuro')
+    ? 'Cambiar a fondo claro' : 'Cambiar a fondo oscuro';
+};
+</script>
+</body>
+</html>

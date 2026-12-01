@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visor de Yacimientos Mineros</title>
+<meta name="description" content="Visor y dashboard de yacimientos mineros de 167 países, con detalle propio de Chile, Argentina, Perú, Bolivia, Brasil, Colombia, Uruguay y Australia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%232a78d6'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fcfcfb'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="cab">
+  <div class="cab-id">
+    <h1>Visor de Yacimientos Mineros</h1>
+    <p class="cab-sub" id="cabSub">Cargando…</p>
+  </div>
+  <div class="cab-acc">
+    <button class="btn" id="btnExportar" type="button" title="Descargar la selección actual en CSV">Exportar CSV</button>
+    <button class="btn btn-icono" id="btnTema" type="button" title="Cambiar tema" aria-label="Cambiar tema">◐</button>
+  </div>
+  <!-- las pestañas van DESPUÉS de los botones en el HTML a propósito: así el
+       orden del tabulador sigue el orden en que se leen en pantalla, que es
+       título, botones arriba a la derecha, y recién abajo los países -->
+  <!-- La fila de continentes la redibuja app.js entera, así que el botón de
+       Estados Unidos va FUERA de ella o se lo lleva el innerHTML. -->
+  <div class="fila-cont">
+    <nav class="tabs tabs-cont" id="tabsCont" aria-label="Filtrar por continente"></nav>
+    <!-- Estados Unidos va en archivo aparte y se pide con este botón: son
+         228.403 puntos y 71 MB, el 88% de MRDS. En el archivo base harían
+         lento el visor para todos, incluso para quien sólo mira Chile.
+         app.js lo esconde cuando no hay de dónde bajarlo. -->
+    <button type="button" id="btnUs" class="btn-us" hidden></button>
+  </div>
+  <nav class="tabs" id="tabsPais" aria-label="Filtrar por país"></nav>
+</header>
+
+<section class="kpis" id="kpis" aria-label="Indicadores"></section>
+
+<main class="grid">
+
+  <!-- ---------------------------------------------------------- FILTROS -->
+  <aside class="panel filtros" aria-label="Filtros">
+    <div class="panel-cab">
+      <h2>Filtros</h2>
+      <button class="btn btn-sutil" id="btnLimpiar" type="button">Limpiar</button>
+    </div>
+
+    <div class="campo">
+      <label for="fBuscar">Buscar por nombre</label>
+      <input type="search" id="fBuscar" placeholder="Ej: Escondida, Chuquicamata…" autocomplete="off">
+    </div>
+
+    <div class="campo">
+      <label for="fRegion">Región / provincia geológica</label>
+      <select id="fRegion"><option value="">Todas</option></select>
+    </div>
+
+    <details class="grupo-filtro" open>
+      <summary>Fuente <span class="cuenta" id="cntFuente"></span></summary>
+      <div class="ops" id="fFuente"></div>
+    </details>
+
+    <details class="grupo-filtro" open>
+      <summary>Recurso principal <span class="cuenta" id="cntGrupo"></span></summary>
+      <div class="ops" id="fGrupo"></div>
+    </details>
+
+    <details class="grupo-filtro" open>
+      <summary>Commodity <span class="cuenta" id="cntCommodity"></span></summary>
+      <input type="search" class="mini-buscar" id="fCommodityBuscar" placeholder="Filtrar lista…" autocomplete="off">
+      <div class="ops ops-scroll" id="fCommodity"></div>
+    </details>
+
+    <details class="grupo-filtro">
+      <summary>Estado <span class="cuenta" id="cntEstado"></span></summary>
+      <div class="ops" id="fEstado"></div>
+    </details>
+
+    <!-- Tonelaje. Sale del CSV MRDS_Tonelaje, que trae recurso in situ de MRDS,
+         y del tonelaje de la capa de Australia. OJO: son cifras históricas, el
+         80% de 1970 a 1999, y sólo 2.802 de 54.720 puntos declaran alguna. Por
+         eso "Sin tonelaje declarado" es un tramo más y no el resto implícito. -->
+    <details class="grupo-filtro">
+      <summary>Tonelaje <span class="cuenta" id="cntTonelaje"></span></summary>
+      <div class="ops" id="fTonelaje"></div>
+    </details>
+
+    <div class="campo campo-check">
+      <label class="check">
+        <input type="checkbox" id="fGeoinnova">
+        <span>Sólo con proyecto Geoinnova</span>
+      </label>
+    </div>
+  </aside>
+
+  <!-- ------------------------------------------------------------- MAPA -->
+  <section class="panel panel-mapa" aria-label="Mapa">
+    <div class="mapa-barra">
+      <div class="seg" id="segBase" role="group" aria-label="Mapa base">
+        <button type="button" data-base="estandar" class="on" title="Mapa topográfico de Esri, con relieve, fronteras y topónimos">Estándar</button>
+        <button type="button" data-base="satelite">Satélite</button>
+        <button type="button" data-base="topo">Topográfico</button>
+      </div>
+      <label class="sel-color">
+        <span>Color</span>
+        <!-- las opciones las llena app.js desde MODOS_COLOR: escritas a mano
+             acá, agregar un modo se olvidaba a medias y el modo nuevo quedaba
+             invisible aunque estuviera programado -->
+        <select id="selColor" title="Qué representa el color de cada punto"></select>
+      </label>
+      <!-- Acá estaba "Tamaño según yacimiento", que escalaba el símbolo con el
+           nivel 1 a 5 del yacimiento. Se quitó a pedido del usuario el
+           2026-11-10 y su lugar lo ocupa la casilla de tonelaje, que dice lo
+           mismo pero con el dato real en millones de toneladas en vez de un
+           nivel. El campo `tamano` sigue en los datos y en la ficha. -->
+      <!-- Hace TRES cosas de una: deja visibles sólo los puntos que declaran
+           tonelaje, les da tamaño según los Mt, y SUMA los depósitos del Excel
+           de tonelaje que no están en la vista normal porque viven en los ocho
+           países donde el visor usa la fuente nacional y deja MRDS fuera. Va
+           acá, en la barra del mapa, y no entre los filtros de la izquierda,
+           porque es una forma de mirar el mapa, no un filtro más de la ficha. -->
+      <label class="chk-tam chk-ton" title="Deja en el mapa sólo los yacimientos que declaran tonelaje, y el tamaño del punto pasa a ser proporcional a los millones de toneladas. Suma además los depósitos del Excel de tonelaje que no están en la vista normal, entre ellos los de Chile, Perú, Bolivia, Argentina y Brasil: vienen de MRDS, congelado en 2011, así que uno de ellos puede quedar al lado del punto de la fuente nacional de la misma mina.">
+        <input type="checkbox" id="chkSoloTonelaje"> Sólo con tonelaje <span class="sub">(tamaño por Mt)</span>
+      </label>
+      <div class="leyenda" id="leyenda"></div>
+    </div>
+    <div id="mapa"></div>
+    <p class="nota-mapa">
+      <span id="notaColor">El color indica el país.</span>
+      La precisión de origen varía:
+      revisa <em>Precisión estimada</em> en la ficha antes de usar una coordenada.
+    </p>
+  </section>
+
+  <!-- --------------------------------------------------------- GRÁFICOS -->
+  <aside class="panel graficos" aria-label="Gráficos">
+    <figure class="gr">
+      <figcaption>
+        <h3>Commodities más frecuentes</h3>
+        <p>Nº de yacimientos donde aparece</p>
+      </figcaption>
+      <div class="barras" id="grCommodity"></div>
+    </figure>
+
+    <figure class="gr">
+      <figcaption>
+        <h3>Estado</h3>
+        <p>Nº de yacimientos</p>
+      </figcaption>
+      <div class="barras" id="grEstado"></div>
+    </figure>
+
+    <figure class="gr">
+      <figcaption>
+        <h3 id="grTerrTitulo">Distribución territorial</h3>
+        <p>Nº de yacimientos</p>
+      </figcaption>
+      <div class="barras" id="grTerritorio"></div>
+    </figure>
+  </aside>
+</main>
+
+<!-- ------------------------------------------------------------- TABLA -->
+<section class="panel tabla-wrap">
+  <div class="panel-cab">
+    <h2>Detalle <span class="cuenta" id="cntTabla"></span></h2>
+    <div class="pag" id="paginacion"></div>
+  </div>
+  <div class="tabla-scroll">
+    <table class="tabla" id="tabla">
+      <thead>
+        <tr>
+          <th data-orden="id">ID</th>
+          <th data-orden="nombre">Nombre</th>
+          <th data-orden="pais">País</th>
+          <th data-orden="region">Región</th>
+          <th>Commodities</th>
+          <th data-orden="estado">Estado</th>
+          <th data-orden="fuente">Fuente</th>
+          <th data-orden="precision_m">Precisión</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="pie">
+  <p>
+    Nueve fuentes, que no se mezclan ni se deduplican entre sí. De la compilación propia de
+    Geoinnova: <a href="https://www.sernageomin.cl/" target="_blank" rel="noopener">SERNAGEOMIN</a>
+    (Chile), <a href="https://www.segemar.gov.ar/" target="_blank" rel="noopener">SEGEMAR</a>
+    (Argentina), <a href="https://www.gob.pe/ingemmet" target="_blank" rel="noopener">INGEMMET</a>
+    (Perú), <a href="https://www.sergeomin.gob.bo/" target="_blank" rel="noopener">SERGEOMIN</a>
+    (Bolivia) y <a href="https://www.ga.gov.au/" target="_blank" rel="noopener">Geoscience
+    Australia</a>, sin edición ni año de descarga registrados. Bajadas directamente del servicio:
+    <a href="https://geosgb.sgb.gov.br/" target="_blank" rel="noopener">Serviço Geológico do
+    Brasil</a>, <a href="https://datos.sgc.gov.co/" target="_blank" rel="noopener">Servicio
+    Geológico Colombiano</a> (Mapa Metalogénico 2022) y
+    <a href="https://visualizadorgeominero.dinamige.gub.uy/" target="_blank" rel="noopener">DINAMIGE</a>
+    (Uruguay). Y <a href="https://mrdata.usgs.gov/mrds/" target="_blank" rel="noopener">USGS
+    MRDS</a>, que aporta 20.478 puntos y es la única fuente de 159 de los 167 países. Los ocho
+    que tienen fuente propia o nacional (Argentina, Australia, Bolivia, Brasil, Chile, Colombia,
+    Perú y Uruguay) quedan excluidos de MRDS, para no contar dos veces el mismo yacimiento.
+    <span id="pieCalidad"></span>
+  </p>
+  <p class="pie-cred">
+    Mapa <a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre GL JS</a> ·
+    Bases © Esri y colaboradores ·
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ·
+    <a href="https://opentopomap.org/" target="_blank" rel="noopener">OpenTopoMap</a>
+  </p>
+</footer>
+
+<div class="ficha" id="ficha" hidden>
+  <div class="ficha-cab">
+    <h2 id="fichaTitulo"></h2>
+    <button class="btn btn-icono" id="fichaCerrar" type="button" aria-label="Cerrar">×</button>
+  </div>
+  <div class="ficha-cuerpo" id="fichaCuerpo"></div>
+</div>
+
+<div class="cargando" id="cargando"><span></span>Cargando yacimientos…</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

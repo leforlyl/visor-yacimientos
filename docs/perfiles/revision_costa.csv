@@ -1,0 +1,187 @@
+id,fuente,pais,nombre,lon,lat,grupo,recurso,dist_costa_m,clasificacion
+AU-00025,geoscience_au,Australia,Kanmantoo,138.000000,-35.050000,metalico,Cu-Au,20671,REVISAR
+SGB-63736,sgb,Brasil,Tijucas,-48.400548,-27.213433,no_metalico,Argila,8456,REVISAR
+MR-10060546,mrds,Venezuela,Lizardo,-68.266200,10.801030,metalico,Phosphorus-Phosphates,6353,REVISAR
+SGB-73079,sgb,Brasil,BR-101,-52.100850,-31.743475,no_metalico,Areia,5248,REVISAR
+SGB-73363,sgb,Brasil,Meio de Area,-35.817776,-9.806711,no_metalico,Argilito  Saibro,4396,REVISAR
+AR-00300,segemar,Argentina,Gneis Martin Garcia,-58.254160,-34.178610,no_metalico,gneis,4095,REVISAR
+SGB-49890,sgb,Brasil,Itacupim,-46.183863,-1.080717,metalico,Aluminio  Fosforo,3145,REVISAR
+SGB-17809,sgb,Brasil,Ne de Madre de Deus,-38.591990,-12.737389,no_metalico,Calcario,3011,REVISAR
+SGB-56213,sgb,Brasil,Furo da Marinha,-48.299300,-1.160870,no_metalico,Argila,1833,REVISAR
+MR-10063748,mrds,Ecuador,Isla De La Plata,-81.008180,-1.275570,metalico,Mercury,19333,nombre de isla
+CL-06555,sernageomin,Chile,Isla Tuap,-73.513380,-44.934240,metalico,Cu,10897,nombre de isla
+CL-06602,sernageomin,Chile,Isla Tuap,-73.495850,-44.933770,metalico,Au,9731,nombre de isla
+CL-06547,sernageomin,Chile,Isla Betecoy,-73.863130,-43.966300,no_metalico,No especificado,7216,nombre de isla
+CL-07017,sernageomin,Chile,Isla Magdalena,-70.577490,-52.919550,no_metalico,Rocas Fosforicas,6753,nombre de isla
+CL-06984,sernageomin,Chile,Isla Elena,-73.421810,-45.120570,no_metalico,Aridos,6455,nombre de isla
+SGB-17820,sgb,Brasil,Ilha do Frade,-38.700871,-12.787119,no_metalico,Calcario,6226,nombre de isla
+CL-06608,sernageomin,Chile,Isla Grevy,-67.370300,-55.350700,metalico,Au,5432,nombre de isla
+CL-06558,sernageomin,Chile,Isla Packsadle,-68.088830,-55.400910,metalico,Cu,3664,nombre de isla
+CL-07271,sernageomin,Chile,LEUCAYEC,-73.583330,-44.050000,metalico,CUMO,3648,nombre de isla
+SGB-17814,sgb,Brasil,Contorno da Ilha de Mare,-38.545320,-12.753779,no_metalico,Calcario,3595,nombre de isla
+CL-07016,sernageomin,Chile,Isla Contramaestre,-70.347140,-52.939460,no_metalico,Rocas Fosforicas,3099,nombre de isla
+CL-06556,sernageomin,Chile,Isla Elena,-73.806000,-44.239000,metalico,Cu,2968,nombre de isla
+CL-07013,sernageomin,Chile,Isla Marta,-70.579920,-52.846450,no_metalico,Rocas Fosforicas,2666,nombre de isla
+CL-06550,sernageomin,Chile,Isla Harry,-73.232590,-44.219490,metalico,Cu,2622,nombre de isla
+CL-06605,sernageomin,Chile,Isla Bertrand,-67.938330,-55.231670,metalico,Au,2588,nombre de isla
+SGB-40430,sgb,Brasil,Camamu/Ilha Grande,-39.012825,-13.925455,metalico,Bario,2540,nombre de isla
+SGB-17802,sgb,Brasil,Sw da Ilha de Cajaiba,-38.701991,-12.656009,no_metalico,Calcario,2442,nombre de isla
+SGB-17038,sgb,Brasil,Ilha Matarandiba / Fazenda Oiteiro,-38.768377,-13.019895,no_metalico,Salgema,2126,nombre de isla
+SGB-17575,sgb,Brasil,Ilha Pequena,-39.014215,-13.939345,metalico,Bario,1984,nombre de isla
+CL-06604,sernageomin,Chile,Isla Hind,-69.334860,-55.501740,metalico,Cu,1935,nombre de isla
+SGB-17801,sgb,Brasil,A Este da Ilha de Cajaiba,-38.671991,-12.649619,no_metalico,Calcario,1812,nombre de isla
+SGB-17810,sgb,Brasil,N da Ilha de Mare,-38.535600,-12.738509,no_metalico,Calcario,1801,nombre de isla
+CL-06606,sernageomin,Chile,Isla Scott,-67.827220,-55.274170,metalico,Au,1455,nombre de isla
+SGB-17030,sgb,Brasil,Marau/Ilha do Tanque,-38.979491,-14.011566,no_metalico,Gipsita,1016,nombre de isla
+SGB-50696,sgb,Brasil,Ilha do Celeiro,-34.845288,-7.683757,no_metalico,Calcario,988,nombre de isla
+SGB-17835,sgb,Brasil,Ilha dos Canas,-38.680321,-12.924620,no_metalico,Calcario,903,nombre de isla
+CL-06576,sernageomin,Chile,Isla Nueva,-66.639050,-55.281990,metalico,Au,743,nombre de isla
+CL-06579,sernageomin,Chile,Isla Navarino,-67.582530,-55.188190,metalico,Au,698,nombre de isla
+CL-06607,sernageomin,Chile,Isla Ipun,-74.737370,-44.636810,metalico,Au,416,nombre de isla
+CL-06548,sernageomin,Chile,Isla Llenihuenu,-74.238930,-44.026570,metalico,Cu,322,nombre de isla
+SGB-58650,sgb,Brasil,Ilha Sao Joaozinho,-46.019207,-1.112345,no_metalico,Calcario,286,nombre de isla
+CL-06575,sernageomin,Chile,Isla Lennox,-67.033370,-55.330440,metalico,Au,253,nombre de isla
+CL-06578,sernageomin,Chile,Isla Picton,-66.874910,-55.095560,metalico,Au,182,nombre de isla
+CL-06985,sernageomin,Chile,Isla Elisa,-73.336820,-45.288620,no_metalico,Aridos,163,nombre de isla
+CL-06581,sernageomin,Chile,Isla Navarino,-67.957310,-55.212360,metalico,Cu,159,nombre de isla
+SGB-58716,sgb,Brasil,Ilha Trauira,-45.599080,-1.271520,metalico,Fosforo,76,nombre de isla
+SGB-17821,sgb,Brasil,Baia de Todos Os Santos Xxvi,-38.673371,-12.791559,no_metalico,Calcario,9090,nombre de cuerpo de agua
+SGB-17064,sgb,Brasil,Baia de Todos Os Santos Xxiv,-38.617260,-12.787119,no_metalico,Calcario,8272,nombre de cuerpo de agua
+SGB-17827,sgb,Brasil,Baia de Todos Os Santos Xxv,-38.631991,-12.823230,no_metalico,Calcario,7412,nombre de cuerpo de agua
+SGB-17817,sgb,Brasil,Baia de Todos Os Santos Xx,-38.560040,-12.775729,no_metalico,Calcario,6311,nombre de cuerpo de agua
+SGB-17823,sgb,Brasil,Baia de Todos Os Santos Xxi,-38.550600,-12.799340,no_metalico,Calcario,5080,nombre de cuerpo de agua
+SGB-17806,sgb,Brasil,Baia de Todos Os Santos Xiii,-38.698651,-12.709059,no_metalico,Calcario,4506,nombre de cuerpo de agua
+SGB-17829,sgb,Brasil,Baia de Todos Os Santos Ix,-38.688381,-12.838780,no_metalico,Calcario,3871,nombre de cuerpo de agua
+SGB-17819,sgb,Brasil,Baia de Todos Os Santos Xv,-38.728371,-12.785729,no_metalico,Calcario,3523,nombre de cuerpo de agua
+AR-00212,segemar,Argentina,Bahia San Blas,-62.192770,-40.572500,metalico,Ti  Fe,3163,nombre de cuerpo de agua
+SGB-17812,sgb,Brasil,Baia de Todos Os Santos III,-38.561990,-12.744059,no_metalico,Calcario,3123,nombre de cuerpo de agua
+SGB-17804,sgb,Brasil,Baia de Todos Os Santos Vi,-38.711151,-12.696559,no_metalico,Calcario,2564,nombre de cuerpo de agua
+SGB-17836,sgb,Brasil,Baia de Todos Os Santos Xxii,-38.706711,-12.947390,no_metalico,Calcario,2552,nombre de cuerpo de agua
+SGB-17826,sgb,Brasil,Baia de Todos Os Santos Xviii,-38.521990,-12.818510,no_metalico,Calcario,2425,nombre de cuerpo de agua
+SGB-17837,sgb,Brasil,Enseada da Boa Vista,-38.702541,-12.964060,no_metalico,Calcario,2256,nombre de cuerpo de agua
+SGB-17811,sgb,Brasil,Baia de Todos Os Santos Viii,-38.720321,-12.741839,no_metalico,Calcario,2022,nombre de cuerpo de agua
+SGB-17824,sgb,Brasil,Baia de Todos Os Santos Xix,-38.520880,-12.800450,no_metalico,Calcario,1872,nombre de cuerpo de agua
+AR-00213,segemar,Argentina,Bahia San Blas (Beatriz  Don Claudio  Laura  etc),-62.233330,-40.583330,metalico,Fe  Ti  Zr,1748,nombre de cuerpo de agua
+SGB-17825,sgb,Brasil,Baia de Todos Os Santos Xvi,-38.763932,-12.812949,no_metalico,Calcario,1554,nombre de cuerpo de agua
+SGB-17807,sgb,Brasil,Baia de Todos Os Santos Xi,-38.574760,-12.719339,no_metalico,Calcario,1529,nombre de cuerpo de agua
+SGB-17832,sgb,Brasil,Baia de Todos Os Santos X,-38.496710,-12.863780,no_metalico,Calcario,1442,nombre de cuerpo de agua
+SGB-17805,sgb,Brasil,Baia de Todos Os Santos Vii,-38.734211,-12.705729,no_metalico,Calcario,1280,nombre de cuerpo de agua
+SGB-17808,sgb,Brasil,Baia de Todos Os Santos V,-38.734211,-12.724889,no_metalico,Calcario,1221,nombre de cuerpo de agua
+CL-06562,sernageomin,Chile,Bahia Oracion,-73.557640,-52.140310,metalico,Cu,1087,nombre de cuerpo de agua
+SGB-17816,sgb,Brasil,Baia de Todos Os Santos Xii,-38.742261,-12.764339,no_metalico,Calcario,1068,nombre de cuerpo de agua
+SGB-17831,sgb,Brasil,Baia de Todos Os Santos Xvii,-38.755872,-12.856840,no_metalico,Calcario,853,nombre de cuerpo de agua
+CL-02859,sernageomin,Chile,Bandurrias,-70.257250,-22.412730,metalico,Cu-(Ag  Au),782,nombre de cuerpo de agua
+SGB-73338,sgb,Brasil,Proximo a Lagoa Manguaba,-35.938060,-9.608694,no_metalico,Areia,779,nombre de cuerpo de agua
+SGB-17813,sgb,Brasil,Baia de Todos Os Santos Iv,-38.735321,-12.745169,no_metalico,Calcario,722,nombre de cuerpo de agua
+SGB-24970,sgb,Brasil,Rio Turiacu,-45.360358,-1.550380,metalico,Ouro,610,nombre de cuerpo de agua
+SGB-62795,sgb,Brasil,Ceramica Jacemir - Maria das Dores dos Santos,-51.150400,-0.044300,no_metalico,Argila,579,nombre de cuerpo de agua
+SGB-17815,sgb,Brasil,Baia de Todos Os Santos Xxiii,-38.508100,-12.762119,no_metalico,Calcario,517,nombre de cuerpo de agua
+SGB-73337,sgb,Brasil,Proximo a Lagoa Manguaba,-35.923480,-9.611591,no_metalico,Areia,516,nombre de cuerpo de agua
+SGB-62798,sgb,Brasil,Olaria Jesus nos Proteja - Bairro Elesbao,-51.194300,-0.049700,no_metalico,Argila,252,nombre de cuerpo de agua
+SGB-40177,sgb,Brasil,Praia de Ubaia,-40.559036,-20.749650,metalico,Terras raras  Titanio  Zirconio,223,nombre de cuerpo de agua
+SGB-40178,sgb,Brasil,Lagoa Pires  Joana  Jacunem,-40.483681,-20.652087,metalico,Terras raras  Torio  Zirconio,208,nombre de cuerpo de agua
+CL-06574,sernageomin,Chile,Bahia Felipe,-69.905560,-52.841110,metalico,Au,125,nombre de cuerpo de agua
+CL-04271,sernageomin,Chile,Ana Maria 1/10,-71.618470,-30.250320,metalico,Au,84,nombre de cuerpo de agua
+SGB-73336,sgb,Brasil,Proximo a Lagoa Manguaba,-35.907860,-9.632627,no_metalico,Areia,80,nombre de cuerpo de agua
+SGB-17818,sgb,Brasil,Baia de Todos Os Santos Xiv,-38.763932,-12.784619,no_metalico,Calcario,63,nombre de cuerpo de agua
+SGB-33951,sgb,Brasil,Area-1 Ses-54,-36.673914,-10.947661,energetico,Gas natural  Petroleo,30635,hidrocarburo costa afuera
+SGB-33883,sgb,Brasil,Campo de Dourado,-36.960026,-11.093502,energetico,Gas natural  Petroleo,13913,hidrocarburo costa afuera
+SGB-33875,sgb,Brasil,Campo de Caioba,-36.922526,-10.987941,energetico,Gas natural  Petroleo,12355,hidrocarburo costa afuera
+SGB-33880,sgb,Brasil,Campo de Caioba,-36.953084,-11.010164,energetico,Gas natural  Petroleo,10474,hidrocarburo costa afuera
+SGB-33882,sgb,Brasil,Campo de Guaricema,-37.044757,-11.139332,energetico,Gas natural  Petroleo,8759,hidrocarburo costa afuera
+SGB-40175,sgb,Brasil,Campo Cacao,-39.655858,-19.098123,energetico,Gas natural  Petroleo,6495,hidrocarburo costa afuera
+SGB-33881,sgb,Brasil,Campo de Camorim,-36.973916,-10.957381,energetico,Petroleo,5985,hidrocarburo costa afuera
+SGB-33952,sgb,Brasil,Tainha,-36.573913,-10.614330,energetico,Gas natural  Petroleo,5435,hidrocarburo costa afuera
+SGB-33965,sgb,Brasil,Campo de Robalo,-36.654474,-10.657380,energetico,Gas natural  Petroleo,5207,hidrocarburo costa afuera
+SGB-33892,sgb,Brasil,Salgo,-36.603083,-10.604610,energetico,Gas natural  Petroleo,3233,hidrocarburo costa afuera
+CL-07004,sernageomin,Chile,Isla Guarello,-75.336570,-50.369710,energetico,Carbonatos de Calcio,2788,hidrocarburo costa afuera
+CL-07005,sernageomin,Chile,Isla Tarlton,-75.419960,-50.387220,energetico,Carbonatos de Calcio,2389,hidrocarburo costa afuera
+SGB-6135,sgb,Brasil,Ilha de Itaoca,-43.067039,-22.783819,energetico,Turfa,1263,hidrocarburo costa afuera
+SGB-33868,sgb,Brasil,Ilha Pequena,-37.200308,-11.061552,energetico,Gas natural  Petroleo,890,hidrocarburo costa afuera
+CL-06940,sernageomin,Chile,Isla Lemuy,-73.599230,-42.618340,energetico,Turba,635,hidrocarburo costa afuera
+CL-03533,sernageomin,Chile,Gatico,-70.255480,-22.461710,energetico,Carbonatos de Calcio,366,hidrocarburo costa afuera
+SGB-19933,sgb,Brasil,Lobato,-38.483100,-12.914620,energetico,Gas natural  Petroleo,336,hidrocarburo costa afuera
+SGB-19934,sgb,Brasil,Jeribatuba,-38.794772,-13.067121,energetico,Gas natural  Petroleo,260,hidrocarburo costa afuera
+CL-02012,sernageomin,Chile,Maria Isabel,-70.797380,-26.964220,energetico,Carbonatos de Calcio,186,hidrocarburo costa afuera
+CL-06931,sernageomin,Chile,Quicavi,-73.373830,-42.257800,energetico,Turba,22,hidrocarburo costa afuera
+AR-01061,segemar,Argentina,Cantera Aresil S.A.,-58.188050,-32.689160,no_metalico,arena,1360,borde de costa
+AR-01081,segemar,Argentina,Cantera La Milagrosa  Puerto Campichuelo  San Marcos Trading S.A.,-58.183050,-32.708880,no_metalico,Arena,1327,borde de costa
+SGB-6622,sgb,Brasil,Itaguai,-43.937879,-22.929095,no_metalico,Brita,1293,borde de costa
+SGC-5215,sgc,Colombia,Cabo de La Vela,-72.168084,12.208338,no_metalico,Magnesita-MgCO3,1210,borde de costa
+SGB-40223,sgb,Brasil,Praia de Meaipe,-40.527015,-20.733817,metalico,Terras raras  Titanio  Torio  Zirconio,1102,borde de costa
+CL-06560,sernageomin,Chile,Fiordo Encuentro,-73.640890,-51.519060,metalico,Cu,1085,borde de costa
+CL-06599,sernageomin,Chile,Rio Rosario,-70.140280,-53.455500,metalico,Au,1075,borde de costa
+CL-06559,sernageomin,Chile,Cutter Cove,-72.425280,-53.357500,metalico,Cu,1074,borde de costa
+SGB-40221,sgb,Brasil,Praia de Meaipe,-40.537848,-20.740772,metalico,Terras raras  Titanio  Torio,972,borde de costa
+CL-07023,sernageomin,Chile,Sector Lena Dura,-70.943200,-53.231900,no_metalico,Aridos,970,borde de costa
+SGB-60701,sgb,Brasil,Praia de Tibau do Sul,-35.085575,-6.188011,no_metalico,Caulim,841,borde de costa
+SGB-56203,sgb,Brasil,Margem Esquerda do Rio Bituba,-48.196040,-1.015500,no_metalico,Argila,790,borde de costa
+SGB-62791,sgb,Brasil,Ceramica Fortaleza,-51.141500,-0.046000,no_metalico,Argila,790,borde de costa
+SGB-3713,sgb,Brasil,Cabo Frio,-41.989253,-22.875211,no_metalico,Salgema,759,borde de costa
+SGB-55909,sgb,Brasil,Pedreira Mutui,-48.340630,-1.308701,no_metalico,Arenito,748,borde de costa
+CL-06526,sernageomin,Chile,Moncul,-73.427650,-38.740900,metalico,Ti  Fe  Cr,694,borde de costa
+SGB-62792,sgb,Brasil,Ceramica do Chico - Ceramica F. da Costa Torres Me,-51.148400,-0.044900,no_metalico,Argila,651,borde de costa
+CL-06937,sernageomin,Chile,Sin Nombre,-73.598540,-42.334580,no_metalico,Aridos,632,borde de costa
+SGB-55910,sgb,Brasil,Mutui,-48.340450,-1.310156,no_metalico,Laterita,626,borde de costa
+SGB-62817,sgb,Brasil,Ceramica Amapa Telhas,-51.128600,-0.044100,no_metalico,Argila,611,borde de costa
+CL-06728,sernageomin,Chile,Boca Maule,-73.186210,-36.997950,no_metalico,Cuarzo,590,borde de costa
+AR-03382,segemar,Argentina,Barrancas Blancas,-68.462500,-54.854440,metalico,Cu  Ag,574,borde de costa
+SGB-58883,sgb,Brasil,Farol de Sao Marcos,-44.303333,-2.489167,no_metalico,Calcario,574,borde de costa
+SGB-62793,sgb,Brasil,J.J. Ceramica,-51.150000,-0.044200,no_metalico,Argila,569,borde de costa
+SGB-62818,sgb,Brasil,Igarape Fortaleza   Ramal do Abacate  Ceramica Forte,-51.141800,-0.044000,no_metalico,Argila,567,borde de costa
+SGC-5891,sgc,Colombia,Cantera Maracaibo Boxton,-81.363824,13.378630,no_metalico,Agregados,544,borde de costa
+AR-01087,segemar,Argentina,Cantera Piedritas,-58.213330,-32.574720,no_metalico,aridos,541,borde de costa
+SGB-62794,sgb,Brasil,Ceramica Bom Jesus,-51.149900,-0.043800,no_metalico,Argila,524,borde de costa
+CL-02769,sernageomin,Chile,Tomoyo,-70.258560,-22.449750,metalico,Cu,518,borde de costa
+MR-10060540,mrds,Venezuela,Manicuare,-64.049430,10.567710,metalico,Aluminum,517,borde de costa
+SGB-58648,sgb,Brasil,Rio Iriri Mirim,-45.961683,-1.205236,no_metalico,Calcario,500,borde de costa
+CL-06484,sernageomin,Chile,Moncul,-73.429440,-38.743380,metalico,Ti-(Cr  Fe),490,borde de costa
+SGB-62784,sgb,Brasil,Sardos e Filhos CerOmica,-51.144100,-0.043100,no_metalico,Argila,461,borde de costa
+SGB-58463,sgb,Brasil,Igarape do Puca,-44.403217,-2.407345,no_metalico,Calcario,460,borde de costa
+MR-10063330,mrds,Ecuador,Unknown Name,-80.049820,0.634890,metalico,Iron  Gold  Titanium  Metal,454,borde de costa
+SGB-6517,sgb,Brasil,Cabo Frio,-41.916752,-22.516043,no_metalico,Saibro,452,borde de costa
+MR-10279944,mrds,Venezuela,Higuerote,-66.099470,10.484340,metalico,Copper,429,borde de costa
+CL-03421,sernageomin,Chile,Pisagua Viejo,-70.207300,-19.562580,no_metalico,Sulfatos de Calcio,427,borde de costa
+SGC-5887,sgc,Colombia,Antigua explotacion Maracaibo,-81.356920,13.373665,no_metalico,Agregados,424,borde de costa
+MR-10063329,mrds,Ecuador,Unknown Name,-80.249830,-0.148400,metalico,Iron  Titanium  Metal,398,borde de costa
+AR-01053,segemar,Argentina,Ao. San Miguel,-58.209720,-32.632770,no_metalico,aridos,383,borde de costa
+CL-02771,sernageomin,Chile,Rakelmar,-70.256710,-22.459700,metalico,Cu,380,borde de costa
+SGB-6372,sgb,Brasil,Mombaca,-44.285381,-23.011872,no_metalico,Granito,375,borde de costa
+SGB-56154,sgb,Brasil,Estrada para sao luis da Laura,-48.220511,-1.034126,no_metalico,Arenito,374,borde de costa
+AR-01132,segemar,Argentina,-33.29527 -58.46694,-58.197220,-32.695550,no_metalico,arena,364,borde de costa
+SGB-62787,sgb,Brasil,area de Extracao do Abel,-51.152000,-0.042200,no_metalico,Argila,341,borde de costa
+SGB-17029,sgb,Brasil,Marau/Joao Branco,-38.973936,-14.071289,no_metalico,Marauito,332,borde de costa
+SGB-58461,sgb,Brasil,Porto de Itaqui,-44.366709,-2.578309,no_metalico,Cascalho,327,borde de costa
+CL-02922,sernageomin,Chile,Santa Juana,-70.274450,-22.593240,metalico,Cu,320,borde de costa
+SGB-24919,sgb,Brasil,Esteio,-44.570353,-2.530386,no_metalico,Argila,309,borde de costa
+CL-03476,sernageomin,Chile,Huanillos Sur,-70.093570,-21.213530,no_metalico,Rocas Fosforicas,295,borde de costa
+SGC-5894,sgc,Colombia,Cantera Duppy Gully,-81.721301,12.539870,no_metalico,Balasto,288,borde de costa
+MR-10060544,mrds,Venezuela,Yacua,-62.132710,10.701020,metalico,Calcium,286,borde de costa
+AR-01130,segemar,Argentina,Puerto Campichuelo NW,-58.200830,-32.685550,no_metalico,arena,282,borde de costa
+SGB-62797,sgb,Brasil,Ceramica Noronha - Bairro Elesbao,-51.194200,-0.049700,no_metalico,Argila,255,borde de costa
+CL-02860,sernageomin,Chile,Julia,-70.251380,-22.407350,metalico,Cu,238,borde de costa
+CL-05866,sernageomin,Chile,Pullalli,-71.428180,-32.359470,metalico,Au,237,borde de costa
+SGB-17803,sgb,Brasil,Ponta do Costadinho,-38.729491,-12.684339,no_metalico,Calcario,236,borde de costa
+SGB-58466,sgb,Brasil,Proximo a Esteio,-44.574068,-2.533161,no_metalico,Argila,232,borde de costa
+AR-01131,segemar,Argentina,Puerto Campichuelo SW,-58.195830,-32.706380,no_metalico,arena,222,borde de costa
+SGB-62786,sgb,Brasil,Ceramica Miranda,-51.155200,-0.041000,no_metalico,Argila,199,borde de costa
+CL-06703,sernageomin,Chile,Cocholgue,-72.969880,-36.600640,no_metalico,Cuarzo,195,borde de costa
+SGB-7755,sgb,Brasil,Jacaraipe (Capuba),-40.183678,-20.167148,metalico,Titanio,186,borde de costa
+CL-02157,sernageomin,Chile,Punta Chaca,-70.355710,-18.791310,metalico,Cu,184,borde de costa
+PE-00076,ingemmet,Peru,El Huaro,-78.363333,-9.625000,metalico,Oxidos de Fe-Cu-Au (IOCG),182,borde de costa
+SGB-7759,sgb,Brasil,Perocao,-40.458681,-20.625483,metalico,Terras raras  Torio  Zirconio,177,borde de costa
+CL-05795,sernageomin,Chile,Huentelauquen Sur,-71.553880,-31.646830,metalico,Au,168,borde de costa
+CL-02204,sernageomin,Chile,Tana,-70.205130,-19.556970,metalico,Ti-(Fe),156,borde de costa
+SGB-56193,sgb,Brasil,Proximo de Sao Jose de Aracy,-48.271118,-1.172696,no_metalico,Areia,155,borde de costa
+SGB-17830,sgb,Brasil,Paripe,-38.479490,-12.846840,no_metalico,Calcario,155,borde de costa
+AR-03381,segemar,Argentina,Arroyo Rojo,-68.450000,-54.850000,metalico,Pb  Zn  Cu  Au  Ag,153,borde de costa
+SGB-20615,sgb,Brasil,Fazenda Magalhaes,-38.928102,-13.947677,metalico,Titanio,143,borde de costa
+CL-03474,sernageomin,Chile,El Cura y La Paloma,-70.171770,-21.018000,no_metalico,Rocas Fosforicas,139,borde de costa
+SGB-62743,sgb,Brasil,Ceramica Uniao - Bairro Elesbao,-51.192800,-0.047900,no_metalico,Argila,95,borde de costa
+CL-02857,sernageomin,Chile,Orita,-70.249390,-22.402850,metalico,Cu,82,borde de costa
+SGB-40222,sgb,Brasil,Siri,-40.850352,-21.100484,metalico,Terras raras  Titanio  Torio  Zirconio,77,borde de costa
+MR-10093204,mrds,Ecuador,Pascuales,-79.878990,-2.081640,metalico,Iron,72,borde de costa
+SGB-40062,sgb,Brasil,Pedreira Cisel-Jurujuba-Niteroi,-43.107595,-22.939653,no_metalico,Gnaisse,55,borde de costa
+SGB-24934,sgb,Brasil,Fazenda Fonte Limpa,-44.670354,-2.890389,no_metalico,Argila,50,borde de costa
+CL-03803,sernageomin,Chile,Huentelauquen,-71.570790,-31.585100,no_metalico,Recursos Siliceos,47,borde de costa
+CL-06379,sernageomin,Chile,Porma,-73.271980,-39.121640,metalico,Au,46,borde de costa

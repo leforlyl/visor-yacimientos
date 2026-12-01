@@ -1,0 +1,242 @@
+﻿### LOCATION: filas=308148  dep_id_SA=16561  paises=164
+
+--- Top 25 paises (sitios distintos) ---
+United States                    266600
+Mexico                             4763
+Chile                              4081
+Peru                               3055
+Argentina                          2400
+Brazil                             2078
+Bolivia                            1661
+Canada                             1551
+Russia                             1395
+Australia                          1195
+China                              1053
+Colombia                           1016
+India                               781
+South Africa                        705
+Venezuela                           637
+Ecuador                             591
+Guyana                              584
+France                              481
+Costa Rica                          452
+Cuba                                450
+Japan                               415
+Iran                                411
+Philippines                         359
+Jamaica                             357
+Panama                              287
+
+--- Sudamerica ---
+Chile                              4081
+Peru                               3055
+Argentina                          2400
+Brazil                             2078
+Bolivia                            1661
+Colombia                           1016
+Venezuela                           637
+Ecuador                             591
+Guyana                              584
+Uruguay                             258
+Suriname                            152
+Paraguay                             48
+
+### CHILE: sitios = 4081
+
+### DEPOSITS total mundial = 304632
+
+--- Chile: development status ---
+Past Producer               3011
+Occurrence                   501
+Producer                     423
+Prospect                      95
+Plant                         39
+Unknown                       12
+
+--- Chile: record type ---
+Site                        4048
+District                      33
+
+--- Chile: deposit type (top 15) ---
+Vein                                            2531
+(vacio)                                         1082
+Stratabound                                      243
+Manto                                            133
+Placer                                            32
+Stratiform                                        10
+Replacement                                       10
+LACUSTRINE SEDIMENTARY, EVAPORITE                 10
+Sedimentary                                        7
+Stockwork                                          5
+LACUSTRINE EVAPORITE, SEDIMENTARY                  3
+LACUSTRINE EVAPORITE                               2
+LACUSTRINE SEDIMENTARY                             2
+BRECCIA PIPE                                       1
+Stratabound Exhalative                             1
+
+--- Chile: production size ---
+S            3238
+N             435
+(vacio)       150
+Y             115
+U              92
+M              41
+L              10
+significant (Y) = 71
+
+--- Chile: anio de INSERCION del registro ---
+(vacio)       190
+2002         3864
+2007           27
+
+--- Chile: anio de ULTIMA ACTUALIZACION del registro ---
+(vacio)       217
+2003         3864
+
+--- Sudamerica: anio de ULTIMA ACTUALIZACION ---
+(vacio)      2857
+2003        13671
+2007           19
+2008           13
+2014            1
+
+--- Chile: primer anio de produccion (top 12) ---
+1970            6
+1994            5
+1960            5
+1992            4
+1996            4
+1984            3
+1955            3
+1986            3
+1991            3
+1957            3
+1995            3
+1959            3
+
+--- Chile: anio de descubrimiento (top 12) ---
+1850           10
+1958            7
+1981            5
+1868            4
+1904            3
+1991            3
+1938            2
+1916            2
+1561            2
+1914            2
+1931            2
+1894            2
+
+### COORDS Chile: sitios con coordenada WGS84 = 4081 de 4081
+registros con elevacion = 2967
+--- datum original ---
+NAD27                  4081
+--- precision de ubicacion (top 10) ---
+(vacio)                                    3828
+1000                                        100
+250                                          59
+2000                                         31
+5000                                         23
+10000                                        19
+500                                          14
+100                                           7
+coordenadas repetidas exactas (grupos) = 64
+
+### COMMODITY Chile - top 20 (todas las importancias)
+Copper                         3031
+Gold                           1194
+Silver                          642
+Lead                            302
+Iron                            204
+Zinc                            197
+Molybdenum                      126
+Manganese                       125
+Boron-Borates                    50
+Cobalt                           42
+Limestone, General               34
+Uranium                          31
+Phosphorus-Phosphates            29
+Mercury                          22
+Tungsten                         21
+Nitrogen-Nitrates                20
+Sodium                           16
+Halite                           15
+Antimony                         15
+Nickel                           14
+--- top 15 primarias ---
+Copper                         2666
+Gold                           1014
+Silver                          432
+Lead                            189
+Iron                            169
+Manganese                       120
+Zinc                             77
+Molybdenum                       50
+Limestone, General               34
+Boron-Borates                    33
+Cobalt                           23
+Nitrogen-Nitrates                20
+Mercury                          15
+Iodine                           13
+Tungsten                         13
+
+### REFERENCIAS Chile: 13981 registros
+--- decada de la referencia citada ---
+1880s           4
+1890s           1
+1900s           9
+1910s          41
+1920s         113
+1930s         102
+1940s         203
+1950s         112
+1960s         985
+1970s        1198
+1980s        4928
+1990s         491
+2000s           9
+2010s           8
+2020s          19
+--- decada de la referencia MAS RECIENTE por sitio ---
+1920s          14
+1930s           1
+1940s          20
+1950s           9
+1960s          60
+1970s         103
+1980s        3553
+1990s         241
+2000s           9
+2010s           8
+2020s          18
+sitios de Chile sin referencia fechable = 45
+
+### COBERTURA POR TABLA (sitios de Chile con al menos 1 registro)
+Ages.txt                 filas=   7213  sitios=  3492  ( 85,6% de Chile)
+Alteration.txt           filas=    950  sitios=   950  ( 23,3% de Chile)
+Analytical_data.txt      filas=   1396  sitios=   773  ( 18,9% de Chile)
+Comments.txt             filas=   3092  sitios=  1619  ( 39,7% de Chile)
+Conc_proc.txt            filas=     51  sitios=    51  (  1,2% de Chile)
+Districts.txt            filas=   3116  sitios=  3116  ( 76,4% de Chile)
+Dups.txt                 filas=    144  sitios=   136  (  3,3% de Chile)
+Groupings.txt            filas=      0  sitios=     0  (    0% de Chile)
+Holdings.txt             filas=    107  sitios=    56  (  1,4% de Chile)
+Land_status.txt          filas=     27  sitios=    27  (  0,7% de Chile)
+Materials.txt            filas=  11855  sitios=  3292  ( 80,7% de Chile)
+Model.txt                filas=     40  sitios=    40  (    1% de Chile)
+Names.txt                filas=   4721  sitios=  4081  (  100% de Chile)
+Ore_control.txt          filas=    476  sitios=   476  ( 11,7% de Chile)
+Orebody.txt              filas=   3987  sitios=  3342  ( 81,9% de Chile)
+Other_dbs.txt            filas=   4122  sitios=  4048  ( 99,2% de Chile)
+Ownership.txt            filas=    456  sitios=   289  (  7,1% de Chile)
+Physiography.txt         filas=    106  sitios=   106  (  2,6% de Chile)
+Production.txt           filas=    847  sitios=   442  ( 10,8% de Chile)
+Production_detail.txt    filas=    986  sitios=   441  ( 10,8% de Chile)
+Reporter.txt             filas=   4282  sitios=  4050  ( 99,2% de Chile)
+Resource_detail.txt      filas=    524  sitios=   237  (  5,8% de Chile)
+Resources.txt            filas=    438  sitios=   237  (  5,8% de Chile)
+Rocks.txt                filas=   7255  sitios=  3625  ( 88,8% de Chile)
+Structure.txt            filas=    322  sitios=   278  (  6,8% de Chile)
+Tectonic.txt             filas=     66  sitios=    66  (  1,6% de Chile)
+Workings.txt             filas=   2000  sitios=  1978  ( 48,5% de Chile)

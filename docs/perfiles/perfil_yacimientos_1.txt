@@ -1,0 +1,391 @@
+﻿### FILAS = 13614
+### COLUMNAS = 56
+
+=== 1. COMPLETITUD POR COLUMNA (no vacias) ===
+Pais                      13614    100%
+Nombre Yacimiento         13613    100%
+Region                     7251   53,3%
+Provincia                  7026   51,6%
+Latitud (Y)               13556   99,6%
+Longitud (X)              13556   99,6%
+Recurso                   13404   98,5%
+RECURSO_1                  7257   53,3%
+RECURSO_2                  2364   17,4%
+RECURSO_3                   742    5,5%
+RECURSO_4                   156    1,1%
+RECURSO_5                    62    0,5%
+RECURSO_6                     7    0,1%
+Minerales Principales      5057   37,1%
+Tipo de yacimiento         8688   63,8%
+Subtipo modelo             7552   55,5%
+Estado                     8032     59%
+Proyectos Geoinnova       13614    100%
+Proyecto 1                   26    0,2%
+Proyecto 2                    9    0,1%
+Proyecto 3                    6      0%
+Proyecto 4                    4      0%
+Proyecto 5                    2      0%
+Proyecto 6                    2      0%
+Proyecto 7                    2      0%
+Proyecto 8                    1      0%
+Proyecto 9                    1      0%
+Proyecto 10                   1      0%
+Proyecto 11                   1      0%
+Proyecto 12                   1      0%
+Proyecto 13                   1      0%
+Proyecto 14                   1      0%
+Proyecto 15                   1      0%
+Proyecto 16                   1      0%
+Proyecto 17                   1      0%
+Proyecto 18                   1      0%
+Proyecto 19                   1      0%
+Proyecto 20                   1      0%
+Proyecto 21                   1      0%
+Proyecto 22                   1      0%
+Proyecto 23                   1      0%
+Proyecto 24                   1      0%
+Proyecto 25                   1      0%
+Proyecto 26                   1      0%
+Proyecto 27                   1      0%
+Proyecto 28                   1      0%
+Proyecto 29                   1      0%
+Proyecto 30                   1      0%
+Proyecto 31                   1      0%
+Proyecto 32                   1      0%
+Proyecto 33                   1      0%
+Proyecto 34                   1      0%
+Proyecto 35                   1      0%
+Proyecto 36                   1      0%
+Proyecto 37                   1      0%
+Proyecto 38                   1      0%
+COLUMNAS 100% VACIAS (0): 
+
+=== 2. PAIS ===
+Chile                       7327
+Argentina                   3404
+Peru                        1784
+Bolivia                      874
+Australia                    225
+
+=== 3. ESTADO ===
+Con Mina                              5882
+                                      5582
+En exploración                         861
+Exploracion                            389
+Sin Información                        166
+Inactivo                               138
+Produccion                             130
+Cierre                                  81
+Activa                                  67
+En desarrollo                           64
+Explotación antigua                     53
+Paralizado                              47
+PROSPECT                                45
+ExploracionAvz                          39
+Desarrollo                              20
+Abandonada                              17
+S_Exploracion                           11
+P                                        7
+F                                        4
+Ampliacion                               2
+EXPLOR S                                 2
+Factibilidad                             2
+EXPLOR                                   2
+PFEAS                                    1
+ABANDON                                  1
+EXPANS                                   1
+
+=== 4. TIPO DE YACIMIENTO ===
+RMM                                             5705
+                                                4926
+RMI                                             1321
+III                                              647
+X                                                533
+IX                                               256
+MINERÍA METÁLICA                                  82
+MINERÍA NO METÁLICA                               65
+VIII                                              29
+VIb                                               26
+IV                                                11
+V                                                  6
+I                                                  3
+XI                                                 3
+VIc                                                1
+
+=== 5. SUBTIPO MODELO (top 25) ===
+Sin Información                                           7327
+                                                          6062
+Orogénico                                                   81
+VMS                                                         20
+Sedimentario                                                18
+Stratiforme                                                 15
+SEDEX                                                       11
+Pegmatita LCT                                                9
+IOCG                                                         8
+Komatiítico                                                  8
+Intrusión relacionada                                        8
+Epiterma                                                     7
+Ironstone-related                                            5
+Mafic-ultramafic magmático                                   5
+Pórfido                                                      4
+Skarn                                                        4
+Evaporítico                                                  4
+Greisen                                                      3
+Laterítico                                                   3
+Alcalino                                                     2
+BIF                                                          2
+Pegmatita                                                    2
+Magmático                                                    1
+Estratiforme ultramáfico                                     1
+Carbonatita                                                  1
+
+=== 6. RECURSO (campo combinado, top 25) ===
+Cu                               2120
+Au                               1614
+Vetas                             476
+Áridos                            376
+Fe                                298
+Cu-(Au)                           297
+Placer                            243
+Au-(Cu)                           241
+Mn                                219
+                                  210
+Arcillas                          202
+Carbonatos de Calcio              193
+Cu-(Ag)                           187
+W                                 178
+arena                             165
+Pb                                148
+Au, Cu                            146
+Ag                                134
+arcilla                           130
+Cuarzo                            128
+Cu, Au                            122
+Epitermales indiferenciados       104
+Recursos Silíceos                 102
+Sb                                 96
+mármol                             92
+
+=== 7. RECURSO_1..6 valores distintos ===
+--- RECURSO_1 : 7257 filas, 57 valores distintos
+     Cu                 3012
+     Au                 1939
+     Fe                  317
+     Ag                  315
+     Áridos              279
+     Carbonatos de Calcio    193
+     Arcillas            193
+     Mn                  109
+     Recursos Silíceos    105
+     Rocas Ornamentales     75
+     Pb                   70
+     Compuestos de Azufre     69
+--- RECURSO_2 : 2364 filas, 24 valores distintos
+     Au                  716
+     Cu                  696
+     Ag                  477
+     Fe                  141
+     Pb                  124
+     Zn                   69
+     Mo                   62
+     Ni                   19
+     Co                   19
+     Mn                   14
+     W                     4
+     Cr                    4
+--- RECURSO_3 : 742 filas, 19 valores distintos
+     Ag                  194
+     Au                  188
+     Cu                  109
+     Fe                   90
+     Pb                   65
+     Zn                   62
+     Mo                    7
+     Co                    6
+     W                     5
+     Cr                    4
+     As                    3
+     Ni                    2
+--- RECURSO_4 : 156 filas, 10 valores distintos
+     Zn                   51
+     Pb                   31
+     Cu                   25
+     Au                   23
+     Ag                   15
+     Mo                    6
+     V                     2
+     As                    1
+     Fe                    1
+     Co                    1
+--- RECURSO_5 : 62 filas, 7 valores distintos
+     Zn                   19
+     Ag                   14
+     Cu                   11
+     Au                    8
+     Pb                    7
+     Sb                    2
+     Cd                    1
+--- RECURSO_6 : 7 filas, 6 valores distintos
+     Cd                    2
+     Mo                    1
+     Au                    1
+     W                     1
+     Fe                    1
+     As                    1
+
+=== 8. COORDENADAS ===
+sin latitud = 58 ; sin longitud = 58 ; no parseables = 1 ; fuera de rango global = 0
+--- decimales de latitud ---
+0 decimales          42
+1 decimales         133
+2 decimales         274
+3 decimales         207
+4 decimales         165
+5 decimales       10143
+6 decimales         131
+7 decimales         205
+8 decimales        2253
+9 decimales           2
+--- bounding box por pais ---
+Argentina              n=  3402  lat [ -54,8647 ,    0,0000]  lon [  -72,9667 ,     0,0000]
+Australia              n=   225  lat [ -43,1500 ,  -11,4000]  lon [  115,9160 ,   151,1000]
+Bolivia                n=   874  lat [ -22,8000 ,   -9,6926]  lon [  -69,5333 ,   -57,8334]
+Chile                  n=  7270  lat [ -55,8582 ,  -17,6080]  lon [  -75,4318 ,   -66,4448]
+Peru                   n=  1784  lat [ -18,0021 ,   -3,6300]  lon [  -81,1185 ,   -68,8700]
+
+=== 9. COHERENCIA PAIS vs COORDENADA (bbox aproximado por pais) ===
+registros con coordenada fuera del bbox de su pais = 15
+  Argentina: 15
+   Argentina    Arenera Claromecó                      lat=    0,0000 lon=   -60,0061  reg=
+   Argentina    Arenera Roque                          lat=    0,0000 lon=   -62,7356  reg=
+   Argentina    Don José                               lat=    0,0000 lon=   -58,5778  reg=
+   Argentina    Dottori I                              lat=    0,0000 lon=   -62,8414  reg=
+   Argentina    El Jabalí                              lat=    0,0000 lon=   -62,7497  reg=
+   Argentina    El Tata                                lat=    0,0000 lon=   -58,3006  reg=
+   Argentina    La Choza del Arcobaleno                lat=    0,0000 lon=   -59,7311  reg=
+   Argentina    La Tricolor                            lat=    0,0000 lon=   -62,8089  reg=
+   Argentina    Las Tres Plantas                       lat=    0,0000 lon=   -58,4469  reg=
+   Argentina    Los Dos Mosqueteros                    lat=    0,0000 lon=   -58,8522  reg=
+   Argentina    Monviso Forestal                       lat=    0,0000 lon=   -58,5744  reg=
+   Argentina    Punta Florida                          lat=    0,0000 lon=   -58,9575  reg=
+   Argentina    Ischilín                               lat=    0,0000 lon=   -64,3317  reg=
+   Argentina    Santa Catalina                         lat=  -23,3886 lon=   -23,3886  reg=
+   Argentina    Veta 25 de mayo                        lat=  -23,3719 lon=     0,0000  reg=
+
+=== 10. DUPLICADOS ===
+nombres repetidos (exactos, sin importar pais) = 1174 grupos, 3933 filas excedentes
+nombre+pais repetidos = 1082 grupos, 3395 filas excedentes
+--- top 15 nombres mas repetidos ---
+   SIN NOMBRE                               x1097
+   SANTA ROSA                               x41
+   SAN PEDRO                                x38
+   ROSARIO                                  x37
+   FORTUNA                                  x35
+   SAN ANTONIO                              x35
+   ESPERANZA                                x32
+   SAN JOSÉ                                 x31
+   CARMEN                                   x30
+   ANDACOLLO                                x28
+   SAN JUAN                                 x23
+   S/N                                      x22
+   ESCONDIDA                                x20
+   PORVENIR                                 x19
+   SANTA ANA                                x18
+coordenadas exactamente repetidas = 153 grupos, 205 filas excedentes
+--- ejemplos de coordenada repetida con distinto nombre ---
+   -27,61722|-70,03571  ->  Lucero / Cabeza de Vaca
+   -28,73896|-70,61323  ->  Abundancia / Abundancia
+   -28,90840|-70,75490  ->  Barranconcito / Barranconcito
+   -28,05424|-70,13957  ->  Farellones / Sierra Alta
+   -25,37763|-70,13121  ->  Democracia I y II / Hortensia
+   -25,60063|-70,34738  ->  Lechuza / Calichera
+   -25,86976|-70,52106  ->  Paloma / Don Damaso
+   -23,18524|-70,22137  ->  San Manuel Antiguo / Mala Noche / Farellon
+   -23,63948|-70,33534  ->  Maria / Jesus
+   -24,91866|-70,27650  ->  Julia / Placeres
+
+=== 11. REGION / PROVINCIA por pais ===
+Chile          n=  7327  con Region=  7026 ( 95,9%)  con Provincia=  7026 ( 95,9%)
+Argentina      n=  3404  con Region=     0 (    0%)  con Provincia=     0 (    0%)
+Peru           n=  1784  con Region=     0 (    0%)  con Provincia=     0 (    0%)
+Bolivia        n=   874  con Region=     0 (    0%)  con Provincia=     0 (    0%)
+Australia      n=   225  con Region=   225 (  100%)  con Provincia=     0 (    0%)
+--- Chile: regiones ---
+   Región de Atacama                          2094
+   Región de Coquimbo                         1160
+   Región de Antofagasta                      1074
+   Región Metropolitana de Santiago            556
+   Región de Valparaíso                        490
+   Región de Tarapacá                          368
+                                               301
+   Región de La Araucanía                      271
+   Región del Libertador General Bernardo OHiggins    217
+   Región del Maule                            171
+   Región del Biobío                           152
+   Región de Los Lagos                         147
+   Región de Arica y Parinacota                145
+   Región Aisén del General Carlos Ibáñez del Campo     81
+   Región de Magallanes y de la Antártica Chilena     76
+   Región de Los Ríos                           24
+
+=== 12. PROYECTOS GEOINNOVA ===
+No                    13592
+Si                       22
+columnas Proyecto N = 38
+filas con al menos 1 proyecto = 26 ; maximo de proyectos en una fila = 38 ; proyectos distintos = 75
+--- top 20 proyectos ---
+   Modelamiento                                      3
+   Geomet                                            3
+   Auditoria                                         3
+   Stock                                             2
+   BDG - P1 Alternativo                              1
+   Anglo American - Perfación - Los Bronces          1
+   Modelo - abrasion                                 1
+   Geologia - Geotec 2024 2025 V.2                   1
+   Geotec - 2021                                     1
+   BHP - Geotecnia                                   1
+   Modelos Estocásticos                              1
+   Licitacion - Sustento - Geotec-Ampliacion - Capacidad - Productiva - (ACP)     1
+   Categ - Ujina                                     1
+   Proyecto Perforacion Proyecto ACP                 1
+   Adicionales Cerro Colorado (802)                  1
+   Revision Modelos 2023 de Recuperacion LP          1
+   Simulación                                        1
+   Apoyos ACS KRB CCC RFA                            1
+   SIC 7                                             1
+   Aud - Recursos                                    1
+
+=== 13. MINERALES PRINCIPALES ===
+filas con minerales = 5057 (37.1%)
+minerales distintos = 374
+   Cuarzo                         3249
+   Calcita                        1875
+   Crisocola                      1734
+   Calcopirita                    1729
+   Oro                            1597
+   Limonita                       1591
+   Malaquita                      1554
+   Pirita                         1543
+   Hematita                       1405
+   Óxido de Cobre                 1058
+   Atacamita                       984
+   Magnetita                       780
+   Calcosina                       710
+   Especularita                    630
+   Bornita                         548
+   Sílice                          419
+   Yeso                            406
+   Galena                          366
+   Covelina                        327
+   Óxido de Hierro                 304
+   Arcilla                         291
+   Baritina                        281
+   Turmalina                       279
+   Esfalerita                      276
+   Anhidrita                       266
+
+=== 14. HIGIENE DE TEXTO ===
+Nombre Yacimiento        espacios extremos=    0  dobles espacios=    7
+Recurso                  espacios extremos=       dobles espacios=   94
+filas sin nombre de yacimiento = 
+filas sin pais = 0

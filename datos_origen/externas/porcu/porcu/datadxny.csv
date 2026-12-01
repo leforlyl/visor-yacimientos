@@ -1,0 +1,66 @@
+id,tblorder,tblname,number,label,category,short_desc,description,link,origin,sqltype,dbftype,width,prec,units
+1,1,main,0,,,"Geologic information","General descriptive information about the deposit",,,,,,,
+2,1,main,1,rec_id,"Site identification","Record ID","A distinct numerical identifier for the database record without further scientific significance, assigned by the data manager of mrdata.usgs.gov.",,,int,N,4,0,
+3,1,main,2,depname,"Site identification","Deposit name","The most recent deposit name",,,varchar,C,36,0,
+4,1,main,3,includes,"Site identification",Includes,"The names of deposits that have been combined with the primary deposit as a result of the two-kilometer minimum separation rule.",,,varchar,C,58,0,
+5,1,main,4,altname,"Site identification","Other names","Alternative names that have been used for the deposit.",,,varchar,C,154,0,
+6,1,main,5,country,"Geographic location",Country,"Name of the country where the deposit occurs.",,,varchar,C,18,0,
+7,1,main,6,cntrycd,"Geographic location","Country code","Coded abbreviation combining the country and state or province",,,varchar,C,4,0,
+8,1,main,7,stprov,"Geographic location","State or province","State or province, if known, where the deposit occurs.",,,varchar,C,40,0,
+9,1,main,8,latitude,"Geographic location",Latitude,"Geographic latitude in decimal degrees, datum WGS84.  South is negative, north positive.",,,double,N,11,6,"decimal degrees"
+10,1,main,9,longitude,"Geographic location",Longitude,"Geographic longitude in decimal degrees, datum WGS84.  West is negative, east positive.",,,double,N,12,6,"decimal degrees"
+11,1,main,10,agemy,"Site characteristics",Age,"Age of the deposit in millions of years before the present based on reported absolute (typically thermal dates) ages or midpoints of geologic time scale units.",,,double,N,6,1,"million years"
+12,1,main,11,depage,"Site characteristics","Deposit age","Formal division of geologic time during which the deposit formed",,,varchar,C,67,0,
+13,1,main,12,oreton,"Site characteristics","Ore tonnage","Total tons of ore based on total production, reserves, and resources at the lowest possible cutoff grade, in millions of metric tons.",,,double,N,7,3,"million metric tons"
+14,1,main,13,cugrd,"Site characteristics","Copper grade","Average grade of copper for the deposit, as percent of metal in ore.  Zero value means the grade (always for byproducts) was unavailable.",,,double,N,6,3,percent
+15,1,main,14,mogrd,"Site characteristics","Molybdenum grade","Average grade of molybdenum for the deposit, as percent of metal in ore.  Zero value means the grade (always for byproducts) was unavailable.",,,double,N,6,3,percent
+16,1,main,15,augrd,"Site characteristics","Gold grade","Average grade of gold for the deposit, as grams per metric ton of ore.  Zero value means the grade (always for byproducts) was unavailable.",,,double,N,6,3,"grams per metric ton"
+17,1,main,16,aggrd,"Site characteristics","Silver grade","Average grade of silver for the deposit, as grams per metric ton of ore. Zero value means the grade (always for byproducts) was unavailable.",,,double,N,6,3,"grams per metric ton"
+18,1,main,17,deptype,"Site characteristics","Type of deposit","Classification of the deposit using a system new to this report using the observed rocks reported in maps rather than characteristics that are frequently unobservable in yet-to-be discovered deposits.",,,varchar,C,3,0,
+19,1,main,18,empldepth,"Site characteristics","Emplacement depth","Depth of emplacement of the porphyry copper deposits in kilometers",,,double,N,7,3,km
+20,1,main,19,dep5km10km,"Site characteristics","Other deposits between 5km and 10km","Listing of other deposits by type that are between 5 and 10 km of the subject deposit. Each deposit type is coded as the deposit-type number and deposit type as listed in USGS Bulletins 1693 (Cox and Singer, 1986) and 2004 (Bliss, 1992).",,,varchar,C,37,0,
+21,1,main,20,dep5km,"Site characteristics","Other deposits within 5km","Listing of other deposits by type that are within 5 km of the subject deposit. Each deposit type is coded as the deposit-type number and deposit type as listed in USGS Bulletins 1693 (Cox and Singer, 1986) and 2004 (Bliss, 1992).",,,varchar,C,59,0,
+22,1,main,21,dep_id,"Site characteristics","Deposit ID",,,,int,N,8,0,
+23,1,main,22,latdeg,"Geographic location","Latitude degrees","Degrees of latitude",,,int,N,3,0,degrees
+24,1,main,23,latmin,"Geographic location","Latitude minutes","Minutes of latitude",,,int,N,2,0,minutes
+25,1,main,24,latsec,"Geographic location","Latitude seconds","Seconds of latitude",,,int,N,2,0,seconds
+26,1,main,25,londeg,"Geographic location","Longitude degrees","Degrees of lontitude",,,int,N,4,0,degrees
+27,1,main,26,lonmin,"Geographic location","Longitude minutes","Minutes of longitude",,,int,N,2,0,minutes
+28,1,main,27,lonsec,"Geographic location","Longitude seconds","Seconds of longitude",,,int,N,2,0,seconds
+29,1,main,28,rockdep,"Site characteristics","Rocks in deposit","Rocks occurring only in the deposit itself and not represented on regional maps",,,varchar,C,204,0,
+30,1,main,29,rockmap,"Site characteristics","Rocks on map","Rock types shown on regional geologic maps but not in the deposit itself",,,varchar,C,184,0,
+31,1,main,30,rockmapdep,"Site characteristics","Rocks on map in deposit","Rocks reported in the deposit that are also noted on regional geologic maps",,,varchar,C,213,0,
+32,1,main,31,discdate,"Site characteristics","Discovery date","Date the deposit was discovered, where this is known.",,,varchar,C,35,0,
+33,1,main,32,startdate,"Site characteristics","Startup date","Date mining of the deposit began, if this is know.",,,varchar,C,19,0,
+34,1,main,33,ore_a,"Site characteristics","Ore A-axis","Length in km of the major axis of the ellipse that best fits the shape of the ore body projected in two dimensions to the surface.",,,double,N,8,3,km
+35,1,main,34,ore_b,"Site characteristics","Ore BA-axis","Length in km of the minor axis of the ellipse that best fits the shape of the ore body projected in two dimensions to the surface.",,,double,N,8,3,km
+36,1,main,35,ore_area,"Site characteristics","Ore Area","Area in sq km of the ellipse that best fits the shape of the ore body projected in two dimensions to the surface.",,,double,N,8,3,"sq km"
+37,1,main,36,alter_a,"Site characteristics","Alteration A-axis","Length in km of the major axis of the ellipse that best fits the shape of the alteration zone projected in two dimensions to the surface.",,,double,N,8,3,km
+38,1,main,37,alter_b,"Site characteristics","Alteration B-axis","Length in km of the minor axis of the ellipse that best fits the shape of the alteration zone projected in two dimensions to the surface.",,,double,N,8,3,km
+39,1,main,38,alter_area,"Site characteristics","Alteration area","Area in sq km of the ellipse that best fits the shape of the alteration zone projected in two dimensions to the surface.",,,double,N,8,3,"sq km"
+40,1,main,39,sulf_a,"Site characteristics","Sulfide A-axis","Length in km of the major axis of the ellipse that best fits the shape of the sulfide occurrence zone projected in two dimensions to the surface.",,,double,N,8,3,km
+41,1,main,40,sulf_b,"Site characteristics","Sulfide B-axis","Length in km of the minor axis of the ellipse that best fits the shape of the sulfide occurrence zone projected in two dimensions to the surface.",,,double,N,8,3,km
+42,1,main,41,sulf_area,"Site characteristics","Sulfide area","Area in sq km of the ellipse that best fits the shape of the sulfide occurrence zone projected in two dimensions to the surface.",,,double,N,8,3,"sq km"
+43,1,main,42,comments,"Site characteristics",Comments,"Supplementary information",,,varchar,C,255,0,
+44,2,minerals,1,,,"Mineralogy at the site","Mineralogy of the deposit as reported in scientific literature",,,,,,,
+45,2,minerals,1,rec_id,"Site identification","Record ID","Numerical identifier for the deposit, matches a value in main:rec_id",,,int,N,4,0,
+46,2,minerals,2,value,"Site characteristics",Mineralogy,"Name of minerals reported as present in the deposit, without regard for their abundance. Most rock-forming minerals, such as feldspar, calcite, and quartz, are not included. Some variants of rock forming minerals that may be related to mineralization or alteration, such as Ag calcite, are included.",,,varchar,C,44,0,
+47,3,ref,1,,,"Bibliographic references","Scientific literature consulted by the authors to characterize the deposit",,,,,,,
+48,3,ref,1,rec_id,"Site identification","Record ID","Numerical identifier for the deposit, matches a value in main:rec_id",,,int,N,4,0,
+49,3,ref,2,value,"Site characteristics",References,"Papers and web sites that were used to describe the deposit.  In a few cases unpublished sources were used.",,,varchar,C,255,0,
+50,4,datadxny,,,Metadata,,"Data dictionary, explaining tables and fields",,,,,,,
+51,4,datadxny,1,id,Metadata,"Record ID","Row identifier within datadxny table",,,integer,N,4,,
+52,4,datadxny,2,tblorder,Metadata,"Table order","Order in which this table should appear in some presentations",,,integer,N,4,,
+53,4,datadxny,3,tblname,Metadata,"Table name","Name of the table",,,"character varying",C,20,,
+54,4,datadxny,4,number,Metadata,"Ordinal position","Order in which this field occurs in the RDBMS",,,integer,N,4,,
+55,4,datadxny,5,label,Metadata,"Field label","Label of the field in the RDBMS",,,"character varying",C,32,,
+56,4,datadxny,6,category,Metadata,Category,"General category of information provided by the contents of the field",,,"character varying",C,50,,
+57,4,datadxny,7,short_desc,Metadata,"Short description","Descriptive name of the field used in some presentations, not constrained by rules affecting the label",,,"character varying",C,40,,
+58,4,datadxny,8,description,Metadata,Description,"Longer description of the purpose and contents of the field",,,"character varying",C,4096,,
+59,4,datadxny,9,link,Metadata,Link,"URL providing more information about the field",,,"character varying",C,96,,
+60,4,datadxny,10,origin,Metadata,"Origin of field","Abbreviation of an organization, data set, or other entity responsible for defining the field",,,"character varying",C,12,,
+61,4,datadxny,11,sqltype,Metadata,"SQL type","Data type of the field as used in the RDBMS",,,"character varying",C,8,,
+62,4,datadxny,12,dbftype,Metadata,"DBF field type","Data type of the field when expressed in DBF",,,character,C,1,,
+63,4,datadxny,13,width,Metadata,"Field width","Field width when expressed in DBF",,,integer,N,4,,
+64,4,datadxny,14,prec,Metadata,Precision,"Precision of the field (places to right of decimal) when expressed in DBF, only for numeric fields",,,integer,N,4,,
+65,4,datadxny,15,units,Metadata,"Units of measure","Units of measure of the field values",,,"character varying",C,64,,

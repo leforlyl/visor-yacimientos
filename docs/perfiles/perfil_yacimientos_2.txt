@@ -1,0 +1,120 @@
+﻿=== A. TIPO DE YACIMIENTO x PAIS ===
+TIPO                     detalle por pais
+RMM                      Chile=5705
+(vacio)                  Argentina=3404  Bolivia=874  Chile=301  Australia=225  Peru=122
+RMI                      Chile=1321
+III                      Peru=647
+X                        Peru=533
+IX                       Peru=256
+MINERÍA METÁLICA         Peru=82
+MINERÍA NO METÁLICA      Peru=65
+VIII                     Peru=29
+VIb                      Peru=26
+IV                       Peru=11
+V                        Peru=6
+I                        Peru=3
+XI                       Peru=3
+VIc                      Peru=1
+
+=== B. ESTADO x PAIS ===
+Con Mina                 Chile=5882
+(vacio)                  Argentina=3404  Bolivia=874  Peru=841  Chile=238  Australia=225
+En exploración           Chile=861
+Exploracion              Peru=389
+Sin Información          Chile=166
+Inactivo                 Peru=138
+Produccion               Peru=130
+Cierre                   Peru=81
+Activa                   Peru=67
+En desarrollo            Chile=64
+Explotación antigua      Chile=53
+Paralizado               Peru=47
+PROSPECT                 Chile=45
+ExploracionAvz           Peru=39
+Desarrollo               Peru=20
+Abandonada               Peru=17
+S_Exploracion            Peru=11
+P                        Chile=7
+F                        Chile=4
+EXPLOR S                 Chile=2
+EXPLOR                   Chile=2
+Factibilidad             Peru=2
+Ampliacion               Peru=2
+ABANDON                  Chile=1
+PFEAS                    Chile=1
+EXPANS                   Chile=1
+
+=== C. SUBTIPO MODELO x PAIS (agregado) ===
+(vacio)              Argentina=3404  Peru=1784  Bolivia=874
+con modelo real      Chile=7327  Australia=225
+
+=== D. MINERALES PRINCIPALES x PAIS ===
+Chile            5057 /   7327  (   69%)
+Argentina           0 /   3404  (    0%)
+Peru                0 /   1784  (    0%)
+Bolivia             0 /    874  (    0%)
+Australia           0 /    225  (    0%)
+
+=== E. RECURSO: clasificacion del contenido ===
+solo elementos       7967
+no elemental         5437
+vacio                 210
+--- valores NO elementales mas frecuentes (mezcla de conceptos) ---
+   Vetas                                    476
+   Áridos                                   376
+   Placer                                   243
+   Arcillas                                 202
+   Carbonatos de Calcio                     193
+   arena                                    165
+   arcilla                                  130
+   Cuarzo                                   128
+   Epitermales indiferenciados              104
+   Recursos Silíceos                        102
+   mármol                                    92
+   berilo                                    92
+   Au; Ag                                    83
+   Pb; Ag; Zn                                75
+   Baritina                                  75
+   Rocas Ornamentales                        75
+   caolín                                    74
+   Skarn                                     72
+   Polimetálicos con superposición epitermal    70
+   Compuestos de Azufre                      69
+   Epitermales alta sulfuración              67
+   Au (Pb-Zn-Cu) relacionados con intrusivos    63
+   granito                                   62
+   Epitermales baja sulfuración              62
+   tosca                                     60
+valores no elementales distintos = 475
+
+=== F. DUPLICADOS excluyendo SIN NOMBRE / S/N ===
+filas con nombre util = 12494  (sin nombre util = 1120)
+grupos nombre+pais repetido = 1079 ; filas excedentes = 2279
+--- de esos grupos, cuantos estan a mas de 5 km entre si (probablemente sitios distintos con el mismo nombre) ---
+   mismo nombre, todos dentro de 5 km  = 151  (candidatos a duplicado real)
+   mismo nombre, separados >5 km       = 919  (homonimos, sitios distintos)
+
+=== G. DUPLICADOS ESPACIALES (<250 m) dentro de la propia base ===
+puntos validos = 13541
+pares de registros a menos de 250 m entre si = 976
+   Loma Blanca, Don José          <-> Los Dos Negritos                    0 m  [Argentina]
+   Loma Blanca, Don José          <-> San José, Hermana Blanca, Ojo de Agua      0 m  [Argentina]
+   Los Dos Negritos               <-> San José, Hermana Blanca, Ojo de Agua      0 m  [Argentina]
+   Vetas Durazno                  <-> Veta Valenciana                   196 m  [Chile]
+   Remolino Viejo                 <-> Japonesa                          207 m  [Chile]
+   Virgen Del Carmen              <-> El Pauco                           98 m  [Peru]
+   Estero La Mina                 <-> La Mina                           150 m  [Chile]
+   Gladiz Nilda                   <-> La Florida, La Bruja, otras (grupo La Florida)      0 m  [Argentina]
+   Gladiz Nilda                   <-> Masa                                0 m  [Argentina]
+   Gladiz Nilda                   <-> Morro Oeste-; Don Ricardo, Don José, La Buyi, ; Prudencia, Don Issac, Cerro Morro Nº1,; Loma Blanca, San José, Ojo de Agua, ; Hermana Blanca ,Arroyo con agua,; Escondida y Virgen María      0 m  [Argentina]
+   La Florida, La Bruja, otras (grupo La Florida) <-> Masa                                0 m  [Argentina]
+   La Florida, La Bruja, otras (grupo La Florida) <-> Morro Oeste-; Don Ricardo, Don José, La Buyi, ; Prudencia, Don Issac, Cerro Morro Nº1,; Loma Blanca, San José, Ojo de Agua, ; Hermana Blanca ,Arroyo con agua,; Escondida y Virgen María      0 m  [Argentina]
+   Masa                           <-> Morro Oeste-; Don Ricardo, Don José, La Buyi, ; Prudencia, Don Issac, Cerro Morro Nº1,; Loma Blanca, San José, Ojo de Agua, ; Hermana Blanca ,Arroyo con agua,; Escondida y Virgen María      0 m  [Argentina]
+   Santa María                    <-> Santa Teresa                      203 m  [Chile]
+   Santa María                    <-> Mansel y Aculeo                    90 m  [Chile]
+
+=== H. PREVIEW: solape espacial con MRDS (Chile) ===
+puntos MRDS Chile = 4081
+radio   250 m ->   238 de 7270 sitios chilenos tuyos tienen un punto MRDS cerca (3,3%)
+radio   500 m ->   846 de 7270 sitios chilenos tuyos tienen un punto MRDS cerca (11,6%)
+radio  1000 m ->  2736 de 7270 sitios chilenos tuyos tienen un punto MRDS cerca (37,6%)

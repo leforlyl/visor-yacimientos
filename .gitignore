@@ -1,0 +1,19 @@
+# Exportaciones a medio hacer del script 03
+*.parcial
+
+# Mapas geologicos: pesan cientos de MB (Peru ~1,2 GB) y el visor todavia no
+# los usa. Los esquemas de campos si se versionan; los .geojson no.
+# Se rebajan con: powershell -File scripts\03_exportar_arcgis.ps1
+datos_origen/arcgis_geologia/*.geojson
+
+# Respaldos de archivos GENERADOS. No son datos de origen: son copias de
+# yacimientos.geojson y yacimientos_us.geojson de una corrida anterior, 94 MB
+# entre los dos. El archivo bueno si se versiona, asi que el .bak no aporta y
+# solo infla el repositorio.
+*.bak
+
+# Temporales de Excel y del sistema
+~$*.xlsx
+Thumbs.db
+desktop.ini
+.DS_Store

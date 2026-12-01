@@ -1,0 +1,119 @@
+﻿### 1. Other_dbs para Chile: que bases externas se referencian
+header Other_dbs: i | dep_id | line | code | db_name | agency | rec_id | note | inserted_by | insert_date | updated_by | update_date
+Mineral Resources Data System  [MRDS]                          3973
+Minerals Availability System  [MAS]                             149
+
+### 2. Desplazamiento lat/lon original vs WGS84 en Chile (metros aprox)
+n=4081  min=202 m  mediana=284.6 m  max=286.7 m
+--- decimales en lat original (proxy de precision) ---
+1 decimales         155
+2 decimales         415
+3 decimales         378
+4 decimales         214
+5 decimales        2919
+
+### 3. Referencias de Chile con anio 2000+ (muestra)
+  ENAMI, 1934 & 1942, #2020.
+  ENAMI, 19??, #2006.
+  ENAMI, 19??, #2006
+  ENAMI, 1934 & 1942, #2020.
+  ENAMI, 1963, #2003.
+  IIG, 1979, INEDITO #2013.
+  ENAMI, 1919, #2018.
+  ENAMI, 1960, 1962, AND 1968, #2019.
+  ENAMI, 1966, #2000.
+  ENAMI, 1934 AND 1942, #2020.
+  ENAMI, 1934 AND 1942, #2020.
+  ENAMI, 1934, #2020.
+  ENAMI, 1960, 1963, 1965, 1966, # 2026.
+  ENAMI, 1962, #2017.
+  ENAMI, 1934 AND 1942, #2020.
+  ENAMI, 1963,  #2003.
+  ENAMI, 1960 & 1965, #2028.
+  ENAMI, 1924, #2000.
+  ENAMI, 1961, #2029.
+  ENAMI, 1942, #2020.
+  ENAMI, 1977, 1978, #2012.
+  ENAMI, 1961, #2027.
+  IIG, 1979, INEDITO #2013.
+  ENAMI, 19??, #2016.
+  ENAMI, 1934, #2020.
+total refs Chile con anio 2000+ = 36
+
+### 4. Reporter / origen de los registros de Chile
+header Reporter: i | dep_id | line | reporter | rpr_tp | rpt_date | affil | rpr_comment | inserted_by | insert_date | updated_by | update_date
+Williams, William C.                            3585
+Page, Norman J.                                  147
+Blacutt, William                                 103
+Orris, Greta J.                                   75
+Theune, C.T.                                      44
+Cooper, Margaret (Shaffer, Glenn L.)              42
+Davidson, Claire B.                               40
+Porter, Kenneth E.                                39
+Reardon, P. S. (Orris, Greta J.)                  34
+Klemic, Harry; Shaffer, Glenn L.                  24
+Aguirre, C.                                       21
+Wlu                                               17
+
+### 5. Estado/region (state_prov) de los sitios de Chile
+(vacio)                                    3952
+Atacama                                      55
+Antofagasta                                  29
+Coquimbo                                     29
+Tarapaca                                     10
+Valparaiso                                    4
+Region Metropolitana                          4
+Araucania                                     1
+
+### 6. Recursos declarados para Chile (Resources.txt) - muestra
+header Resources: i | dep_id | yr | line | res_nm | res_tp | proved | probable | reserves | meas | indic | demo | infer | tot_resources | tot_endowment | units | best_rec | remrk | inserted_by | insert_date | updated_by | update_date
+filas Chile = 438 ; anio del estimado:
+0              2
+1916           1
+1928           1
+1929           1
+1931           1
+1932           1
+1935           1
+1936           3
+1939           1
+1940           3
+1941           2
+1944           5
+1957           2
+1960           1
+1961           1
+1963           1
+1964           1
+1965           6
+1966          17
+1967          13
+1968           7
+1970          34
+1971           6
+1972           2
+1973           2
+1974           7
+1975           6
+1976           1
+1977           5
+1978           4
+1979          15
+1980          26
+1981           6
+1982           4
+1983           8
+1984           4
+1985           1
+1986           5
+1987          14
+1988          13
+1989          24
+1990          24
+1991          21
+1992          25
+1993          29
+1994          57
+1995          17
+1996           3
+1997           4

@@ -1,0 +1,426 @@
+﻿{
+    "currentVersion":  12,
+    "id":  0,
+    "name":  "Yacimientos Peru 2",
+    "type":  "Feature Layer",
+    "serviceItemId":  "3df10bfa3ce1400c8063f92141d588b2",
+    "cacheMaxAge":  30,
+    "displayField":  "titular",
+    "description":  "",
+    "copyrightText":  "",
+    "defaultVisibility":  false,
+    "editingInfo":  {
+                        "lastEditDate":  1769140681949,
+                        "schemaLastEditDate":  1769140681949,
+                        "dataLastEditDate":  1769140681949
+                    },
+    "relationships":  [
+
+                      ],
+    "isDataVersioned":  false,
+    "hasContingentValuesDefinition":  false,
+    "supportsAppend":  true,
+    "supportsCalculate":  true,
+    "supportsASyncCalculate":  true,
+    "supportsTruncate":  true,
+    "supportsAttachmentsByUploadId":  true,
+    "supportsAttachmentsResizing":  true,
+    "supportsRollbackOnFailureParameter":  true,
+    "supportsStatistics":  true,
+    "supportsExceedsLimitStatistics":  true,
+    "supportsAdvancedQueries":  true,
+    "supportsValidateSql":  true,
+    "supportsCoordinatesQuantization":  true,
+    "supportsLayerOverrides":  true,
+    "supportsTilesAndBasicQueriesMode":  true,
+    "supportsFieldDescriptionProperty":  true,
+    "supportsQuantizationEditMode":  true,
+    "supportsColumnStoreIndex":  true,
+    "supportsApplyEditsWithGlobalIds":  false,
+    "supportsReturningQueryGeometry":  true,
+    "enableNullGeometry":  false,
+    "advancedQueryCapabilities":  {
+                                      "supportsPagination":  true,
+                                      "supportsPaginationOnAggregatedQueries":  true,
+                                      "supportsQueryRelatedPagination":  true,
+                                      "supportsQueryWithDistance":  true,
+                                      "supportsOutDistance":  true,
+                                      "supportsReturningQueryExtent":  true,
+                                      "supportsStatistics":  true,
+                                      "supportsOrderBy":  true,
+                                      "supportsDistinct":  true,
+                                      "supportsQueryWithResultType":  true,
+                                      "supportsSqlExpression":  true,
+                                      "supportsTimeRelation":  true,
+                                      "supportsAdvancedQueryRelated":  true,
+                                      "supportsCountDistinct":  true,
+                                      "supportsPercentileStatistics":  true,
+                                      "supportsApproxPercentileStatistics":  true,
+                                      "supportsSpatialAggregationStatistics":  true,
+                                      "supportedSpatialAggregationStatistics":  [
+                                                                                    "EnvelopeAggregate",
+                                                                                    "CentroidAggregate",
+                                                                                    "ConvexHullAggregate"
+                                                                                ],
+                                      "supportsLod":  true,
+                                      "supportsQueryWithLodSR":  false,
+                                      "supportedLodTypes":  [
+                                                                "geohash"
+                                                            ],
+                                      "supportsReturningGeometryCentroid":  false,
+                                      "supportsReturningGeometryEnvelope":  false,
+                                      "supportsQueryWithDatumTransformation":  true,
+                                      "supportsCurrentUserQueries":  true,
+                                      "supportsHavingClause":  true,
+                                      "supportsOutFieldSQLExpression":  true,
+                                      "supportsMaxRecordCountFactor":  true,
+                                      "supportsTopFeaturesQuery":  true,
+                                      "supportsDisjointSpatialRel":  true,
+                                      "supportsQueryWithCacheHint":  true,
+                                      "supportedOperationsWithCacheHint":  [
+                                                                               "query",
+                                                                               "queryTopFilter",
+                                                                               "queryAnalytics",
+                                                                               "queryAttachments",
+                                                                               "queryRelated",
+                                                                               "queryBins",
+                                                                               "queryPivot"
+                                                                           ],
+                                      "supportsQueryAnalytic":  true,
+                                      "supportsQueryPivot":  true,
+                                      "supportsQueryBins":  true,
+                                      "supportsDefaultSR":  true,
+                                      "supportsTranslations":  false,
+                                      "supportsAggIds":  true,
+                                      "supportsQueryWithCollation":  true,
+                                      "supportsISODOW":  true,
+                                      "supportsISOWeek":  true,
+                                      "supportsFullTextSearch":  true,
+                                      "fullTextSearchCapabilities":  {
+                                                                         "supportsAccentSensitivity":  true,
+                                                                         "supportsStopWords":  true,
+                                                                         "supportsSearchOperator":  true,
+                                                                         "supportsOperator":  true
+                                                                     }
+                                  },
+    "advancedQueryAnalyticCapabilities":  {
+                                              "supportsLinearRegression":  true,
+                                              "supportsTrendlineRegression":  true,
+                                              "supportsAsync":  true,
+                                              "supportsPercentileAnalytic":  true
+                                          },
+    "queryBinsCapabilities":  {
+                                  "supportsAsync":  true,
+                                  "supportsAutoIntervalBin":  true,
+                                  "supportsFixedIntervalBin":  true,
+                                  "supportsFixedBoundariesBin":  true,
+                                  "supportsDateBin":  true,
+                                  "supportsClassificationBin":  true,
+                                  "supportsStackBy":  true,
+                                  "supportsSplitBy":  true,
+                                  "supportsFirstDayOfWeek":  true,
+                                  "supportsSnapToData":  true,
+                                  "supportsReturnFullIntervalBin":  true,
+                                  "supportsReturnStackValueRange":  true,
+                                  "supportsNormalization":  true,
+                                  "supportedStatisticTypes":  [
+                                                                  "COUNT",
+                                                                  "SUM",
+                                                                  "AVG",
+                                                                  "VAR",
+                                                                  "STDDEV",
+                                                                  "MIN",
+                                                                  "MAX",
+                                                                  "PERCENTILE_CONT",
+                                                                  "PERCENTILE_DISC",
+                                                                  "APPROX_PERCENTILE_CONT",
+                                                                  "APPROX_PERCENTILE_DISC",
+                                                                  "CentroidAggregate",
+                                                                  "EnvelopeAggregate",
+                                                                  "ConvexHullAggregate"
+                                                              ],
+                                  "supportedNormalizationTypes":  [
+                                                                      "boxCox",
+                                                                      "field",
+                                                                      "inverse",
+                                                                      "log",
+                                                                      "naturalLog",
+                                                                      "percentOfTotal",
+                                                                      "squareRoot"
+                                                                  ]
+                              },
+    "supportedOperationsWithCollation":  "query,addField,updateField",
+    "advancedEditingCapabilities":  {
+                                        "supportedSqlFormatsInCalculate":  [
+                                                                               "standard"
+                                                                           ],
+                                        "supportsAsyncApplyEdits":  true,
+                                        "supportsReturnEditResults":  true,
+                                        "supportsApplyEditsbyUploadID":  true,
+                                        "supportedApplyEditsUploadIDFormats":  "JSON,PBF",
+                                        "supportsTranslation":  false,
+                                        "supportsMaxTranslations":  10
+                                    },
+    "infoInEstimates":  [
+                            "extent",
+                            "count"
+                        ],
+    "useStandardizedQueries":  true,
+    "geometryType":  "esriGeometryPoint",
+    "minScale":  0,
+    "maxScale":  0,
+    "extent":  {
+                   "xmin":  -81.118520999999987,
+                   "ymin":  -17.85099299999996,
+                   "xmax":  -69.384298999999942,
+                   "ymax":  -5.2055829999999332,
+                   "spatialReference":  {
+                                            "wkid":  4326,
+                                            "latestWkid":  4326
+                                        }
+               },
+    "spatialReference":  {
+                             "wkid":  4326,
+                             "latestWkid":  4326
+                         },
+    "drawingInfo":  {
+                        "renderer":  {
+                                         "type":  "simple",
+                                         "symbol":  {
+                                                        "type":  "esriSMS",
+                                                        "style":  "esriSMSCircle",
+                                                        "color":  [
+                                                                      255,
+                                                                      170,
+                                                                      0,
+                                                                      255
+                                                                  ],
+                                                        "size":  4,
+                                                        "angle":  0,
+                                                        "xoffset":  0,
+                                                        "yoffset":  0,
+                                                        "outline":  {
+                                                                        "color":  [
+                                                                                      0,
+                                                                                      0,
+                                                                                      0,
+                                                                                      255
+                                                                                  ],
+                                                                        "width":  0.7
+                                                                    }
+                                                    }
+                                     },
+                        "scaleSymbols":  true,
+                        "transparency":  0,
+                        "labelingInfo":  null
+                    },
+    "allowGeometryUpdates":  true,
+    "hasAttachments":  false,
+    "htmlPopupType":  "esriServerHTMLPopupTypeAsHTMLText",
+    "hasMetadata":  true,
+    "hasM":  false,
+    "hasZ":  false,
+    "objectIdField":  "OBJECTID",
+    "uniqueIdField":  {
+                          "name":  "OBJECTID",
+                          "isSystemMaintained":  true
+                      },
+    "globalIdField":  "",
+    "typeIdField":  "",
+    "collation":  {
+                      "locale":  "neutral",
+                      "caseSensitive":  false,
+                      "accentSensitive":  true
+                  },
+    "fields":  [
+                   {
+                       "name":  "OBJECTID",
+                       "type":  "esriFieldTypeOID",
+                       "alias":  "OBJECTID",
+                       "sqlType":  "sqlTypeOther",
+                       "nullable":  false,
+                       "editable":  false,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "titular",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "titular",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "unidad_minera",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "unidad_minera",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "producto",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "producto",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "tipo_sustancia",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "tipo_sustancia",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "departamento",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "departamento",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "provincia",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "provincia",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "distrito",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "distrito",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "longitud",
+                       "type":  "esriFieldTypeDouble",
+                       "alias":  "longitud",
+                       "sqlType":  "sqlTypeOther",
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "latitud",
+                       "type":  "esriFieldTypeDouble",
+                       "alias":  "latitud",
+                       "sqlType":  "sqlTypeOther",
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   },
+                   {
+                       "name":  "tipo_mina",
+                       "type":  "esriFieldTypeString",
+                       "alias":  "tipo_mina",
+                       "sqlType":  "sqlTypeOther",
+                       "length":  8000,
+                       "nullable":  true,
+                       "editable":  true,
+                       "domain":  null,
+                       "defaultValue":  null
+                   }
+               ],
+    "indexes":  [
+                    {
+                        "name":  "PK__YACIMIEN__F4B70D85C25E2345",
+                        "fields":  "OBJECTID",
+                        "isAscending":  true,
+                        "isUnique":  true,
+                        "description":  "",
+                        "indexType":  "Attribute"
+                    },
+                    {
+                        "name":  "user_23768.YACIMIENTOS_PERU_2_YACIMIENTOS_PERU_2_Shape_sidx",
+                        "fields":  "Shape",
+                        "isAscending":  true,
+                        "isUnique":  false,
+                        "description":  "",
+                        "indexType":  "Spatial"
+                    }
+                ],
+    "dateFieldsTimeReference":  {
+                                    "timeZone":  "UTC",
+                                    "timeZoneIANA":  "Etc/UTC",
+                                    "respectsDaylightSaving":  false
+                                },
+    "preferredTimeReference":  null,
+    "types":  [
+
+              ],
+    "templates":  [
+                      {
+                          "name":  "unidades_mineras_peru_arcgis_ok_XYTableToPoint",
+                          "description":  "",
+                          "drawingTool":  "esriFeatureEditToolPoint",
+                          "prototype":  {
+                                            "attributes":  {
+
+                                                           }
+                                        }
+                      }
+                  ],
+    "supportedQueryFormats":  "JSON, geoJSON, PBF",
+    "supportedAppendFormats":  "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+    "supportedAppendSourceFilterFormats":  "sqlite,geoPackage,shapefile,filegdb,featureService",
+    "supportedExportFormats":  "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+    "supportedConvertFileFormats":  "JSON,PBF,Parquet",
+    "supportedConvertContentFormats":  "LayerEditCollection,FeatureCollection",
+    "supportedSpatialRelationships":  [
+                                          "esriSpatialRelIntersects",
+                                          "esriSpatialRelContains",
+                                          "esriSpatialRelCrosses",
+                                          "esriSpatialRelEnvelopeIntersects",
+                                          "esriSpatialRelIndexIntersects",
+                                          "esriSpatialRelOverlaps",
+                                          "esriSpatialRelTouches",
+                                          "esriSpatialRelWithin",
+                                          "esriSpatialRelDisjoint",
+                                          "esriSpatialRelRelation"
+                                      ],
+    "guidFormat":  "",
+    "supportsContingentValues":  true,
+    "supportsEditingContingentValues":  true,
+    "supportedContingentValuesFormats":  "JSON, PBF",
+    "supportsFieldGroups":  true,
+    "supportedSyncDataOptions":  260,
+    "hasStaticData":  false,
+    "maxRecordCount":  2000,
+    "standardMaxRecordCount":  16000,
+    "maxIdsCount":  1000000,
+    "standardMaxRecordCountNoGeometry":  32000,
+    "tileMaxRecordCount":  8000,
+    "maxRecordCountFactor":  1,
+    "capabilities":  "Query"
+}
