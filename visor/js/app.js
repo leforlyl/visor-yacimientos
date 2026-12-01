@@ -1768,16 +1768,59 @@ function pintarKPIs() {
 }
 
 /* ================================================== 5. CONTEOS FACETAS */
+/* CONTEO FACETADO: cuántos puntos quedarían en cada opción si se marcara.
+   Para cada dimensión hay que contar aplicando TODOS los demás filtros menos
+   el suyo, que es lo que hacía `pasa(f, excepto)`.
+
+   POR QUÉ NO SE LLAMA A `pasa` CINCO VECES, QUE ES LO QUE HACÍA ANTES. Con
+   Estados Unidos cargado son 283.121 puntos, así que eran 1,4 millones de
+   llamadas y cada una repetía las mismas comprobaciones de continente, país,
+   región, texto y proyecto. Medido: 324 ms por cada cambio de filtro, el paso
+   más caro de todo el visor, más que dibujar el mapa.
+
+   Ahora es UN recorrido: por cada punto se calcula una vez si pasa la parte
+   común y una vez cada dimensión, y los cinco conteos se arman combinando
+   esos booleanos. Tiene que dar exactamente lo mismo que `pasa`, así que si
+   se toca `pasa` hay que tocar esto: son la misma regla escrita dos veces, y
+   eso es el precio de la velocidad acá. */
 function pintarConteos() {
   const porGrupo = {}, porEstado = {}, porCom = {}, porFuente = {}, porTon = {};
-  S.todos.forEach(f => {
-    const p = f.properties;
-    if (pasa(f, 'grupo'))  porGrupo[p.grupo] = (porGrupo[p.grupo] || 0) + 1;
-    if (pasa(f, 'estado')) porEstado[p.estado] = (porEstado[p.estado] || 0) + 1;
-    if (pasa(f, 'fuente')) porFuente[p.fuente] = (porFuente[p.fuente] || 0) + 1;
-    if (pasa(f, 'tonelaje')) { const r = rangoTonelaje(p); porTon[r] = (porTon[r] || 0) + 1; }
-    if (pasa(f, 'commodity')) (p.commodities || []).forEach(c => porCom[c] = (porCom[c] || 0) + 1);
-  });
+  const hayFuente = S.fuentes.size, hayGrupo = S.grupos.size,
+        hayEstado = S.estados.size, hayCom = S.commodities.size,
+        hayTon = S.tonelajes.size;
+  const todos = S.todos;
+  for (let i = 0; i < todos.length; i++) {
+    const p = todos[i].properties;
+
+    // La parte común: lo que no depende de qué dimensión se esté contando.
+    // Si falla, este punto no suma en ninguno de los cinco conteos.
+    if (S.continente && p.continente !== S.continente) continue;
+    if (S.pais && p.pais !== S.pais) continue;
+    if (S.region && p.region !== S.region) continue;
+    if (S.geoinnova && !(p.proyectos && p.proyectos.length)) continue;
+    if (S.texto && !deacc(p.nombre).includes(S.texto)) continue;
+    // El modo de la barra del mapa acota también los contadores, igual que en
+    // `pasa`: no es un filtro de la lista lateral.
+    if (S.soloTonelaje && p.tonelaje_mt === undefined) continue;
+
+    const cs = p.commodities;
+    // El tramo se calcula siempre: hace falta para contar porTon aunque no
+    // haya ningún tramo marcado.
+    const rTon = rangoTonelaje(p);
+    const okFuente = !hayFuente || S.fuentes.has(p.fuente);
+    const okGrupo  = !hayGrupo  || S.grupos.has(p.grupo);
+    const okEstado = !hayEstado || S.estados.has(p.estado);
+    const okCom    = !hayCom    || (cs ? cs.some(x => S.commodities.has(x)) : false);
+    const okTon    = !hayTon    || S.tonelajes.has(rTon);
+
+    if (okFuente && okEstado && okCom && okTon) porGrupo[p.grupo]   = (porGrupo[p.grupo]   || 0) + 1;
+    if (okFuente && okGrupo  && okCom && okTon) porEstado[p.estado] = (porEstado[p.estado] || 0) + 1;
+    if (okGrupo  && okEstado && okCom && okTon) porFuente[p.fuente] = (porFuente[p.fuente] || 0) + 1;
+    if (okFuente && okGrupo  && okEstado && okCom) porTon[rTon]     = (porTon[rTon]        || 0) + 1;
+    if (okFuente && okGrupo  && okEstado && okTon && cs) {
+      for (let j = 0; j < cs.length; j++) porCom[cs[j]] = (porCom[cs[j]] || 0) + 1;
+    }
+  }
   const set = (sel, mapa) => $$(sel).forEach(el => {
     const k = el.dataset.cntGrupo || el.dataset.cntEstado || el.dataset.cntCom ||
               el.dataset.cntFuente || el.dataset.cntTon;
