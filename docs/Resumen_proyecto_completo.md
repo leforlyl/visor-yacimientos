@@ -22,9 +22,9 @@ El encargo tuvo dos partes que se fueron encadenando:
 2. Construir un visor web propio que reemplazara al tablero de ArcGIS, sin licencias, con
    mapa, indicadores, filtros, gráficos y tabla.
 
-El resultado es una página web de uso interno de la empresa, que no se publica en internet,
-y que hoy muestra alrededor de 54.700 yacimientos de 167 países, más otros 228.400 de Estados
-Unidos que se cargan aparte.
+El resultado es una página web publicada en **<https://leforlyl.github.io/visor-yacimientos/>**,
+que hoy muestra 54.718 yacimientos de 166 países, más otros 228.403 de Estados Unidos que se
+cargan aparte.
 
 ---
 
@@ -252,6 +252,9 @@ De paso apareció que una casilla anterior, "Tamaño según yacimiento", tenía 
 El Excel de tonelaje trae 6.265 yacimientos, pero en el visor sólo aparecían 2.802 con ese dato.
 Se revisó y la diferencia quedó completamente explicada:
 
+(Después de los arreglos que se describen más abajo la cifra subió a **2.911**, que es la que
+tiene el visor hoy. Las 2.802 son el punto de partida de esta revisión.)
+
 | Situación | Cantidad |
 |---|---|
 | Filas que no se pueden usar (unidades que no son masa de mineral) | 86 |
@@ -370,10 +373,11 @@ concretos, que quedaron corregidos y comprobados:
 | Puntos en el archivo principal | 54.718 |
 | Puntos de Estados Unidos, aparte | 228.403 |
 | Puntos ocultos que sólo salen con el filtro de tonelaje | 1.719 |
-| Países | 167 |
-| Minerales distintos | 65 |
+| Países | 166 (167 con Estados Unidos cargado) |
+| Minerales distintos | 64 |
 | Fuentes de datos, que no se mezclan entre sí | 9 |
-| Yacimientos con tonelaje declarado | 2.802 |
+| Yacimientos con tonelaje declarado | 2.911 |
+| Yacimientos con nivel de tamaño 1 a 5 | 11.196 |
 
 **Las nueve fuentes:**
 
