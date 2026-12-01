@@ -93,9 +93,21 @@ Luego abre <http://localhost:8080/>. Para cortarlo, `Ctrl+C` en esa ventana.
 - Casilla **"Sólo con tonelaje (tamaño por Mt)"**: filtra a los que declaran tonelaje, los
   dibuja de tamaño proporcional y suma 1.719 puntos que el resto del tiempo están ocultos.
 
-**Estados Unidos va aparte, y es a propósito.** Son 228.403 puntos y 79 MB, el 88% de todo
-MRDS. Cargarlos siempre haría lento el visor para quien sólo quiere mirar Chile. Se piden con el
-botón "+ Estados Unidos" al final de la fila de continentes.
+**Estados Unidos se carga solo.** Son 228.403 puntos y 78,9 MB en disco, el 88% de todo MRDS, y
+hasta hace poco había que pedirlos con un botón. Ya no: está medido que el servidor comprime al
+enviar y por la red son **7,6 MB, no 79**.
+
+| | En disco | En el cable |
+|---|---|---|
+| `yacimientos.geojson` | 23,4 MB | **2,1 MB** |
+| `yacimientos_us.geojson` | 78,9 MB | **7,6 MB** |
+
+El mapa se dibuja primero con los 54.718 del archivo base y Estados Unidos se suma cuando llega,
+en vez de hacer esperar a todo el mundo. El botón queda como indicador de progreso y para
+reintentar si la descarga falla.
+
+Lo que no cambió es el coste del navegador: con los 283.121 puntos cargados, filtrar o cambiar
+de continente pasa de milisegundos a segundos. Eso es memoria y dibujado, no red.
 
 ### Sobre las cifras de tonelaje
 

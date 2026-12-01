@@ -531,10 +531,12 @@ html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
        Estados Unidos va FUERA de ella o se lo lleva el innerHTML. -->
   <div class="fila-cont">
     <nav class="tabs tabs-cont" id="tabsCont" aria-label="Filtrar por continente"></nav>
-    <!-- Estados Unidos va en archivo aparte y se pide con este botón: son
-         228.403 puntos y 71 MB, el 88% de MRDS. En el archivo base harían
-         lento el visor para todos, incluso para quien sólo mira Chile.
-         app.js lo esconde cuando no hay de dónde bajarlo. -->
+    <!-- Estados Unidos va en archivo aparte: son 228.403 puntos y 78,9 MB en
+         disco, el 88% de MRDS. Desde el 2026-12-01 se cargan SOLOS en el visor
+         servido, porque el servidor comprime y por la red son 7,6 MB, no 79.
+         Este botón ya no se pulsa para pedirlos: muestra el progreso y sirve
+         para reintentar si la descarga falla. app.js lo esconde en el archivo
+         único, donde no hay de dónde bajar nada. -->
     <button type="button" id="btnUs" class="btn-us" hidden></button>
   </div>
   <nav class="tabs" id="tabsPais" aria-label="Filtrar por país"></nav>
@@ -691,7 +693,7 @@ html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
   </div>
 </section>
 
-<footer class="pie"><p><strong>Copia para revisi&oacute;n</strong>, generada el 10-11-2026. Es un archivo autocontenido: no refleja cambios posteriores de la base.</p>
+<footer class="pie"><p><strong>Copia para revisi&oacute;n</strong>, generada el 01-12-2026. Es un archivo autocontenido: no refleja cambios posteriores de la base.</p>
   <p>
     Nueve fuentes, que no se mezclan ni se deduplican entre sí. De la compilación propia de
     Geoinnova: <a href="https://www.sernageomin.cl/" target="_blank" rel="noopener">SERNAGEOMIN</a>
@@ -731,7 +733,7 @@ html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script>
 /* Datos incrustados: este archivo funciona sin servidor. Generado por
-   scripts\04_generar_html_unico.ps1 el 2026-11-10 08:31. */
+   scripts\04_generar_html_unico.ps1 el 2026-12-01 19:07. */
 const DATOS_YAC = {"type":"FeatureCollection","name":"yacimientos","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[
 {"type":"Feature","geometry":{"type":"Point","coordinates":[-70.16358,-28.71691]},"properties":{"id":"CL-00001","fuente":"sernageomin","nombre":"Santa Carmen","pais":"Chile","iso":"CL","region":"Región de Atacama","provincia":"Huasco","estado":"con_mina","estado_orig":"Con Mina","tipo":"metalica","tipo_orig":"RMM","commodities":["Cu"],"grupo":"metalico","recurso_orig":"Cu","precision_m":1,"continente":"America del Sur","tamano_txt":"Sin antecedentes"}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[-69.27743,-25.86256]},"properties":{"id":"CL-00002","fuente":"sernageomin","nombre":"Sierra Explotadora","pais":"Chile","iso":"CL","region":"Región de Atacama","provincia":"Chañaral","estado":"con_mina","estado_orig":"Con Mina","tipo":"metalica","tipo_orig":"RMM","commodities":["Cu"],"grupo":"metalico","recurso_orig":"Cu","minerales":["Calcopirita","Crisocola","Malaquita"],"precision_m":1,"continente":"America del Sur","tamano_txt":"Sin antecedentes"}},
@@ -65809,21 +65811,36 @@ function rehacerPorConjunto() {
 }
 
 /* ------------------------------------------------- ESTADOS UNIDOS APARTE
-   228.403 puntos y 71 MB, el 88% de todo MRDS. Si fueran en el archivo base,
-   el visor tardaría en abrir para todo el mundo, también para quien sólo
-   quiere mirar Chile, y el archivo único del script 04 pasaría de 17 a más de
-   90 MB, que ya no se manda por correo.
+   228.403 puntos, el 88% de todo MRDS. En disco son 78,9 MB y por eso durante
+   mucho tiempo se pidieron a mano, con un botón: cargarlos siempre habría
+   hecho lento el arranque para quien sólo quiere mirar Chile.
 
-   Por eso se pide a mano. Una vez cargado se queda: no hay forma de sacarlo
-   sin recargar la página, y es a propósito, porque volver a bajarlo cuesta
-   más que tenerlo de más. */
+   ESO CAMBIÓ, Y ESTÁ MEDIDO. Servido por HTTP el archivo no viaja crudo: el
+   servidor lo comprime. Medido contra GitHub Pages, pidiendo el archivo con
+   Accept-Encoding y leyendo el Content-Length de la respuesta:
+
+       yacimientos.geojson ....... 23,4 MB en disco ->  2,1 MB en el cable
+       yacimientos_us.geojson .... 78,9 MB en disco ->  7,6 MB en el cable
+
+   O sea que traer Estados Unidos cuesta 7,6 MB, no 79. A ese precio no tiene
+   sentido pedírselo al usuario, así que AHORA SE CARGA SOLO. El botón sigue
+   existiendo, pero como indicador de progreso y como forma de reintentar si
+   la descarga falla.
+
+   Lo que NO cambió: el coste real no es la red sino el navegador. Son 283.121
+   puntos en memoria, y filtrar o cambiar de continente pasa de milisegundos a
+   segundos. Por eso el mapa se dibuja primero con los 54.718 del archivo base
+   y Estados Unidos se suma cuando llega, en vez de hacer esperar a todos.
+
+   Una vez cargado se queda: no hay forma de sacarlo sin recargar la página, y
+   es a propósito, porque volver a bajarlo cuesta más que tenerlo de más. */
 let usCargado = false, usCargando = false;
 
 function textoBotonUs() {
   const b = $('#btnUs');
   if (usCargado)  { b.textContent = 'Estados Unidos cargado'; b.disabled = true; b.classList.add('ok'); return; }
-  if (usCargando) { b.textContent = 'Cargando Estados Unidos, 71 MB...'; b.disabled = true; return; }
-  b.textContent = '+ Estados Unidos · 228.403 puntos (71 MB)';
+  if (usCargando) { b.textContent = 'Cargando Estados Unidos...'; b.disabled = true; return; }
+  b.textContent = '+ Estados Unidos · 228.403 puntos';
   b.disabled = false;
 }
 
@@ -65839,7 +65856,16 @@ function prepararBotonUs() {
   }
   b.hidden = false;
   textoBotonUs();
+  // El click queda enganchado igual: si la carga automática falla, el botón
+  // vuelve a quedar activo y sirve para reintentar sin recargar la página.
   b.addEventListener('click', cargarEstadosUnidos);
+
+  /* La carga automática. Va acá y no al final de iniciar() para que la
+     descarga arranque en paralelo con el primer dibujado, no después.
+     No hay riesgo de pisar el mapa a medio cargar: pintarMapa() se corta solo
+     si mapListo es false, y el map.on('load') vuelve a pintar leyendo
+     S.filtradas, que para entonces ya trae Estados Unidos. */
+  cargarEstadosUnidos();
 }
 
 function cargarEstadosUnidos() {

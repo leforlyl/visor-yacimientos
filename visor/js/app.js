@@ -1178,21 +1178,36 @@ function rehacerPorConjunto() {
 }
 
 /* ------------------------------------------------- ESTADOS UNIDOS APARTE
-   228.403 puntos y 71 MB, el 88% de todo MRDS. Si fueran en el archivo base,
-   el visor tardaría en abrir para todo el mundo, también para quien sólo
-   quiere mirar Chile, y el archivo único del script 04 pasaría de 17 a más de
-   90 MB, que ya no se manda por correo.
+   228.403 puntos, el 88% de todo MRDS. En disco son 78,9 MB y por eso durante
+   mucho tiempo se pidieron a mano, con un botón: cargarlos siempre habría
+   hecho lento el arranque para quien sólo quiere mirar Chile.
 
-   Por eso se pide a mano. Una vez cargado se queda: no hay forma de sacarlo
-   sin recargar la página, y es a propósito, porque volver a bajarlo cuesta
-   más que tenerlo de más. */
+   ESO CAMBIÓ, Y ESTÁ MEDIDO. Servido por HTTP el archivo no viaja crudo: el
+   servidor lo comprime. Medido contra GitHub Pages, pidiendo el archivo con
+   Accept-Encoding y leyendo el Content-Length de la respuesta:
+
+       yacimientos.geojson ....... 23,4 MB en disco ->  2,1 MB en el cable
+       yacimientos_us.geojson .... 78,9 MB en disco ->  7,6 MB en el cable
+
+   O sea que traer Estados Unidos cuesta 7,6 MB, no 79. A ese precio no tiene
+   sentido pedírselo al usuario, así que AHORA SE CARGA SOLO. El botón sigue
+   existiendo, pero como indicador de progreso y como forma de reintentar si
+   la descarga falla.
+
+   Lo que NO cambió: el coste real no es la red sino el navegador. Son 283.121
+   puntos en memoria, y filtrar o cambiar de continente pasa de milisegundos a
+   segundos. Por eso el mapa se dibuja primero con los 54.718 del archivo base
+   y Estados Unidos se suma cuando llega, en vez de hacer esperar a todos.
+
+   Una vez cargado se queda: no hay forma de sacarlo sin recargar la página, y
+   es a propósito, porque volver a bajarlo cuesta más que tenerlo de más. */
 let usCargado = false, usCargando = false;
 
 function textoBotonUs() {
   const b = $('#btnUs');
   if (usCargado)  { b.textContent = 'Estados Unidos cargado'; b.disabled = true; b.classList.add('ok'); return; }
-  if (usCargando) { b.textContent = 'Cargando Estados Unidos, 71 MB...'; b.disabled = true; return; }
-  b.textContent = '+ Estados Unidos · 228.403 puntos (71 MB)';
+  if (usCargando) { b.textContent = 'Cargando Estados Unidos...'; b.disabled = true; return; }
+  b.textContent = '+ Estados Unidos · 228.403 puntos';
   b.disabled = false;
 }
 
@@ -1208,7 +1223,16 @@ function prepararBotonUs() {
   }
   b.hidden = false;
   textoBotonUs();
+  // El click queda enganchado igual: si la carga automática falla, el botón
+  // vuelve a quedar activo y sirve para reintentar sin recargar la página.
   b.addEventListener('click', cargarEstadosUnidos);
+
+  /* La carga automática. Va acá y no al final de iniciar() para que la
+     descarga arranque en paralelo con el primer dibujado, no después.
+     No hay riesgo de pisar el mapa a medio cargar: pintarMapa() se corta solo
+     si mapListo es false, y el map.on('load') vuelve a pintar leyendo
+     S.filtradas, que para entonces ya trae Estados Unidos. */
+  cargarEstadosUnidos();
 }
 
 function cargarEstadosUnidos() {

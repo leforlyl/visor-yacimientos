@@ -27,10 +27,12 @@
        Estados Unidos va FUERA de ella o se lo lleva el innerHTML. -->
   <div class="fila-cont">
     <nav class="tabs tabs-cont" id="tabsCont" aria-label="Filtrar por continente"></nav>
-    <!-- Estados Unidos va en archivo aparte y se pide con este botón: son
-         228.403 puntos y 71 MB, el 88% de MRDS. En el archivo base harían
-         lento el visor para todos, incluso para quien sólo mira Chile.
-         app.js lo esconde cuando no hay de dónde bajarlo. -->
+    <!-- Estados Unidos va en archivo aparte: son 228.403 puntos y 78,9 MB en
+         disco, el 88% de MRDS. Desde el 2026-12-01 se cargan SOLOS en el visor
+         servido, porque el servidor comprime y por la red son 7,6 MB, no 79.
+         Este botón ya no se pulsa para pedirlos: muestra el progreso y sirve
+         para reintentar si la descarga falla. app.js lo esconde en el archivo
+         único, donde no hay de dónde bajar nada. -->
     <button type="button" id="btnUs" class="btn-us" hidden></button>
   </div>
   <nav class="tabs" id="tabsPais" aria-label="Filtrar por país"></nav>

@@ -383,9 +383,13 @@ Y las de MRDS mundial, al integrarlo:
     `France` salía en Sudamérica (Guayana Francesa), Oceanía (Nueva Caledonia) y el Caribe, y
     `Denmark` en América del Norte (Groenlandia). Lo separa `AfinarPais()` usando el continente,
     que lo da la propia base. También trae `Bahamas, the` y `Bahamas, The` como dos países.
-27. **Estados Unidos va en `yacimientos_us.geojson`, aparte.** Son 228.403 puntos y 71 MB, el 88%
-    de MRDS. En el archivo base haría lento el visor para todos, incluso para quien sólo mira
-    Chile, y el HTML autocontenido del script 04 pasaría de 16,7 MB a más de 90.
+27. **Estados Unidos va en `yacimientos_us.geojson`, aparte.** Son 228.403 puntos y 78,9 MB, el
+    88% de MRDS. En el archivo base el HTML autocontenido del script 04 pasaría de 24,6 MB a más
+    de 90. **Desde el 2026-12-01 el visor servido los carga solo**, no con el botón: está medido
+    que el servidor comprime y por la red son **7,6 MB, no 79** (`yacimientos.geojson` pasa de
+    23,4 a 2,1). El botón sigue, como indicador de progreso y para reintentar si falla. El mapa
+    se dibuja primero con el archivo base y Estados Unidos se suma al llegar, porque el coste
+    real no es la red sino tener 283.121 puntos en memoria.
 28. **Los puntos de MRDS mundial NO pasan por el bucle de normalización del script 01.** El
     script 07 ya los deja con los nombres de campo finales y el 01 los concatena tal cual en la
     escritura. Si pasaran por el bucle, la corrida se iría de 25 minutos a horas. La contra es
