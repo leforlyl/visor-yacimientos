@@ -145,16 +145,35 @@ Cómo hacérselo llegar:
 El archivo lleva en el pie la fecha de generación y el aviso de que es una copia congelada, para
 que nadie lo confunda con la versión viva.
 
-## Publicar en GitHub Pages
+## Publicar: el visor ya está en línea
 
-1. Sube **toda esta carpeta** a un repositorio.
-2. **Settings → Pages → Source: Deploy from a branch → `main` / `(root)`**.
-3. El visor queda en `https://<usuario>.github.io/<repo>/visor/`.
+**<https://leforlyl.github.io/visor-yacimientos/>**
 
-Las rutas de la aplicación son relativas, así que funciona igual en la raíz o en un subdirectorio.
-Si prefieres la URL sin `/visor/`, sube sólo el contenido de esa carpeta a la raíz del repo.
+Repositorio público en <https://github.com/leforlyl/visor-yacimientos>, servido por GitHub Pages
+desde la raíz de `main`. El `index.html` de la raíz es sólo un redirector a `visor/`, y el
+archivo `.nojekyll` evita que GitHub procese el sitio con Jekyll.
 
-No hay que compilar nada: es HTML, CSS, JS y un GeoJSON.
+**Después de cambiar cualquier cosa del visor, un solo comando:**
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts\11_publicar.ps1 -Mensaje "que cambiaste"
+```
+
+Hace las tres cosas que **no se actualizan solas**, y en el único orden correcto:
+
+| | |
+|---|---|
+| 1 | Regenera `Visor_Yacimientos.html` y `Visor_Yacimientos_Mundial.html`, pero **sólo si hace falta**. El script 04 les escribe la fecha adentro, así que regenerarlos sin motivo metería 37 MB al historial de git en cada publicación. |
+| 2 | `git add` y `git commit` |
+| 3 | `git push`. Pages se reconstruye solo, entre uno y tres minutos. |
+
+Acepta `-SinHtml` (si vienes del script 08, que ya los regeneró) y `-SinSubir` (deja el commit
+hecho sin empujarlo).
+
+**Si cambiaron los datos y no sólo la presentación**, la cadena completa es
+`01_generar_datos.ps1` → `08_enriquecer.ps1` → `11_publicar.ps1 -SinHtml`. El 01 tarda unos 29
+minutos. El script 11 avisa si detecta que los datos podrían estar atrasados, pero **no los
+regenera solo**: dispararlo sin querer sería caro.
 
 ---
 

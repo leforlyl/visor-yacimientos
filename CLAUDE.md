@@ -537,15 +537,37 @@ Y las del enriquecimiento posterior (script 08):
     Los nombres quedaron `S.todosBase` (lo que se ve siempre), `S.extraTon` (lo que se suma con el
     modo tonelaje) y `S.todos` (la unión, que es lo único que lee el resto del código). Antes de
     agregar un campo a `S`, buscarlo en todo `app.js`.
+48. **`2>&1` sobre un ejecutable nativo mata el script aunque el comando funcione.** En
+    PowerShell 5.1, redirigir el stderr de un `.exe` envuelve cada línea en un `ErrorRecord`
+    (`NativeCommandError`), y con `$ErrorActionPreference = "Stop"` eso corta el script. Pasó con
+    `git push 2>&1` en el script 11: **el push subió bien, el commit llegó a GitHub, y el script
+    murió con código 1**. Git escribe por stderr hasta cuando todo va bien (los avisos de archivos
+    grandes y la propia línea `To https://github.com/...`). Dejar que el ejecutable escriba
+    directo a la consola y mirar **sólo `$LASTEXITCODE`**, guardándolo en una variable antes de
+    que otra cosa lo pise.
+49. **El script 04 escribe la fecha y hora DENTRO del HTML generado.** O sea que los dos
+    entregables salen distintos en cada corrida aunque el visor no haya cambiado una coma. Como
+    pesan 24 y 13 MB, regenerarlos a ciegas antes de cada `git commit` mete **37 MB nuevos en el
+    historial cada vez**, y el historial no se achica después sin reescribirlo entero. Por eso el
+    script 11 sólo los regenera si cambió algo que va adentro de ellos: mira si hay cambios sin
+    guardar en `visor/` o en los datos, y si el último commit que tocó esas entradas es más nuevo
+    que el que tocó los `.html`.
 
 ## Decisiones de diseño que hay que respetar
 
 - **Nunca afirmar como hecho algo que no consta.** Si un dato es ambiguo (como `Con Mina`), se
   muestra tal cual con su etiqueta honesta, no se interpreta. Esto es un requisito explícito del
   usuario y aplica sobre todo a entregables que verán terceros.
-- **El visor es de uso interno de la empresa, no público.** Por eso GitHub Pages dejó de ser la
-  vía recomendada por omisión: es público salvo que se pague. El entregable habitual es el
-  archivo único del script 04.
+- **El visor SÍ se publica, desde el 2026-11-16.** Está en
+  <https://leforlyl.github.io/visor-yacimientos/>, repositorio público. Antes esta nota decía lo
+  contrario (uso interno, nunca público) y eso ya no rige: el usuario decidió publicarlo porque
+  **los datos son todos de fuentes públicas**. Ojo con el matiz: esa es su decisión, no una
+  verificación de los términos de redistribución de cada servicio geológico. **No volver a
+  plantearlo**, ya se le advirtió una vez antes de subir.
+- **Después de tocar el visor hay que correr el script 11.** Nada se actualiza solo: los dos
+  `.html` son una copia congelada y GitHub Pages no ve nada hasta que haya commit y push. El
+  script 11 hace las tres cosas en el orden correcto. El archivo único del script 04 sigue
+  existiendo para quien necesite mandar un archivo en vez de un enlace.
 - **El archivo que se le manda al jefe va SIEMPRE completo, con los once países.** El script 04
   acepta `-Pais` y `-Fuente` para copias livianas, pero no se usan para ese entregable.
 - **Deduplicación: sólo dentro de una misma fuente, y sólo con tres coincidencias.** La regla
