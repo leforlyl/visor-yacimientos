@@ -1182,22 +1182,33 @@ function rehacerPorConjunto() {
    mucho tiempo se pidieron a mano, con un botón: cargarlos siempre habría
    hecho lento el arranque para quien sólo quiere mirar Chile.
 
-   ESO CAMBIÓ, Y ESTÁ MEDIDO. Servido por HTTP el archivo no viaja crudo: el
-   servidor lo comprime. Medido contra GitHub Pages, pidiendo el archivo con
-   Accept-Encoding y leyendo el Content-Length de la respuesta:
+   LA RED YA NO ES EL PROBLEMA, Y ESTÁ MEDIDO. Servido por HTTP el archivo no
+   viaja crudo: el servidor lo comprime. Medido contra GitHub Pages, pidiendo
+   el archivo con Accept-Encoding y leyendo el Content-Length de la respuesta:
 
        yacimientos.geojson ....... 23,4 MB en disco ->  2,1 MB en el cable
        yacimientos_us.geojson .... 78,9 MB en disco ->  7,6 MB en el cable
 
-   O sea que traer Estados Unidos cuesta 7,6 MB, no 79. A ese precio no tiene
-   sentido pedírselo al usuario, así que AHORA SE CARGA SOLO. El botón sigue
-   existiendo, pero como indicador de progreso y como forma de reintentar si
-   la descarga falla.
+   EL PROBLEMA ES EL NAVEGADOR, NO LA DESCARGA. Con Estados Unidos dentro son
+   283.121 puntos en memoria, y cada cambio de filtro recorre el arreglo
+   entero varias veces. Medido en el visor servido, un ciclo completo de
+   filtrado (filtrar, KPIs, conteos, regiones, gráficos, mapa):
 
-   Lo que NO cambió: el coste real no es la red sino el navegador. Son 283.121
-   puntos en memoria, y filtrar o cambiar de continente pasa de milisegundos a
-   segundos. Por eso el mapa se dibuja primero con los 54.718 del archivo base
-   y Estados Unidos se suma cuando llega, en vez de hacer esperar a todos.
+       54.718 puntos  (sin Estados Unidos) ..........  158 ms
+       235.710 puntos (sin las ocurrencias de EEUU) .  527 ms
+       283.121 puntos (todo) ........................  854 ms
+
+   Y esos números son sólo el JavaScript: el dibujado real del mapa se suma
+   encima y no se pudo medir acá (ver la trampa 45 de CLAUDE.md).
+
+   POR ESO NO SE CARGA AL ARRANCAR. Se trae solo al entrar a América del
+   Norte, que es donde hace falta, y el 99% del uso (Sudamérica) se queda en
+   los 158 ms. El botón sigue existiendo para pedirlo desde cualquier parte y
+   como indicador de progreso.
+
+   Se probó y se descartó: botar los 47.411 puntos de Estados Unidos marcados
+   como ocurrencia. Baja de 854 a 527 ms, o sea sigue lento. Limpiarlos vale
+   la pena por calidad del dato, pero no es la solución a la lentitud.
 
    Una vez cargado se queda: no hay forma de sacarlo sin recargar la página, y
    es a propósito, porque volver a bajarlo cuesta más que tenerlo de más. */
@@ -1223,16 +1234,11 @@ function prepararBotonUs() {
   }
   b.hidden = false;
   textoBotonUs();
-  // El click queda enganchado igual: si la carga automática falla, el botón
-  // vuelve a quedar activo y sirve para reintentar sin recargar la página.
+  /* El botón sirve para traerlo desde cualquier parte sin tener que ir a
+     América del Norte, y para reintentar si la descarga falló.
+     NO se dispara una carga automática acá: ver el bloque de arriba, cargarlo
+     al arrancar deja el visor en 854 ms por cambio de filtro contra 158. */
   b.addEventListener('click', cargarEstadosUnidos);
-
-  /* La carga automática. Va acá y no al final de iniciar() para que la
-     descarga arranque en paralelo con el primer dibujado, no después.
-     No hay riesgo de pisar el mapa a medio cargar: pintarMapa() se corta solo
-     si mapListo es false, y el map.on('load') vuelve a pintar leyendo
-     S.filtradas, que para entonces ya trae Estados Unidos. */
-  cargarEstadosUnidos();
 }
 
 function cargarEstadosUnidos() {
@@ -1452,6 +1458,12 @@ function construirTabsContinente() {
       $$('#tabsCont button').forEach(x => x.classList.toggle('on', x.dataset.cont === val));
       construirTabsPais();
       aplicar(true);
+      /* Estados Unidos se trae acá, al entrar a su continente, y no al
+         arrancar. Ver el bloque ESTADOS UNIDOS APARTE más abajo: cargarlo
+         siempre deja el visor en 854 ms por cambio de filtro contra 158 sin
+         él, y el 99% de las veces lo que se mira es Sudamérica. Así no hay
+         que pulsar ningún botón y el uso normal sigue siendo rápido. */
+      if (val === 'America del Norte') cargarEstadosUnidos();
     };
     return b;
   };

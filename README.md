@@ -93,21 +93,28 @@ Luego abre <http://localhost:8080/>. Para cortarlo, `Ctrl+C` en esa ventana.
 - Casilla **"Sólo con tonelaje (tamaño por Mt)"**: filtra a los que declaran tonelaje, los
   dibuja de tamaño proporcional y suma 1.719 puntos que el resto del tiempo están ocultos.
 
-**Estados Unidos se carga solo.** Son 228.403 puntos y 78,9 MB en disco, el 88% de todo MRDS, y
-hasta hace poco había que pedirlos con un botón. Ya no: está medido que el servidor comprime al
-enviar y por la red son **7,6 MB, no 79**.
+**Estados Unidos se carga solo al entrar a América del Norte.** Son 228.403 puntos, el 88% de
+todo MRDS. No hay que pulsar nada: basta elegir ese continente y llegan. El botón sigue estando
+para traerlos desde cualquier parte.
 
-| | En disco | En el cable |
-|---|---|---|
-| `yacimientos.geojson` | 23,4 MB | **2,1 MB** |
-| `yacimientos_us.geojson` | 78,9 MB | **7,6 MB** |
+**Por qué no se cargan al arrancar.** No es por la descarga, que es barata: el servidor comprime
+y `yacimientos_us.geojson` viaja en 7,6 MB aunque en disco pese 78,9. El problema es el
+navegador. Medido sobre un ciclo completo de filtrado (filtrar, KPIs, conteos, regiones,
+gráficos y mapa):
 
-El mapa se dibuja primero con los 54.718 del archivo base y Estados Unidos se suma cuando llega,
-en vez de hacer esperar a todo el mundo. El botón queda como indicador de progreso y para
-reintentar si la descarga falla.
+| Puntos cargados | Por cada cambio de filtro |
+|---|---|
+| 54.718 (sin Estados Unidos) | **158 ms** |
+| 235.710 (sin las ocurrencias de EEUU) | 527 ms |
+| 283.121 (todo) | **854 ms** |
 
-Lo que no cambió es el coste del navegador: con los 283.121 puntos cargados, filtrar o cambiar
-de continente pasa de milisegundos a segundos. Eso es memoria y dibujado, no red.
+Y eso es sólo el JavaScript, sin contar el dibujado del mapa. Como el uso normal es mirar
+Sudamérica, el visor arranca liviano y sólo se pone pesado si de verdad vas a Estados Unidos.
+
+Dato que salió de ahí y conviene no olvidar: **limpiar los puntos de Estados Unidos no arregla
+la lentitud.** Botar los 47.411 marcados como ocurrencia baja de 854 a 527 ms, o sea sigue
+lento. Vale la pena hacerlo por calidad del dato, que es lo que se pidió, pero no como solución
+de rendimiento.
 
 ### Sobre las cifras de tonelaje
 
