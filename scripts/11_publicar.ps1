@@ -172,11 +172,20 @@ if ($SinSubir) {
 Paso "3/3  subiendo a GitHub..."
 Write-Host "     puede tardar varios minutos si cambiaron los geojson grandes."
 
-# La salida de git viene por stderr aunque todo vaya bien (avisa del tamano de
-# los archivos grandes). Mirar $LASTEXITCODE, no la presencia de texto en rojo.
-git push origin HEAD 2>&1 | ForEach-Object { Write-Host ("       " + $_) }
-if ($LASTEXITCODE -ne 0) {
-    Mal ("FALLO el push, codigo {0}." -f $LASTEXITCODE)
+# NO PONER 2>&1 ACA, Y ESTA PROBADO QUE ROMPE. git escribe por stderr aunque
+# todo vaya bien: avisa del tamano de los archivos grandes y la linea "To
+# https://github.com/..." tambien sale por ahi. En PowerShell 5.1, redirigir el
+# stderr de un ejecutable nativo envuelve cada linea en un ErrorRecord
+# (NativeCommandError), y con $ErrorActionPreference = "Stop" eso corta el
+# script DESPUES de haber subido bien. Paso en la primera corrida: el push
+# funciono, el commit llego a GitHub, y el script murio con codigo 1.
+# Se deja que git escriba directo a la consola y se mira SOLO $LASTEXITCODE.
+$ErrorActionPreference = "Continue"
+git push origin HEAD
+$codigoPush = $LASTEXITCODE
+$ErrorActionPreference = "Stop"
+if ($codigoPush -ne 0) {
+    Mal ("FALLO el push, codigo {0}." -f $codigoPush)
     Mal "El commit quedo guardado en local, asi que no se perdio nada."
     Mal "Si el error habla del correo, saca la direccion de GitHub, Settings, Emails."
     exit 1
