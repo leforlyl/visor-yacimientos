@@ -352,7 +352,7 @@ El jefe pidió revisar el campo "Estado" porque se leía raro. Al revisarlo qued
 - **Estado operativo de verdad** (unos 20.700 puntos): Producción, Paralizado, Exploración,
   Explotación antigua, Cierre, Desarrollo.
 - **Tipo de sitio, que no es un estado** (unos 26.600): Ocurrencia, No explotado, Con mina sin
-  detalle, Garimpo, Planta de proceso.
+  detalle, Minería artesanal, Planta de proceso.
 
 Se propuso separar el campo en dos y **se decidió no hacerlo**, sólo arreglar dos defectos
 concretos, que quedaron corregidos y comprobados:

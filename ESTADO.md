@@ -427,12 +427,23 @@ Revisado a petición del jefe. **El campo mezcla dos preguntas distintas**, y po
   Explotación antigua, Desarrollo, Cierre, Exploración avanzada, Abandonado, Ampliación,
   Factibilidad.
 - **Tipo de sitio, que no es un estado** (26.581): Ocurrencia 6.668, No explotado 6.621, Con mina
-  sin detalle 6.987, Garimpo 4.821, Planta de proceso 1.484.
+  sin detalle 6.987, Minería artesanal 4.821, Planta de proceso 1.484.
 - Más 7.442 sin información y 11 en "Otro".
 
-**Garimpo** es minería artesanal e informal brasileña, normalmente de oro en cauces y aluviones.
-Son 4.821 puntos, **todos de Brasil**, y la etiqueta es del propio Serviço Geológico do Brasil.
-No se borran: son datos reales, el problema es que estén en el campo equivocado.
+**Minería artesanal** son los 4.821 puntos que el Serviço Geológico do Brasil marca como
+*garimpo*: minería artesanal e informal, normalmente de oro en cauces y aluviones. **Todos son
+de Brasil.** No se borran, son datos reales; el problema es que estén en el campo equivocado.
+
+**La etiqueta decía "Garimpo (minería artesanal)" hasta el 2026-12-02**, y el usuario pidió que
+quedara sólo **"Minería artesanal"**, que es como se lee hoy en el filtro, en la leyenda del
+mapa y en la ficha. Lo que NO cambió: la clave interna sigue siendo `garimpo` (está en los datos
+y renombrarla obligaría a regenerar sin ganar nada), y la ficha sigue mostrando la píldora
+`origen: Garimpo`, que es la palabra textual de la fuente y no una etiqueta nuestra.
+
+Se revisó si estos puntos se podían agrupar con minería artesanal de otros países y **no se
+puede**: ninguna de las otras ocho fuentes la marca. Lo más parecido son 242 depósitos peruanos
+de tipo `placer`, pero eso describe el tipo de depósito y no quién lo explota, así que meterlos
+ahí sería inventar.
 
 **Se propuso separar el campo en dos y el usuario decidió no hacerlo** (2026-11-09), sólo
 arreglar los dos defectos encontrados. **Los dos están arreglados y regenerados (2026-11-10):**

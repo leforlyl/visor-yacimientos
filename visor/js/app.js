@@ -19,7 +19,14 @@ const ESTADO_LABEL = {
   abandonado:          'Abandonado',
   explotacion_antigua: 'Explotación antigua',
   con_mina:            'Con mina (sin detalle)',
-  garimpo:             'Garimpo (minería artesanal)',
+  /* La clave interna sigue siendo `garimpo` y NO se toca: es el valor que
+     escribe el script 01 y que está en los 4.821 puntos del GeoJSON, así que
+     renombrarla obligaría a regenerar los datos para no ganar nada. Lo que
+     cambia es lo que se lee, que decía "Garimpo (minería artesanal)".
+     En la ficha sigue apareciendo la píldora "origen: Garimpo", que es la
+     palabra textual del Serviço Geológico do Brasil. Eso no es una etiqueta
+     nuestra: es el dato de la fuente, y se muestra igual en las nueve. */
+  garimpo:             'Minería artesanal',
   no_explotado:        'No explotado',
   sin_informacion:     'Sin información',
   otro:                'Otro'

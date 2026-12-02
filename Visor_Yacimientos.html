@@ -693,7 +693,7 @@ html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
   </div>
 </section>
 
-<footer class="pie"><p><strong>Copia para revisi&oacute;n</strong>, generada el 01-12-2026. Es un archivo autocontenido: no refleja cambios posteriores de la base.</p>
+<footer class="pie"><p><strong>Copia para revisi&oacute;n</strong>, generada el 02-12-2026. Es un archivo autocontenido: no refleja cambios posteriores de la base.</p>
   <p>
     Nueve fuentes, que no se mezclan ni se deduplican entre sí. De la compilación propia de
     Geoinnova: <a href="https://www.sernageomin.cl/" target="_blank" rel="noopener">SERNAGEOMIN</a>
@@ -733,7 +733,7 @@ html[data-theme="dark"] .pill.aviso { color: #e2a33f; }
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script>
 /* Datos incrustados: este archivo funciona sin servidor. Generado por
-   scripts\04_generar_html_unico.ps1 el 2026-12-01 19:30. */
+   scripts\04_generar_html_unico.ps1 el 2026-12-02 20:23. */
 const DATOS_YAC = {"type":"FeatureCollection","name":"yacimientos","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[
 {"type":"Feature","geometry":{"type":"Point","coordinates":[-70.16358,-28.71691]},"properties":{"id":"CL-00001","fuente":"sernageomin","nombre":"Santa Carmen","pais":"Chile","iso":"CL","region":"Región de Atacama","provincia":"Huasco","estado":"con_mina","estado_orig":"Con Mina","tipo":"metalica","tipo_orig":"RMM","commodities":["Cu"],"grupo":"metalico","recurso_orig":"Cu","precision_m":1,"continente":"America del Sur","tamano_txt":"Sin antecedentes"}},
 {"type":"Feature","geometry":{"type":"Point","coordinates":[-69.27743,-25.86256]},"properties":{"id":"CL-00002","fuente":"sernageomin","nombre":"Sierra Explotadora","pais":"Chile","iso":"CL","region":"Región de Atacama","provincia":"Chañaral","estado":"con_mina","estado_orig":"Con Mina","tipo":"metalica","tipo_orig":"RMM","commodities":["Cu"],"grupo":"metalico","recurso_orig":"Cu","minerales":["Calcopirita","Crisocola","Malaquita"],"precision_m":1,"continente":"America del Sur","tamano_txt":"Sin antecedentes"}},
@@ -64652,7 +64652,14 @@ const ESTADO_LABEL = {
   abandonado:          'Abandonado',
   explotacion_antigua: 'Explotación antigua',
   con_mina:            'Con mina (sin detalle)',
-  garimpo:             'Garimpo (minería artesanal)',
+  /* La clave interna sigue siendo `garimpo` y NO se toca: es el valor que
+     escribe el script 01 y que está en los 4.821 puntos del GeoJSON, así que
+     renombrarla obligaría a regenerar los datos para no ganar nada. Lo que
+     cambia es lo que se lee, que decía "Garimpo (minería artesanal)".
+     En la ficha sigue apareciendo la píldora "origen: Garimpo", que es la
+     palabra textual del Serviço Geológico do Brasil. Eso no es una etiqueta
+     nuestra: es el dato de la fuente, y se muestra igual en las nueve. */
+  garimpo:             'Minería artesanal',
   no_explotado:        'No explotado',
   sin_informacion:     'Sin información',
   otro:                'Otro'
