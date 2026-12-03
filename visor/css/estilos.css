@@ -146,10 +146,15 @@ a { color: var(--series-1); }
 
 /* Fila de continentes. Va encima de la de países y tiene que leerse como el
    nivel de arriba, no como otra fila de pestañas iguales: por eso el texto
-   más chico, en mayúsculas, y una línea que la separa de los países. */
+   más chico y una línea que la separa de los países.
+   LLEVABA `text-transform: uppercase` y se quitó a pedido del usuario
+   (2026-12-02): los nombres se leen como vienen escritos, sólo con la inicial
+   en mayúscula. La jerarquía la sigue dando el tamaño, que es lo que de
+   verdad la sostiene. El tamaño sube de 11 a 12 px porque en minúsculas la
+   letra se ve más chica que en mayúsculas al mismo tamaño. */
 /* el borde y el margen los pone ahora .fila-cont, que envuelve esta fila
    junto con el botón de Estados Unidos */
-.tabs-cont button { font-size: 11px; letter-spacing: .02em; text-transform: uppercase; }
+.tabs-cont button { font-size: 12px; letter-spacing: .02em; }
 .tabs-cont button.on { background: var(--text-primary); }
 
 /* Fila de continentes con el botón de Estados Unidos al final.
